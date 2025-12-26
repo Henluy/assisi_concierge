@@ -1,6 +1,6 @@
 
 import { openai } from './openai';
-import { supabase } from './supabase';
+import { createAdminClient } from './supabase';
 
 export const generateEmbedding = async (text: string): Promise<number[] | null> => {
     if (!openai) return null;
@@ -16,7 +16,8 @@ export const generateEmbedding = async (text: string): Promise<number[] | null> 
     }
 };
 
-export const storeKnowledge = async (content: string, metadata: any) => {
+export const storeKnowledge = async (content: string, metadata: unknown) => {
+    const supabase = createAdminClient();
     if (!supabase) return;
     const embedding = await generateEmbedding(content);
     if (!embedding) return;
@@ -33,6 +34,7 @@ export const storeKnowledge = async (content: string, metadata: any) => {
 };
 
 export const searchKnowledge = async (query: string, limit: number = 3) => {
+    const supabase = createAdminClient();
     if (!supabase) return [];
 
     // Generate embedding for the query

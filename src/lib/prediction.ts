@@ -14,7 +14,7 @@ const OPENING_HOURS = {
     end: 18,  // 6 PM
 };
 
-export function predictCrowdLevel(timestamp: Date = new Date()): PredictionResult {
+export function predictCrowdLevel(timestamp: Date = new Date(), weather: 'Sunny' | 'Rainy' | 'Cloudy' = 'Sunny'): PredictionResult {
     const hour = timestamp.getHours();
     const day = timestamp.getDay(); // 0 = Sunday, 6 = Saturday
     const month = timestamp.getMonth(); // 0 = Jan
@@ -31,7 +31,7 @@ export function predictCrowdLevel(timestamp: Date = new Date()): PredictionResul
     }
 
     let score = 1.0;
-    let reasons: string[] = [];
+    const reasons: string[] = [];
 
     // 2. Seasonality
     // Peak: April (Easter), June-August (Summer), December (Xmas)
@@ -55,6 +55,15 @@ export function predictCrowdLevel(timestamp: Date = new Date()): PredictionResul
         reasons.push("Pic après-midi");
     } else {
         score *= 0.8; // Off-peak hours
+    }
+
+    // 5. Weather Impact (NEW)
+    if (weather === 'Rainy') {
+        score *= 0.6;
+        reasons.push("Pluie (Moins de foule)");
+    } else if (weather === 'Sunny') {
+        score *= 1.2;
+        reasons.push("Beau temps");
     }
 
     // Level Mapping

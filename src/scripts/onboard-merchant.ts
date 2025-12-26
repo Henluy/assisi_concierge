@@ -26,11 +26,20 @@ async function onboardMerchant() {
         const type = await ask('Type (restaurant/hotel/experience) : ');
         const commissionRate = await ask('Taux de commission % (défaut: 10) : ') || '10';
 
+        // Monetization fields
+        const googlePlaceId = await ask('Google Place ID (Optionnel, pour le tracking) : ');
+        const bookingUrl = await ask('URL de Réservation Officielle (ex: https://monsite.com/book) : ');
+        const isSponsored = await ask('Plan Sponsorisé (29€/mois) ? (o/N) : ');
+        const subscriptionPlan = isSponsored.toLowerCase() === 'o' ? 'sponsored' : 'standard';
+
         console.log('\n📋 Récapitulatif :');
         console.log(`   Nom: ${name}`);
         console.log(`   Email: ${email}`);
         console.log(`   Type: ${type}`);
         console.log(`   Commission: ${commissionRate}%`);
+        console.log(`   Place ID: ${googlePlaceId || 'N/A'}`);
+        console.log(`   Booking URL: ${bookingUrl || 'N/A'}`);
+        console.log(`   Plan: ${subscriptionPlan.toUpperCase()}`);
 
         const confirm = await ask('\nConfirmer l\'inscription ? (o/n) : ');
 
@@ -47,7 +56,10 @@ async function onboardMerchant() {
                 name,
                 email,
                 type,
-                commission_rate: parseFloat(commissionRate) / 100
+                commission_rate: parseFloat(commissionRate) / 100,
+                google_place_id: googlePlaceId || null,
+                booking_url: bookingUrl || null,
+                subscription_plan: subscriptionPlan
             })
             .select()
             .single();

@@ -3,14 +3,17 @@
 import { useEffect, useState } from 'react';
 import { createClient } from '@supabase/supabase-js';
 import { useRouter } from 'next/navigation';
+import Image from 'next/image';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
 const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
 export default function DashboardPage() {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const [stats, setStats] = useState<any>(null);
     const [loading, setLoading] = useState(true);
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const [user, setUser] = useState<any>(null);
     const router = useRouter();
 
@@ -41,18 +44,28 @@ export default function DashboardPage() {
         router.push('/dashboard/login');
     };
 
-    if (loading) return <div className="p-8 text-center">Chargement du tableau de bord...</div>;
+    if (loading) return <div className="p-8 text-center text-assisi-blue">Chargement du tableau de bord...</div>;
 
     return (
-        <div className="min-h-screen bg-gray-50 p-8">
-            <header className="mb-8 flex justify-between items-center">
-                <div>
-                    <h1 className="text-3xl font-bold text-gray-900">Tableau de Bord Commerçant 📊</h1>
-                    <p className="text-gray-600">Connecté en tant que : {user?.email}</p>
+        <div className="min-h-screen bg-umbrian-stone p-8">
+            <header className="mb-8 flex flex-col md:flex-row justify-between items-center gap-4 bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <div className="flex items-center gap-4">
+                    <div className="w-16 h-16 relative bg-white border-2 border-basilica-gold rounded-full overflow-hidden shrink-0">
+                        <Image
+                            src="/brand_logo.png"
+                            alt="Assisi Logo"
+                            fill
+                            className="object-cover"
+                        />
+                    </div>
+                    <div>
+                        <h1 className="text-2xl font-heading font-bold text-assisi-blue">Tableau de Bord</h1>
+                        <p className="text-gray-500 text-sm">Connecté : {user?.email}</p>
+                    </div>
                 </div>
                 <button
                     onClick={handleLogout}
-                    className="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg text-sm"
+                    className="bg-franciscan-brown hover:bg-red-800 text-white px-6 py-2 rounded-xl text-sm transition-colors shadow-sm"
                 >
                     Déconnexion
                 </button>
@@ -61,7 +74,7 @@ export default function DashboardPage() {
             {/* KPI Cards */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
                 <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
-                    <h3 className="text-sm font-medium text-gray-500 uppercase">Chiffre d'Affaires Généré</h3>
+                    <h3 className="text-sm font-medium text-gray-500 uppercase">Chiffre d&apos;Affaires Généré</h3>
                     <p className="mt-2 text-3xl font-bold text-green-600">€{stats?.stats?.revenue || 0}</p>
                 </div>
                 <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
@@ -71,6 +84,20 @@ export default function DashboardPage() {
                 <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
                     <h3 className="text-sm font-medium text-gray-500 uppercase">Taux de Conversion</h3>
                     <p className="mt-2 text-3xl font-bold text-purple-600">{stats?.stats?.conversionRate || '0%'}</p>
+                </div>
+            </div>
+
+            {/* AI Insights */}
+            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-8">
+                <h3 className="text-lg font-semibold text-gray-800 mb-4">🤖 Ce que demandent les touristes</h3>
+                <div className="flex gap-4 overflow-x-auto">
+                    {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
+                    {stats?.stats?.topIntents?.map(([label, count]: any) => (
+                        <div key={label} className="bg-blue-50 px-4 py-3 rounded-lg border border-blue-100 min-w-[150px]">
+                            <p className="text-xs text-blue-500 uppercase font-semibold">{label}</p>
+                            <p className="text-2xl font-bold text-blue-900">{count} <span className="text-sm font-normal text-gray-400">requêtes</span></p>
+                        </div>
+                    )) || <p className="text-gray-400 italic">Pas assez de données...</p>}
                 </div>
             </div>
 
@@ -88,6 +115,7 @@ export default function DashboardPage() {
                         </tr>
                     </thead>
                     <tbody className="divide-y divide-gray-200">
+                        {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
                         {stats?.recentActivity?.map((ref: any) => (
                             <tr key={ref.id} className="hover:bg-gray-50">
                                 <td className="px-6 py-4 text-sm text-gray-900">{new Date(ref.created_at).toLocaleDateString()}</td>

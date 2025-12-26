@@ -21,12 +21,12 @@ export async function POST(req: NextRequest) {
         if (update.message.photo) {
             const photos = update.message.photo;
             const largestPhoto = photos[photos.length - 1];
-            await sendTelegramMessage(chatId, "🧐 J'analyse votre photo... (Vision IA)");
+            await sendTelegramMessage(chatId, "🏛️ **Analyse de votre photo...**\n\nJe recherche des monuments, fresques ou spécialités locales dans ma base de connaissances d'Assise.");
             const imageUrl = await getTelegramFileUrl(largestPhoto.file_id);
 
             if (imageUrl) {
                 const analysis = await analyzeImage(imageUrl);
-                await sendTelegramMessage(chatId, `👁️ **Analyse IA :**\n\n${analysis}`);
+                await sendTelegramMessage(chatId, `👁️ **Oracle Local :**\n\n${analysis}`);
             }
             return NextResponse.json({ ok: true });
         }

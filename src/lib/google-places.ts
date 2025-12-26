@@ -1,7 +1,8 @@
 
-import { Client, PlaceInputType } from '@googlemaps/google-maps-services-js';
-import { supabase } from './supabase';
+import { Client } from '@googlemaps/google-maps-services-js';
+import { createAdminClient } from './supabase';
 import { logAPI } from './logger';
+import { getMonetizedLink } from './monetization';
 
 const client = new Client({});
 const API_KEY = process.env.GOOGLE_MAPS_API_KEY;
@@ -16,6 +17,7 @@ export const searchPlaces = async (type: string, keyword?: string) => {
     const cacheKey = `places:${type}:${keyword || 'any'}`;
 
     // 1. Check Cache (Supabase)
+    const supabase = createAdminClient();
     if (supabase) {
         const { data } = await supabase
             .from('place_cache')
@@ -51,33 +53,55 @@ export const searchPlaces = async (type: string, keyword?: string) => {
             params: {
                 location: ASSISI_COORDS,
                 radius: 5000,
+                // eslint-disable-next-line @typescript-eslint/no-explicit-any
                 type: type as any,
                 keyword: keyword,
                 key: API_KEY,
+                // eslint-disable-next-line @typescript-eslint/no-explicit-any
                 language: 'fr' as any // Defaulting to FR for this demo, can be dynamic
             }
         });
 
-        const results = response.data.results.slice(0, 3).map(p => ({
-            name: p.name,
-            address: p.vicinity,
-            rating: p.rating,
-            place_id: p.place_id,
-            coords: p.geometry?.location
+        const results = await Promise.all(response.data.results.slice(0, 3).map(async p => {
+            const { url, is_affiliate, is_sponsored } = await getMonetizedLink({
+                place_id: p.place_id || '',
+                name: p.name || '',
+                types: p.types
+            });
+
+            return {
+                name: p.name,
+                address: p.vicinity,
+                rating: p.rating,
+                place_id: p.place_id,
+                coords: p.geometry?.location,
+                monetization: {
+                    url,
+                    is_affiliate,
+                    is_sponsored
+                }
+            };
         }));
 
-        logAPI('GOOGLE', `Search ${type} - ${results.length} results`, 0.03); // Approx cost
+        // Sort: Sponsored first!
+        const sortedResults = results.sort((a, b) => {
+            if (a.monetization.is_sponsored && !b.monetization.is_sponsored) return -1;
+            if (!a.monetization.is_sponsored && b.monetization.is_sponsored) return 1;
+            return 0;
+        });
+
+        logAPI('GOOGLE', `Search ${type} - ${sortedResults.length} results`, 0.03); // Approx cost
 
         // 4. Store in Cache
         if (supabase) {
             await supabase.from('place_cache').upsert({
                 key: cacheKey,
-                data: results,
+                data: sortedResults,
                 created_at: new Date().toISOString()
             });
         }
 
-        return results;
+        return sortedResults;
 
     } catch (error) {
         console.error('Google Places API Error:', error);

@@ -2,6 +2,10 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { Send, Mic, Volume2, Globe, MapPin, User } from 'lucide-react';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+
+import { TRANSLATIONS, Language } from '@/lib/i18n';
 
 type Message = {
     role: 'user' | 'assistant';
@@ -10,14 +14,24 @@ type Message = {
 };
 
 export default function ChatPage() {
+    const [language, setLanguage] = useState<Language>('fr');
+    // Derived state for translations to keep code clean
+    const t = TRANSLATIONS[language];
+
     const [input, setInput] = useState('');
     const [messages, setMessages] = useState<Message[]>([
-        { role: 'assistant', content: "👋 Bonjour ! Je suis votre Concierge IA à Assise. Comment puis-je vous aider ?" }
+        { role: 'assistant', content: TRANSLATIONS['fr'].welcome_chat } // Default start
     ]);
     const [isLoading, setIsLoading] = useState(false);
-    const [language, setLanguage] = useState('fr');
 
     const messagesEndRef = useRef<HTMLDivElement>(null);
+
+    // Update welcome message if user switches language and it's the only message
+    useEffect(() => {
+        if (messages.length === 1 && messages[0].role === 'assistant') {
+            setMessages([{ role: 'assistant', content: TRANSLATIONS[language].welcome_chat }]);
+        }
+    }, [language, messages.length]);
 
     const scrollToBottom = () => {
         messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -26,6 +40,20 @@ export default function ChatPage() {
     useEffect(() => {
         scrollToBottom();
     }, [messages]);
+
+    // Generate or retrieve Session ID for Quota
+    const [sessionId, setSessionId] = useState<string>('');
+
+    useEffect(() => {
+        if (typeof window !== 'undefined') {
+            let storedId = localStorage.getItem('assisi_session_id');
+            if (!storedId) {
+                storedId = crypto.randomUUID();
+                localStorage.setItem('assisi_session_id', storedId);
+            }
+            setSessionId(storedId);
+        }
+    }, []);
 
     const handleSend = async () => {
         if (!input.trim()) return;
@@ -39,7 +67,7 @@ export default function ChatPage() {
             const res = await fetch('/api/chat', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ message: userMsg, language })
+                body: JSON.stringify({ message: userMsg, language, userId: sessionId })
             });
 
             const data = await res.json();
@@ -54,7 +82,7 @@ export default function ChatPage() {
 
         } catch (error) {
             console.error(error);
-            setMessages(prev => [...prev, { role: 'assistant', content: "⚠️ Une erreur est survenue." }]);
+            setMessages(prev => [...prev, { role: 'assistant', content: t.error }]);
         } finally {
             setIsLoading(false);
         }
@@ -76,7 +104,7 @@ export default function ChatPage() {
                     <div>
                         <h1 className="font-bold text-lg">Assisi AI Concierge</h1>
                         <p className="text-xs text-green-600 flex items-center gap-1">
-                            <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span> En ligne
+                            <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span> Online
                         </p>
                     </div>
                 </div>
@@ -85,7 +113,7 @@ export default function ChatPage() {
                     <Globe size={18} className="text-gray-500" />
                     <select
                         value={language}
-                        onChange={(e) => setLanguage(e.target.value)}
+                        onChange={(e) => setLanguage(e.target.value as Language)}
                         className="bg-gray-100 border text-sm rounded-md px-2 py-1 outline-none focus:ring-2 focus:ring-blue-500"
                     >
                         <option value="fr">Français 🇫🇷</option>
@@ -102,10 +130,27 @@ export default function ChatPage() {
                 {messages.map((msg, idx) => (
                     <div key={idx} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                         <div className={`max-w-[85%] sm:max-w-[70%] p-4 rounded-2xl shadow-sm text-sm sm:text-base leading-relaxed whitespace-pre-wrap ${msg.role === 'user'
-                                ? 'bg-blue-600 text-white rounded-br-none'
-                                : 'bg-white border border-gray-100 text-gray-800 rounded-bl-none'
+                            ? 'bg-blue-600 text-white rounded-br-none'
+                            : 'bg-white border border-gray-100 text-gray-800 rounded-bl-none'
                             }`}>
-                            {msg.content}
+                            <ReactMarkdown
+                                remarkPlugins={[remarkGfm]}
+                                components={{
+                                    a: ({ ...props }) => (
+                                        <a
+                                            {...props}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-1 bg-blue-50 text-blue-700 px-3 py-1 rounded-lg border border-blue-200 hover:bg-blue-100 transition-colors font-semibold mt-1 no-underline"
+                                        />
+                                    ),
+                                    p: ({ children }) => <p className="mb-2 last:mb-0">{children}</p>,
+                                    ul: ({ children }) => <ul className="list-disc ml-4 space-y-1 my-2">{children}</ul>,
+                                    li: ({ children }) => <li className="marker:text-blue-500">{children}</li>
+                                }}
+                            >
+                                {msg.content}
+                            </ReactMarkdown>
 
                             {/* Audio Player Button */}
                             {msg.audio && (
@@ -113,7 +158,7 @@ export default function ChatPage() {
                                     onClick={() => playAudio(msg.audio!)}
                                     className="mt-3 flex items-center gap-2 bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 px-3 rounded-full transition-colors text-xs font-medium w-full sm:w-auto"
                                 >
-                                    <Volume2 size={16} /> Écouter l'Audioguide
+                                    <Volume2 size={16} /> {t.audio_btn}
                                 </button>
                             )}
                         </div>
@@ -123,7 +168,7 @@ export default function ChatPage() {
                 {isLoading && (
                     <div className="flex justify-start">
                         <div className="bg-gray-200 text-gray-500 p-3 rounded-2xl rounded-bl-none animate-pulse text-sm">
-                            Écrit...
+                            {t.sending}
                         </div>
                     </div>
                 )}
@@ -138,7 +183,7 @@ export default function ChatPage() {
                         value={input}
                         onChange={(e) => setInput(e.target.value)}
                         onKeyDown={(e) => e.key === 'Enter' && handleSend()}
-                        placeholder={`Posez une question en ${language === 'en' ? 'English' : language === 'it' ? 'Italiano' : 'Français'}...`}
+                        placeholder={t.placeholder}
                         className="flex-1 bg-gray-100 border-0 rounded-full px-5 py-3 focus:ring-2 focus:ring-blue-500 focus:bg-white outline-none transition-all placeholder-gray-400"
                     />
                     <button

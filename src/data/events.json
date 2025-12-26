@@ -1,0 +1,41 @@
+[
+    {
+        "id": "event_banksy_2025",
+        "name": "Banksy. Peace on Earth",
+        "type": "exposition",
+        "description": "Une grande exposition consacrée à l'artiste Banksy à la Rocca Maggiore. Plus de cent œuvres de l'icône du street art contemporain, centrée sur le thème de la paix.",
+        "start_date": "2025-04-16",
+        "end_date": "2025-11-02",
+        "location": "Rocca Maggiore, Assisi",
+        "coords": {
+            "lat": 43.0747,
+            "lng": 12.6146
+        }
+    },
+    {
+        "id": "event_calendimaggio_2025",
+        "name": "Calendimaggio 2025",
+        "type": "tradition",
+        "description": "La traditionnelle fête du Calendimaggio. Célébre l'arrivée du printemps et évoque l'atmosphère médiévale avec des chants, de la musique, des joutes et des costumes traditionnels.",
+        "start_date": "2025-05-07",
+        "end_date": "2025-05-10",
+        "location": "Piazza del Comune, Assisi",
+        "coords": {
+            "lat": 43.0717,
+            "lng": 12.6147
+        }
+    },
+    {
+        "id": "event_pasqua_2025",
+        "name": "Semaine Sainte et Pâques 2025",
+        "type": "religieux",
+        "description": "Célébrations religieuses majeures à Assise, incluant les processions du Vendredi Saint et la messe de Pâques à la Basilique Saint-François.",
+        "start_date": "2025-04-13",
+        "end_date": "2025-04-20",
+        "location": "Assisi (divers lieux)",
+        "coords": {
+            "lat": 43.0711,
+            "lng": 12.6053
+        }
+    }
+]

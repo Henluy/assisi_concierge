@@ -3,11 +3,12 @@ import { predictCrowdLevel } from '@/lib/prediction';
 
 export async function GET(req: NextRequest) {
     try {
-        // In a real scenario, we might use searchParams.get('placeId') to customize
-        // prediction based on specific place popularity data.
-        // For MVP heuristic, we use a global model.
+        // Parse query params
+        const { searchParams } = new URL(req.url);
+        const weatherParam = searchParams.get('weather');
+        const weather = (weatherParam === 'Rainy' || weatherParam === 'Cloudy') ? weatherParam : 'Sunny';
 
-        const prediction = predictCrowdLevel();
+        const prediction = predictCrowdLevel(new Date(), weather as 'Sunny' | 'Rainy' | 'Cloudy');
 
         return NextResponse.json(prediction);
     } catch (error) {

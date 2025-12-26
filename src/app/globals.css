@@ -41,6 +41,12 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  --color-assisi-blue: #1e40af;
+  --color-basilica-gold: #d97706;
+  --color-umbrian-stone: #f3f4f6;
+  --color-franciscan-brown: #78350f;
+  --font-heading: var(--font-merriweather);
+  --font-body: var(--font-inter);
 }
 
 :root {

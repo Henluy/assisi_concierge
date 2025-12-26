@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState, useEffect } from "react";
 
 type Language = "fr" | "en" | "it" | "de" | "es";
@@ -95,14 +96,14 @@ export default function Home() {
   const t = TRANSLATIONS[lang];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white flex flex-col items-center justify-center p-8 relative">
+    <div className="min-h-screen bg-umbrian-stone flex flex-col items-center justify-center p-8 relative">
       {/* Language Selector */}
       <div className="absolute top-6 right-6 flex gap-2">
         {(Object.keys(FLAGS) as Language[]).map((l) => (
           <button
             key={l}
             onClick={() => setLang(l)}
-            className={`text-2xl hover:scale-110 transition-transform ${lang === l ? "scale-125 drop-shadow-md" : "opacity-70"}`}
+            className={`text-2xl hover:scale-110 transition-transform ${lang === l ? "scale-125 drop-shadow-md opacity-100" : "opacity-60 grayscale hover:grayscale-0"}`}
             title={l.toUpperCase()}
           >
             {FLAGS[l]}
@@ -110,58 +111,70 @@ export default function Home() {
         ))}
       </div>
 
-      <main className="max-w-4xl w-full text-center space-y-8 mt-12">
-        <h1 className="text-5xl font-extrabold text-blue-900 tracking-tight">
-          Assisi AI Concierge 🦅
+      <main className="max-w-4xl w-full text-center space-y-10 mt-12">
+        {/* LOGO */}
+        <div className="mx-auto w-48 h-48 bg-white rounded-full flex items-center justify-center mb-6 overflow-hidden border-4 border-basilica-gold shadow-2xl relative">
+          <Image
+            src="/brand_logo.png"
+            alt="Assisi AI Concierge Logo"
+            fill
+            className="object-cover"
+            priority
+          />
+        </div>
+
+        <h1 className="text-5xl md:text-6xl font-heading font-black text-assisi-blue tracking-tight drop-shadow-sm">
+          Assisi AI Concierge
         </h1>
-        <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+        <p className="text-xl md:text-2xl text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
           {t.subtitle}
-          <br />
-          {t.description}
+        </p>
+        <p className="text-md text-gray-500 max-w-lg mx-auto italic">
+          &quot;{t.description}&quot;
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-lg mx-auto mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto mt-12">
           {/* Bot Card */}
-          <div className="bg-white p-6 rounded-xl shadow-lg border border-blue-100 hover:shadow-xl transition-shadow">
-            <h2 className="text-2xl font-bold text-gray-800 mb-2">
+          <div className="bg-white p-8 rounded-2xl shadow-xl border border-assisi-blue/10 hover:shadow-2xl hover:-translate-y-1 transition-all group">
+            <h2 className="text-2xl font-heading font-bold text-assisi-blue mb-3 group-hover:text-basilica-gold transition-colors">
               {t.botCardTitle}
             </h2>
-            <p className="text-gray-600 mb-4">{t.botCardDesc}</p>
+            <p className="text-gray-600 mb-6 leading-relaxed">{t.botCardDesc}</p>
             <a
               href="https://t.me/AssisiGuideBot"
               target="_blank"
-              className="inline-block w-full py-3 px-6 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors"
+              className="inline-block w-full py-4 px-6 bg-assisi-blue text-white font-semibold rounded-xl hover:bg-blue-800 transition-colors shadow-md hover:shadow-lg"
             >
               {t.botBtn}
             </a>
           </div>
 
           {/* Dashboard Card */}
-          <div className="bg-white p-6 rounded-xl shadow-lg border border-blue-100 hover:shadow-xl transition-shadow">
-            <h2 className="text-2xl font-bold text-gray-800 mb-2">
+          <div className="bg-white p-8 rounded-2xl shadow-xl border border-assisi-blue/10 hover:shadow-2xl hover:-translate-y-1 transition-all group">
+            <h2 className="text-2xl font-heading font-bold text-franciscan-brown mb-3 group-hover:text-basilica-gold transition-colors">
               {t.dashCardTitle}
             </h2>
-            <p className="text-gray-600 mb-4">{t.dashCardDesc}</p>
+            <p className="text-gray-600 mb-6 leading-relaxed">{t.dashCardDesc}</p>
             <Link
               href="/dashboard?merchantId=demo-merchant-id"
-              className="inline-block w-full py-3 px-6 bg-white text-blue-600 border-2 border-blue-600 font-semibold rounded-lg hover:bg-blue-50 transition-colors"
+              className="inline-block w-full py-4 px-6 bg-white text-franciscan-brown border-2 border-franciscan-brown/20 font-semibold rounded-xl hover:bg-franciscan-brown hover:text-white transition-all shadow-sm"
             >
               {t.dashBtn}
             </Link>
           </div>
         </div>
 
-        <footer className="mt-16 text-sm text-gray-400">
-          Powered by AssignAI • Next.js • Supabase • OpenAI
+        <footer className="mt-20 text-sm text-gray-400 font-mono">
+          Powered by AssignAI • Next.js 15 • OpenAI
         </footer>
       </main>
 
       {/* Floating Chat Button */}
       <a
         href="/chat"
-        className="fixed bottom-6 right-6 w-16 h-16 bg-blue-600 hover:bg-blue-700 text-white rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 z-50 animate-bounce group"
+        className="fixed bottom-8 right-8 w-18 h-18 py-4 px-4 bg-basilica-gold hover:bg-amber-600 text-white rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 z-50 animate-bounce group border-4 border-white"
       >
-        <span className="absolute -top-10 bg-white text-gray-800 text-xs px-2 py-1 rounded shadow opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+        <span className="absolute -top-12 right-0 bg-white text-gray-800 text-xs px-3 py-1.5 rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-bold">
           {t.chatBtn}
         </span>
         <svg
@@ -171,7 +184,7 @@ export default function Home() {
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
-          strokeWidth="2"
+          strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
         >

@@ -22,7 +22,7 @@ async function generateQRCodes() {
     width: 400,
     margin: 2,
     color: {
-      dark: "#0088cc", // Telegram blue
+      dark: "#1e40af", // Assisi Blue
       light: "#ffffff",
     },
   });
@@ -62,19 +62,20 @@ async function generateQRCodes() {
     </style>
 </head>
 <body>
-    <h1>🇮🇹 Assisi AI Concierge</h1>
-    <p class="subtitle">La tua guida intelligente per scoprire Assisi</p>
+    <div class="header">
+        <img src="brand_logo.png" alt="Assisi Logo" style="width: 120px; border-radius: 50%; border: 3px solid #d97706; margin-bottom: 20px;">
+        <h1>🇮🇹 Assisi AI Concierge</h1>
+    </div>
+    <p class="subtitle">Votre guide intelligent à Assise / Your intelligent guide in Assisi</p>
     
     <div class="qr-container">
         <div class="qr-box">
             <img src="telegram-bot.png" alt="Telegram QR">
             <h3>📱 Telegram</h3>
-            <p>Scansiona per aprire il Bot</p>
         </div>
         <div class="qr-box">
             <img src="web-chat.png" alt="Web QR">
-            <h3>💻 Web</h3>
-            <p>Scansiona per la Chat Web</p>
+            <h3>💻 Web App</h3>
         </div>
     </div>
     

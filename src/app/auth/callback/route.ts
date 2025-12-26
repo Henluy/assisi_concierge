@@ -15,6 +15,7 @@ export async function GET(req: NextRequest) {
 
         const { error } = await supabase.auth.verifyOtp({
             token_hash,
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
             type: type as any,
         });
 

@@ -1,6 +1,6 @@
 
 import crypto from 'crypto';
-import { supabase } from './supabase';
+import { createAdminClient } from './supabase';
 
 const SECRET = process.env.COMMISSION_HMAC_SECRET || 'dev-secret-do-not-use-in-prod';
 
@@ -20,6 +20,7 @@ export const generateTrackingLink = (baseUrl: string, merchantId: string, userId
 };
 
 export const trackReferral = async (merchantId: string, userId: string, amount: number = 0) => {
+    const supabase = createAdminClient();
     if (!supabase) return { error: 'Supabase not initialized' };
 
     const { data, error } = await supabase.from('referrals').insert({
