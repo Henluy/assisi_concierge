@@ -60,7 +60,7 @@ export default function PartnersPage() {
                         </p>
                         <div className="flex flex-wrap gap-4">
                             <Link
-                                href="mailto:partners@assisi-concierge.it"
+                                href="/dashboard/register"
                                 className="bg-basilica-gold hover:bg-amber-600 text-white px-10 py-5 rounded-full font-bold text-lg transition-all transform hover:-translate-y-1 shadow-2xl shadow-amber-600/20"
                             >
                                 Diventa Partner
