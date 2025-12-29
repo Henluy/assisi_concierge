@@ -1,0 +1,86 @@
+[
+    {
+        "id": "parking_mojano",
+        "name": "Parcheggio Mojano",
+        "type": "Parcheggio Multipiano",
+        "description": "Parcheggio principale nel centro storico di Assisi. 299 posti, 2 ascensori e scala mobile per accesso diretto alla città.",
+        "practical_info": "Tariffa giornaliera €14. Aperto 24h/24. Vietato GPL. A 100m dalla Basilica di Santa Chiara.",
+        "coords": {
+            "lat": 43.0700,
+            "lng": 12.6175
+        },
+        "source": "sabait.it"
+    },
+    {
+        "id": "parking_porta_nuova",
+        "name": "Parcheggio Porta Nuova",
+        "type": "Parcheggio Multipiano",
+        "description": "Ingresso est del centro storico. Attenzione: scala mobile chiusa da luglio 2025, navette sostitutive disponibili. Nuovi ascensori panoramici previsti per 2026.",
+        "practical_info": "Tariffa giornaliera €14. Aperto 24h/24. Ideale per accesso a Porta Nuova.",
+        "coords": {
+            "lat": 43.0695,
+            "lng": 12.6210
+        },
+        "source": "sabait.it"
+    },
+    {
+        "id": "parking_giovanni_paolo_ii",
+        "name": "Parcheggio Giovanni Paolo II",
+        "type": "Parcheggio Multipiano",
+        "description": "Vicino a Porta San Francesco. Accesso pedonale su viale, nessuna scala mobile.",
+        "practical_info": "Tariffa oraria €2. Giornaliero €14. Altezza max 2,05m. Vietato GPL.",
+        "coords": {
+            "lat": 43.0735,
+            "lng": 12.6050
+        },
+        "source": "sabait.it"
+    },
+    {
+        "id": "parking_matteotti",
+        "name": "Parcheggio Matteotti",
+        "type": "Parcheggio Multipiano",
+        "description": "In cima alla città, posizione centralissima. 390 posti auto a soli 3-5 minuti a piedi dalle principali attrazioni.",
+        "practical_info": "Tariffa giornaliera €14. Aperto 24h/24. Accesso diretto su piazza.",
+        "coords": {
+            "lat": 43.0720,
+            "lng": 12.6155
+        },
+        "source": "sabait.it"
+    },
+    {
+        "id": "parking_san_giacomo",
+        "name": "Parcheggio San Giacomo",
+        "type": "Parcheggio Economico",
+        "description": "Tariffa agevolata €1/ora. Posizione periferica ma vicino a Via Albornoz (parcheggio gratuito).",
+        "practical_info": "15-20 min a piedi dal centro. Ottimo per chi vuole risparmiare.",
+        "coords": {
+            "lat": 43.0745,
+            "lng": 12.6100
+        },
+        "source": "comune.assisi.pg.it"
+    },
+    {
+        "id": "parking_santa_maria_angeli",
+        "name": "Parcheggio Santa Maria degli Angeli",
+        "type": "Parcheggio Saba",
+        "description": "Il più economico (da €0,80/ora). Ideale per visitare la Basilica della Porziuncola.",
+        "practical_info": "Navetta disponibile per Assisi centro (15-20 min a piedi). Gestione Saba, 24h/24.",
+        "coords": {
+            "lat": 43.0580,
+            "lng": 12.5805
+        },
+        "source": "sabait.it"
+    },
+    {
+        "id": "info_ztl_assisi",
+        "name": "ZTL Assisi Centro Storico",
+        "type": "Regolamento Traffico",
+        "description": "Zona Traffico Limitato attiva in periodi specifici: 1 agosto-31 ottobre, 6 dicembre-15 gennaio, feste e ponti. Orari tipici 7:00-21:00.",
+        "practical_info": "I veicoli privati non residenti sono vietati durante attivazione. Parcheggiare fuori ZTL (tutti i parcheggi citati sono esterni). Permessi temporanei solo per carico/scarico presso hotel (richiedere in anticipo).",
+        "coords": {
+            "lat": 43.0710,
+            "lng": 12.6150
+        },
+        "source": "comune.assisi.pg.it"
+    }
+]

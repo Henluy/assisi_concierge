@@ -1,0 +1,86 @@
+[
+    {
+        "id": "dish_torta_testo",
+        "name": "Torta al Testo",
+        "type": "Pane / Focaccia",
+        "description": "Antico pane piatto umbro cotto su un disco di ghisa arroventato (testo). Una tradizione secolare nata come sostituto quotidiano del pane.",
+        "authenticity": "Ingredienti poveri: farina, acqua, sale, bicarbonato. Farcita tipicamente con salsiccia e verdura o salumi umbri.",
+        "sources": [
+            "visit-assisi.it",
+            "exploring-umbria.com"
+        ]
+    },
+    {
+        "id": "dish_strangozzi",
+        "name": "Strangozzi",
+        "type": "Pasta Artigianale",
+        "description": "Pasta lunga senza uova, simile a fettucce ruvide. Il nome deriva dai lacci ('stringhe') delle scarpe.",
+        "authenticity": "Incarano la cucina povera ribelle. Ad Assisi sono serviti obbligatoriamente al tartufo nero del Subasio.",
+        "sources": [
+            "visit-assisi.it",
+            "exploring-umbria.com"
+        ]
+    },
+    {
+        "id": "dish_rocciata",
+        "name": "Rocciata",
+        "type": "Dolce Tradizionale",
+        "description": "Simile a uno strudel arrotolato con ripieno di mele, noci, fichi secchi e uva passa. Dolce tipico delle festività di Ognissanti e Natale.",
+        "authenticity": "Legata alla memoria collettiva locale ('Rocciata di San Francesco'). Ingredienti stagionali dell'Umbria.",
+        "sources": [
+            "visit-assisi.it",
+            "assisinews.it"
+        ]
+    },
+    {
+        "id": "dish_mostaccioli",
+        "name": "Mostaccioli",
+        "type": "Biscotto",
+        "description": "Biscotti romboidali medievali a base di miele, mandorle e mosto d'uva. Legati indissolubilmente all'ultima richiesta di San Francesco.",
+        "authenticity": "Ricetta medievale senza uova né burro. Simbolo della spiritualità e cultura assisana.",
+        "sources": [
+            "visit-assisi.it"
+        ]
+    },
+    {
+        "id": "dish_pan_nociato",
+        "name": "Pan Nociato (Pancaciato)",
+        "type": "Pane Speciale",
+        "description": "Pane salato autunnale arricchito con pecorino, pepe e gherigli di noce. Tradizionale per la festa di San Martino.",
+        "authenticity": "Cucina di recupero rurale. Utilizza noci dei boschi umbri e pecorino stagionato.",
+        "sources": [
+            "visit-assisi.it"
+        ]
+    },
+    {
+        "id": "dish_oca_arrosto",
+        "name": "Oca Arrosto",
+        "type": "Carne / Arrosto",
+        "description": "Piatto delle grandi occasioni rurali (trebbiatura, Ferragosto). Celebre a Bettona e Torchiagina.",
+        "authenticity": "Cottura lenta con aromi locali (finocchietto, salvia) e l'uso dell'orecchio di maiale per insaporire.",
+        "sources": [
+            "assisinews.it",
+            "marilenabadolato.it"
+        ]
+    },
+    {
+        "id": "dish_porchetta_costano",
+        "name": "Porchetta di Costano",
+        "type": "Carne / Norcineria",
+        "description": "Maialino disossato e speziato, eccellenza della frazione di Costano con oltre 50 anni di storia.",
+        "authenticity": "Artigianalità pura (Luigi Lunghi), marinatura con finocchio selvatico locale e cottura lenta in forno a legna.",
+        "sources": [
+            "tripadvisor.it"
+        ]
+    },
+    {
+        "id": "dish_spezzatino_cinghiale",
+        "name": "Spezzatino di Cinghiale",
+        "type": "Cacciagione",
+        "description": "Icona della cucina boschiva del Subasio. Carne marinata nel vino rosso e cotta lentamente in umido.",
+        "authenticity": "Piatto comunitario della stagione di caccia, servito spesso con polenta o torta al testo.",
+        "sources": [
+            "exploring-umbria.com"
+        ]
+    }
+]

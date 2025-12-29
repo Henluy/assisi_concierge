@@ -1,0 +1,208 @@
+[
+    {
+        "id": "ext-1",
+        "name": "Oratorio di San Francesco Piccolino",
+        "type": "Oratorio / Luogo Natale",
+        "description": "Identificato dalla tradizione come il luogo della nascita di San Francesco. Risale al XIII secolo, fondato da Piccardo d'Angelo. Restaurato nel 1926 per recuperare le fattezze originali di una stalla medievale.",
+        "secret_details": [
+            "Iscrizione 'Hoc oratorium fuit bovis et asini stabulum' sulla facciata.",
+            "Frammenti di affreschi del XIV secolo raffiguranti Donna Pica.",
+            "Pavimento situato a un livello inferiore rispetto alla strada."
+        ],
+        "coords": {
+            "lat": 43.0708,
+            "lng": 12.6150
+        },
+        "opening_hours": "2026: Lun-Sab 09:00-16:00, Dom 12:30-15:30 (Aprile-Ottobre).",
+        "sources": [
+            "https://www.visit-assisi.it/monumenti/edifici-religiosi/oratorio-di-san-francesco-piccolino/"
+        ]
+    },
+    {
+        "id": "ext-2",
+        "name": "Chiesa Nuova",
+        "type": "Chiesa / Santuario Paternale",
+        "description": "Costruita tra il 1615 e il 1621 sul sito della casa paterna dei Bernardone per iniziativa di Padre Antonio de Trejo e con il sostegno di Filippo III di Spagna. L'architettura a croce greca con cupola ottagonale è ispirata a Sant'Eligio degli Orefici a Roma. Gli interni sono decorati da cicli di affreschi del XVII secolo di Cesare Sermei e Vincenzo Giorgetti.",
+        "secret_details": [
+            "Carcere paternale conservato in un pilastro a sinistra dell'ingresso.",
+            "Simbologia del Sogno delle Armi con croci spirituali negli affreschi del Sermei.",
+            "Fondaco sotterraneo originale della famiglia Bernardone."
+        ],
+        "coords": {
+            "lat": 43.0705,
+            "lng": 12.6152
+        },
+        "opening_hours": "2026: Tutti i giorni 08:00-12:30, 14:30-19:00 (Estivo); fino alle 18:00 (Invernale).",
+        "sources": [
+            "https://www.visit-assisi.it/monumenti/edifici-religiosi/chiesa-nuova/",
+            "https://assisiofm.it/santuari/chiesa-nuova/"
+        ]
+    },
+    {
+        "id": "ext-3",
+        "name": "Santo Stefano",
+        "type": "Chiesa Romanica",
+        "description": "Esempio puro di romanico minore del XII secolo, Santo Stefano si distingue per la sua semplicità architettonica e la navata unica con archi a sesto acuto di transizione. È un luogo di profonda meditazione francescana, situato nei vicoli alti di Assisi, rimasto pressoché intatto nella sua struttura medievale originale.",
+        "secret_details": [
+            "Leggenda della Campana dell'Agonia che suonò al transito del Santo.",
+            "Frammento di affresco del XIV secolo con committenti borghesi.",
+            "Feritoia della luce orientata per l'equinozio di primavera."
+        ],
+        "coords": {
+            "lat": 43.0736,
+            "lng": 12.6125
+        },
+        "opening_hours": "2026: Lun-Sab 09:00-16:00; Domenica variabile.",
+        "sources": [
+            "https://www.visit-assisi.it/en/monuments/religious-buildings/church-of-santo-stefano/",
+            "https://www.assisinforma.it/sez-arte/chiese_5.htm"
+        ]
+    },
+    {
+        "id": "ext-4",
+        "name": "San Damiano",
+        "type": "Santuario Francescano / Clariano",
+        "description": "Luogo della vocazione di Francesco nel 1205 e prima sede dell'ordine di Santa Chiara. La chiesa risale all'VIII-IX secolo e fu restaurata da Francesco nel 1212. Comprende il coro delle Povere Dame e l'oratorio dove morì Santa Chiara. È il sito di composizione del Cantico delle Creature.",
+        "secret_details": [
+            "Crocifisso di San Damiano (copia) con iconografia del Cristo trionfante.",
+            "Scatola d'avorio originale utilizzata da Chiara contro i Saraceni.",
+            "Lanterne dipinte nell'abside simboleggianti la luce del mondo clariano."
+        ],
+        "coords": {
+            "lat": 43.0625,
+            "lng": 12.6208
+        },
+        "opening_hours": "2026: 06:15-12:00 e 14:00-19:45 (Estivo). Chiuso 12-15 Gennaio 2026.",
+        "sources": [
+            "https://www.santuaritaliani.it/santuario/s-damiano/",
+            "https://www.santuariosandamiano.org/"
+        ]
+    },
+    {
+        "id": "ext-5",
+        "name": "Abbazia di San Pietro",
+        "type": "Complesso Monastico",
+        "description": "Fondata nel X secolo dai Benedettini e ricostruita nel XIII secolo dai Cistercensi, l'abbazia è un capolavoro del romanico umbro. Presenta una facciata tripartita con tre rosoni e un interno solenne che custodisce le reliquie di San Vittorino e di altri martiri locali.",
+        "secret_details": [
+            "Fiore della vita a sei petali inciso vicino all'ingresso della cripta.",
+            "Cupola interna formata da 31 file concentriche di conci aggettanti.",
+            "Affreschi del XIII secolo con scene di caccia profane in una cappella absidale."
+        ],
+        "coords": {
+            "lat": 43.0708,
+            "lng": 12.6111
+        },
+        "opening_hours": "2026: 07:30-19:00 (Estivo); 07:30-18:00 (Invernale).",
+        "sources": [
+            "https://www.visit-assisi.it/monumenti/edifici-religiosi/abbazia-di-san-pietro/",
+            "https://cultura.gov.it/luogo/museo-di-san-pietro-e-cripta-di-san-vittorino"
+        ]
+    },
+    {
+        "id": "ext-6",
+        "name": "Sacro Tugurio di Rivotorto",
+        "type": "Santuario / Sito UNESCO",
+        "description": "Prima dimora stabile di San Francesco e dei suoi compagni tra il 1208 e il 1211. La struttura attuale è una chiesa neogotica che racchiude i resti delle capanne originali. Qui Francesco scrisse la 'Prototoregola' e partì per Roma per l'approvazione papale.",
+        "secret_details": [
+            "12 tele di Cesare Sermei del 1653 sulla vita quotidiana dei primi frati.",
+            "Statua dormiente del XVIII secolo nel 'Tugurio' originale.",
+            "Vicinanza al Cimitero Militare Inglese per una riflessione sul sacrificio."
+        ],
+        "coords": {
+            "lat": 43.0486,
+            "lng": 12.6125
+        },
+        "opening_hours": "2026: 07:00-12:30 e 14:30-19:30.",
+        "sources": [
+            "https://santuariorivotortoassisi.org/il-santuario/",
+            "https://www.viaggiareinumbria.com/sacro-tugurio-chiesa-rivotorto/"
+        ]
+    },
+    {
+        "id": "rest_pallotta",
+        "name": "Trattoria Pallotta",
+        "type": "Trattoria Storica",
+        "description": "Istituzione di Assisi dal 1860, situata sotto la suggestiva Volta Pinta. Gestione familiare da generazioni, propone cucina umbra verace in un ambiente rinascimentale.",
+        "secret_local": "Punto di riferimento dei residenti per gli strangozzi fatti in casa e il piccione alla ghiotta. Atmosfera autentica lontana dai circuiti turistici di massa.",
+        "coords": {
+            "lat": 43.0718,
+            "lng": 12.6152
+        },
+        "sources": [
+            "trattoriapallotta.it",
+            "martaalunni.com"
+        ]
+    },
+    {
+        "id": "rest_erminio",
+        "name": "Trattoria da Erminio",
+        "type": "Ristorante Tradizionale",
+        "description": "Attiva da 60 anni nei vicoli alti di Assisi. Celebre per il focolare sempre acceso e le carni alla brace cotte a vista.",
+        "secret_local": "Accoglienza familiare e torta al testo calda sfornata al momento. Da provare le lumache in umido.",
+        "coords": {
+            "lat": 43.0730,
+            "lng": 12.6120
+        },
+        "sources": [
+            "trattoriadaerminio.it"
+        ]
+    },
+    {
+        "id": "rest_buca",
+        "name": "Ristorante Buca di San Francesco",
+        "type": "Ristorante Storico",
+        "description": "Nato negli anni '50 in antichi locali del Sacro Convento. Ambiente medievale con volte in pietra e ricette immutate da decenni.",
+        "secret_local": "Famoso per gli gnocchi fatti in casa e il piccione all'assisana (salsa alla ghiotta).",
+        "coords": {
+            "lat": 43.0742,
+            "lng": 12.6065
+        },
+        "sources": [
+            "airial.travel",
+            "stradadeivinidelcantico.it"
+        ]
+    },
+    {
+        "id": "shop_sensi",
+        "name": "Pasticceria Sensi",
+        "type": "Pasticceria Artigianale",
+        "description": "Eccellenza assisana dal 1969. Custode dei dolci tipici come la rocciata, i mostaccioli e il pancaciato dolce.",
+        "secret_local": "La pasticceria più amata dai residenti. Ingredienti locali come mandorle di Nocera e miele umbro.",
+        "coords": {
+            "lat": 43.0715,
+            "lng": 12.6140
+        },
+        "sources": [
+            "pasticceriasensi.it",
+            "touringclub.it"
+        ]
+    },
+    {
+        "id": "rest_elide",
+        "name": "Trattoria da Elide",
+        "type": "Ristorante Famigliare",
+        "description": "Storica locanda vicino alla Porziuncola (S. Maria degli Angeli) dal 1960. Cucina di nonna Elide tramandata alla terza generazione.",
+        "secret_local": "Celebre per le tagliatelle all'oca e l'oca in porchetta. Frequentato da VIP e residenti fin dalle origini.",
+        "coords": {
+            "lat": 43.0581,
+            "lng": 12.5800
+        },
+        "sources": [
+            "viabacco.it"
+        ]
+    },
+    {
+        "id": "shop_lunghi",
+        "name": "Norcineria Lunghi (Porchetta di Costano)",
+        "type": "Norcineria / Bottega Storica",
+        "description": "La famiglia Lunghi detiene l'arte della porchetta di Costano da oltre 50 anni. Produttori artigianali vincitori di numerosi premi.",
+        "secret_local": "Maialino nostrano cotto in forno a legna con tanto finocchio selvatico dei colli circostanti.",
+        "coords": {
+            "lat": 43.0645,
+            "lng": 12.5510
+        },
+        "sources": [
+            "tripadvisor.it"
+        ]
+    }
+]

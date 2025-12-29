@@ -37,5 +37,155 @@
             "lat": 43.0711,
             "lng": 12.6053
         }
+    },
+    {
+        "id": "event_banksy_2026",
+        "name": "Mostra Banksy: 'Peace on Earth'",
+        "type": "Mostra d'Arte",
+        "description": "Proroga straordinaria della grande mostra dello street artist più famoso del mondo. Oltre 100 opere esposte nella suggestiva fortezza medievale. Il contrasto tra le pietre antiche e l'arte di guerriglia urbana crea un'atmosfera unica.",
+        "start_date": "2026-01-01",
+        "end_date": "2026-01-11",
+        "location": "Rocca Maggiore, Assisi",
+        "coords": {
+            "lat": 43.0734,
+            "lng": 12.6138
+        },
+        "guide_tip": "Acquista il biglietto online per evitare code. La vista su Assisi dalla Rocca al tramonto, dopo la mostra, è imperdibile. Indossa scarpe comode per la salita.",
+        "info_url": "https://www.visit-assisi.it"
+    },
+    {
+        "id": "event_ostensione_2026",
+        "name": "Ostensione del Corpo di San Francesco (Evento Centenario)",
+        "type": "Evento Religioso Unico",
+        "description": "Evento storico eccezionale per l'ottavo centenario della morte del Santo. Le spoglie mortali di San Francesco saranno visibili ai fedeli nella Chiesa Inferiore, ai piedi dell'altare papale. Non accadeva da secoli in questa forma pubblica.",
+        "start_date": "2026-02-22",
+        "end_date": "2026-03-22",
+        "location": "Basilica di San Francesco (Chiesa Inferiore)",
+        "coords": {
+            "lat": 43.0740,
+            "lng": 12.6057
+        },
+        "guide_tip": "Prenotazione OBBLIGATORIA e gratuita sul sito ufficiale 'San Francesco Vive'. Aspettati controlli di sicurezza rigorosi e file. Non portare zaini ingombranti.",
+        "info_url": "https://www.sanfrancescovive.org"
+    },
+    {
+        "id": "event_settimana_santa_2026",
+        "name": "Settimana Santa (Riti del Triduo Pasquale)",
+        "type": "Evento Religioso/Tradizionale",
+        "description": "Include la Domenica delle Palme e i suggestivi riti del Venerdì Santo. Il momento più toccante è la 'Processione del Cristo Morto' (Scavigliazione) la sera del Venerdì Santo, che attraversa la città illuminata dalle fiaccole.",
+        "start_date": "2026-03-29",
+        "end_date": "2026-04-04",
+        "location": "Cattedrale di San Rufino e Basilica di San Francesco",
+        "coords": {
+            "lat": 43.0706,
+            "lng": 12.6173
+        },
+        "guide_tip": "Per la processione del Venerdì Santo (3 aprile 2026), posizionati lungo Via San Francesco verso le 20:30. Il silenzio è d'obbligo e l'atmosfera è molto mistica.",
+        "info_url": "https://www.assisi.com/eventi/settimana-santa-ad-assisi/"
+    },
+    {
+        "id": "event_pasqua_2026",
+        "name": "Pasqua di Resurrezione",
+        "type": "Evento Religioso",
+        "description": "Messa solenne della Resurrezione. La città si sveglia con il suono delle campane a festa. È il periodo di massima affluenza turistica primaverile.",
+        "start_date": "2026-04-05",
+        "end_date": "2026-04-05",
+        "location": "Basiliche di San Francesco e Santa Maria degli Angeli",
+        "coords": {
+            "lat": 43.0740,
+            "lng": 12.6057
+        },
+        "guide_tip": "La messa delle 10:30 in Basilica Superiore è la più affollata; arriva almeno un'ora prima. Perfetto per il pranzo pasquale umbro (torta al formaggio e capocollo).",
+        "info_url": "https://www.diocesiassisi.it"
+    },
+    {
+        "id": "event_calendimaggio_2026",
+        "name": "Calendimaggio",
+        "type": "Rievocazione Storica",
+        "description": "Spettacolare sfida medievale tra la 'Nobilissima Parte de Sopra' e la 'Magnifica Parte de Sotto'. La città torna al 1300 con cortei, bandi di sfida, cori e scene di vita medievale notturne nei vicoli.",
+        "start_date": "2026-05-06",
+        "end_date": "2026-05-09",
+        "location": "Piazza del Comune e vicoli del centro storico",
+        "coords": {
+            "lat": 43.0718,
+            "lng": 12.6152
+        },
+        "guide_tip": "I posti in tribuna in Piazza del Comune vanno prenotati mesi prima. Se non hai il biglietto, goditi le sfilate spontanee nei rioni (Parte de Sotto vicino a San Pietro, Parte de Sopra vicino al Duomo).",
+        "info_url": "https://www.calendimaggiodiassisi.com"
+    },
+    {
+        "id": "event_lavanda_2026",
+        "name": "Festa della Lavanda",
+        "type": "Natura/Fiera",
+        "description": "Il Lavandeto di Assisi apre i suoi campi per la fioritura. Mostra mercato, visite guidate ai campi viola con lo sfondo di Assisi, e cene a tema.",
+        "start_date": "2026-06-13",
+        "end_date": "2026-07-05",
+        "location": "Il Lavandeto di Assisi (Castelnuovo)",
+        "coords": {
+            "lat": 43.0378,
+            "lng": 12.5786
+        },
+        "guide_tip": "Le date clou sono i weekend (13-14, 20-21, 27-28 giugno e 4-5 luglio). Vai al tramonto per le foto migliori con la luce dorata sulla lavanda e la Basilica sullo sfondo.",
+        "info_url": "https://www.illavandetodiassisi.it"
+    },
+    {
+        "id": "event_palio_san_rufino_2026",
+        "name": "Palio di San Rufino",
+        "type": "Rievocazione Storica",
+        "description": "Torneo di balestrieri in onore del patrono di Assisi (San Rufino). Mercatino medievale e spettacoli di sbandieratori.",
+        "start_date": "2026-08-27",
+        "end_date": "2026-08-30",
+        "location": "Piazza San Rufino",
+        "coords": {
+            "lat": 43.0706,
+            "lng": 12.6173
+        },
+        "guide_tip": "Meno caotico del Calendimaggio ma molto autentico. La gara di tiro con la balestra si svolge la domenica pomeriggio. Ottimo per famiglie.",
+        "info_url": "https://www.balestrieriassisi.com"
+    },
+    {
+        "id": "event_wte_2026",
+        "name": "World Tourism Event 2026 (WTE)",
+        "type": "Fiera/Cultura",
+        "description": "Salone mondiale del turismo dei siti Patrimonio UNESCO. Torna ad Assisi proprio per il centenario francescano.",
+        "start_date": "2026-09-24",
+        "end_date": "2026-09-25",
+        "location": "Assisi (Sedi varie/Palazzo Monte Frumentario)",
+        "coords": {
+            "lat": 43.0745,
+            "lng": 12.6090
+        },
+        "guide_tip": "Evento più tecnico, ma spesso offre stand e materiali interessanti per chi ama viaggiare nei siti UNESCO.",
+        "info_url": "https://www.wtevent.it"
+    },
+    {
+        "id": "event_san_francesco_2026",
+        "name": "Festa di San Francesco (Transito e Solennità)",
+        "type": "Evento Religioso Nazionale",
+        "description": "Celebrazioni del Patrono d'Italia. Il 3 ottobre sera si ricorda il 'Transito' (la morte), il 4 ottobre è la festa solenne con l'accensione della Lampada Votiva da parte di una regione italiana.",
+        "start_date": "2026-10-03",
+        "end_date": "2026-10-04",
+        "location": "Basilica di Santa Maria degli Angeli e Basilica di San Francesco",
+        "coords": {
+            "lat": 43.0583,
+            "lng": 12.5804
+        },
+        "guide_tip": "Il 3 ottobre sera alla Porziuncola è il momento più emozionante. Per il 4 ottobre, se non hai pass ufficiali, preparati a guardare la cerimonia dai maxischermi esterni. Folla immensa.",
+        "info_url": "https://www.sanfrancesco.org"
+    },
+    {
+        "id": "event_pax_mundi_2026",
+        "name": "Assisi Pax Mundi",
+        "type": "Musica Sacra/Cultura",
+        "description": "Rassegna internazionale di Musica Sacra Francescana. Cori da tutto il mondo si esibiscono nei luoghi sacri della città. (Date stimate basate sulla ricorrenza annuale, in attesa di programma definitivo Centenario).",
+        "start_date": "2026-10-15",
+        "end_date": "2026-10-18",
+        "location": "Luoghi Francescani (San Rufino, Basilica, S. Pietro)",
+        "coords": {
+            "lat": 43.0725,
+            "lng": 12.6130
+        },
+        "guide_tip": "I concerti sono solitamente gratuiti. Il concerto di chiusura (spesso la domenica pomeriggio o sera in Basilica Superiore) è imperdibile per l'acustica.",
+        "info_url": "https://www.assisipaxmundi.org"
     }
 ]
