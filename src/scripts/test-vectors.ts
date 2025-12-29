@@ -22,12 +22,12 @@ const runTests = async () => {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     res2.forEach((r: any) => console.log(` - [${r.similarity.toFixed(4)}] ${r.metadata.name}`));
 
-    // 7. Logistics (Parking)
-    console.log('\n7. Query: "Dove posso parcheggiare ad Assisi ?"');
-    const res7 = await searchKnowledge("Dove posso parcheggiare ad Assisi ?");
-    console.log(`Found ${res7.length} results.`);
+    // 8. Hidden Gems (Bosco)
+    console.log('\n8. Query: "Bosco di San Francesco Pistoletto"');
+    const res8 = await searchKnowledge("Bosco di San Francesco Pistoletto");
+    console.log(`Found ${res8.length} results.`);
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    res7.forEach((r: any) => console.log(` - [${r.similarity.toFixed(4)}] ${r.metadata.name}`));
+    res8.forEach((r: any) => console.log(` - [${r.similarity.toFixed(4)}] ${r.metadata.name}`));
 
     console.log('\nTests completed.');
 };

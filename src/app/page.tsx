@@ -164,6 +164,50 @@ export default function Home() {
           </div>
         </div>
 
+        {/* Discovery Sections */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-12">
+          {/* Novità 2026 Section */}
+          <div className="bg-white/40 backdrop-blur-sm p-6 rounded-2xl border border-basilica-gold/10 text-left">
+            <h3 className="text-lg font-heading font-bold text-assisi-blue mb-4 flex items-center gap-2">
+              📅 Novità del Centenario 2026
+            </h3>
+            <ul className="space-y-3 text-sm text-gray-700">
+              <li className="flex gap-2">
+                <span className="text-basilica-gold">✨</span>
+                <span><b>Ostensione di San Francesco:</b> Programma completo per il Giubileo.</span>
+              </li>
+              <li className="flex gap-2">
+                <span className="text-basilica-gold">✨</span>
+                <span><b>WTE 2026:</b> World Tourism Event torna ad Assisi.</span>
+              </li>
+              <li className="flex gap-2">
+                <span className="text-basilica-gold">✨</span>
+                <span><b>Calendimaggio:</b> Edizione speciale degli 800 anni.</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* Guida Pratica Section */}
+          <div className="bg-white/40 backdrop-blur-sm p-6 rounded-2xl border border-assisi-blue/10 text-left">
+            <h3 className="text-lg font-heading font-bold text-assisi-blue mb-4 flex items-center gap-2">
+              🚗 Guida Pratica Assisi
+            </h3>
+            <div className="space-y-3">
+              <p className="text-sm text-gray-700">
+                Ottieni info immediate su:
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">Parcheggi 2025/26</span>
+                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">Orari ZTL</span>
+                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">Ascensori Porta Nuova</span>
+              </div>
+              <p className="text-xs text-gray-500 italic mt-2">
+                * Chiedi al Concierge: &quot;Dove parcheggio oggi?&quot;
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Partners CTA Section */}
         <div className="max-w-3xl mx-auto mt-16 bg-gradient-to-r from-assisi-blue/5 to-basilica-gold/10 rounded-2xl p-8 border border-assisi-blue/10">
           <h3 className="text-xl font-heading font-bold text-assisi-blue mb-2">

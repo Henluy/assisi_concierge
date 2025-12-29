@@ -21,11 +21,24 @@ export default function RegisterPage() {
         e.preventDefault();
         setIsSubmitting(true);
 
-        // Simulate form submission (in production, this would send to an API)
-        await new Promise(resolve => setTimeout(resolve, 1500));
+        try {
+            const response = await fetch('/api/partners/register', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData)
+            });
 
-        setIsSubmitting(false);
-        setIsSubmitted(true);
+            if (response.ok) {
+                setIsSubmitted(true);
+            } else {
+                alert('Errore durante l\'invio. Riprova più tardi o contattaci via email.');
+            }
+        } catch (error) {
+            console.error('Error submitting form:', error);
+            alert('Errore di connessione. Riprova più tardi.');
+        } finally {
+            setIsSubmitting(false);
+        }
     };
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {

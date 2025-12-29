@@ -3,7 +3,7 @@
         "id": "ext-1",
         "name": "Oratorio di San Francesco Piccolino",
         "type": "Oratorio / Luogo Natale",
-        "description": "Identificato dalla tradizione come il luogo della nascita di San Francesco. Risale al XIII secolo, fondato da Piccardo d'Angelo. Restaurato nel 1926 per recuperare le fattezze originali di una stalla medievale.",
+        "description": "Identificato dalla traditione come il luogo della nascita di San Francesco. Risale al XIII secolo, fondato da Piccardo d'Angelo. Restaurato nel 1926 per recuperare le fattezze originali di una stalla medievale.",
         "secret_details": [
             "Iscrizione 'Hoc oratorium fuit bovis et asini stabulum' sulla facciata.",
             "Frammenti di affreschi del XIV secolo raffiguranti Donna Pica.",
@@ -203,6 +203,59 @@
         },
         "sources": [
             "tripadvisor.it"
+        ]
+    },
+    {
+        "id": "ext-7",
+        "name": "Bosco di San Francesco",
+        "type": "Bene FAI / Natura",
+        "description": "Un percorso tra natura, storia e arte ai piedi della Basilica. Gestito dal FAI, offre un'esperienza di silenzio e contemplazione unica.",
+        "secret_details": [
+            "Terzo Paradiso: opera di land-art di Michelangelo Pistoletto con 121 ulivi.",
+            "Antico Monastero di Santa Croce.",
+            "Accesso superiore dalla Piazza Superiore di San Francesco."
+        ],
+        "coords": {
+            "lat": 43.0760,
+            "lng": 12.6055
+        },
+        "opening_hours": "09:00 - 19:00 (Marzo-Ottobre), 10:00 - 16:00 (Novembre-Febbraio).",
+        "sources": [
+            "https://fondoambiente.it/luoghi/bosco-di-san-francesco"
+        ]
+    },
+    {
+        "id": "ext-8",
+        "name": "Rocca Minore (La Rocchicciola)",
+        "type": "Monumento / Fortezza",
+        "description": "Fortezza trecentesca situata sul colle adiacente alla Rocca Maggiore. Più piccola ma estremamente suggestiva.",
+        "secret_details": [
+            "Camminamento murario segreto che la collega alla Rocca Maggiore.",
+            "Vista privilegiata sulla Basilica di Santa Chiara."
+        ],
+        "coords": {
+            "lat": 43.0735,
+            "lng": 12.6180
+        },
+        "sources": [
+            "https://www.visit-assisi.it/monumenti/edifici-militari/rocca-minore/"
+        ]
+    },
+    {
+        "id": "ext-9",
+        "name": "Fonte di Moiano",
+        "type": "Sito Storico / Fontana",
+        "description": "Antica fonte del 1312 situata sulla via che collegava Assisi a Spello. Magnifico esempio di architettura idraulica medievale.",
+        "secret_details": [
+            "Struttura a portico con tre arcate a sesto acuto.",
+            "Luogo storico di sosta per pellegrini e lavandaie."
+        ],
+        "coords": {
+            "lat": 43.0675,
+            "lng": 12.6185
+        },
+        "sources": [
+            "https://www.assisinforma.it/sez-arte/fonti_1.htm"
         ]
     }
 ]
