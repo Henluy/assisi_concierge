@@ -164,8 +164,27 @@ export default function Home() {
           </div>
         </div>
 
-        <footer className="mt-20 text-sm text-gray-400 font-mono">
-          Powered by AssignAI • Next.js 15 • OpenAI
+        {/* Partners CTA Section */}
+        <div className="max-w-3xl mx-auto mt-16 bg-gradient-to-r from-assisi-blue/5 to-basilica-gold/10 rounded-2xl p-8 border border-assisi-blue/10">
+          <h3 className="text-xl font-heading font-bold text-assisi-blue mb-2">
+            🏨 Sei un Hotel o un Commerciante?
+          </h3>
+          <p className="text-gray-600 mb-4">
+            Scopri come integrare l&apos;AI Concierge nella tua attività e aumentare le tue prenotazioni.
+          </p>
+          <Link
+            href="/partners"
+            className="inline-block py-3 px-6 bg-basilica-gold text-white font-semibold rounded-xl hover:bg-amber-600 transition-colors shadow-md"
+          >
+            Diventa Partner →
+          </Link>
+        </div>
+
+        <footer className="mt-20 text-sm text-gray-400 font-mono flex flex-col items-center gap-2">
+          <span>Powered by AssignAI • Next.js 15 • OpenAI</span>
+          <Link href="/partners" className="text-assisi-blue hover:underline">
+            Programma Partner B2B
+          </Link>
         </footer>
       </main>
 
