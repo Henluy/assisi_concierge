@@ -1,0 +1,110 @@
+{
+    "common": {
+        "backHome": "← Back",
+        "loading": "Loading...",
+        "error": "Error",
+        "save": "Save",
+        "cancel": "Cancel",
+        "search": "Search...",
+        "all": "All",
+        "askConcierge": "Talk to Concierge"
+    },
+    "auth": {
+        "welcomeBack": "Welcome Back",
+        "welcome": "Welcome",
+        "loginSubtitle": "Access your travel diary",
+        "registerSubtitle": "Create your traveler profile",
+        "login": "Login",
+        "register": "Sign Up",
+        "email": "Email",
+        "password": "Password",
+        "magicLink": "Magic Link",
+        "sendMagicLink": "Send Link",
+        "createAccount": "Create Account",
+        "processing": "Processing...",
+        "magicLinkSent": "✅ Link sent! Check your email.",
+        "confirmEmail": "✅ Check your email to confirm.",
+        "pendingApproval": "⏳ Your account is pending approval by an administrator.",
+        "continueWithGoogle": "Continue with Google"
+    },
+    "map": {
+        "title": "Interactive Map",
+        "placesToDiscover": "places to discover",
+        "searchPlace": "Search a place...",
+        "getDirections": "Get Directions",
+        "askAI": "Ask the AI"
+    },
+    "chat": {
+        "title": "AI Concierge",
+        "placeholder": "Ask your question about Assisi...",
+        "send": "Send",
+        "thinking": "Thinking...",
+        "saveToFavorites": "Save",
+        "welcomeMessage": "Hello! I'm your AI concierge for Assisi. How can I help you?"
+    },
+    "myTravels": {
+        "title": "My Travel Hub",
+        "subtitle": "Your favorites and conversations",
+        "favorites": "My Favorites",
+        "chatHistory": "Chat History",
+        "noFavorites": "No favorites yet",
+        "noChats": "No conversations yet",
+        "startChatting": "Start chatting",
+        "logout": "Logout"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "welcome": "Welcome",
+        "stats": "Statistics",
+        "referrals": "Referrals",
+        "revenue": "Revenue",
+        "recentActivity": "Recent Activity"
+    },
+    "login": {
+        "title": "Merchant Area",
+        "subtitle": "Access your dashboard",
+        "chooseMethod": "Choose your login method",
+        "noAccount": "No account yet?",
+        "createPartner": "Create a partner account"
+    },
+    "callback": {
+        "title": "Finalize Login",
+        "aboutToSignIn": "You are about to sign in.",
+        "clickToFinalize": "Click below to secure your session.",
+        "finalizeBtn": "Finalize Login",
+        "missingCode": "Missing code. Please request a new link.",
+        "welcomeBack": "Welcome back!",
+        "redirecting": "Redirecting...",
+        "backToLogin": "Back to Login"
+    },
+    "home": {
+        "subtitle": "Your intelligent tourist guide in Assisi.",
+        "description": "Discover the best restaurants, secret spots, and local stories with our AI.",
+        "botTitle": "🤖 Telegram Chatbot",
+        "botDesc": "Ask your questions and get instant answers.",
+        "botBtn": "Launch Bot",
+        "mapTitle": "🗺️ Interactive Map",
+        "mapDesc": "Explore all places in Assisi on a map.",
+        "mapBtn": "Open Map",
+        "travelerTitle": "🌍 Traveler Hub",
+        "travelerDesc": "Save your favorites and view chat history.",
+        "travelerBtn": "Login / Sign Up",
+        "merchantTitle": "📊 Merchant Area",
+        "merchantDesc": "Track your statistics and commissions.",
+        "merchantBtn": "Access Dashboard",
+        "newsTitle": "📅 2026 Centenary News",
+        "newsItem1": "Ostension of St. Francis: Full program.",
+        "newsItem2": "WTE 2026: World Tourism Event returns.",
+        "newsItem3": "Calendimaggio: Special 800th anniversary edition.",
+        "guideTitle": "🚗 Assisi Practical Guide",
+        "guideIntro": "Get instant info on:",
+        "guideAsk": "Ask the Concierge: \"Where can I park today?\"",
+        "guideParking": "Parking 2025/26",
+        "guideZtl": "ZTL Hours",
+        "guideLifts": "Porta Nuova Lifts",
+        "b2bTitle": "🏨 Are you a Hotel or Merchant?",
+        "b2bDesc": "Discover how to integrate the AI Concierge.",
+        "b2bBtn": "Become a Partner →",
+        "b2bProgram": "B2B Partner Program"
+    }
+}

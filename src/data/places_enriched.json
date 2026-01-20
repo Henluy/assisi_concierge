@@ -1,0 +1,5839 @@
+[
+  {
+    "id": "ext-1",
+    "name": "Oratorio di San Francesco Piccolino",
+    "type": "Oratorio / Luogo Natale",
+    "description": "Identificato dalla traditione come il luogo della nascita di San Francesco. Risale al XIII secolo, fondato da Piccardo d'Angelo. Restaurato nel 1926 per recuperare le fattezze originali di una stalla medievale.",
+    "secret_details": [
+      "Iscrizione 'Hoc oratorium fuit bovis et asini stabulum' sulla facciata.",
+      "Frammenti di affreschi del XIV secolo raffiguranti Donna Pica.",
+      "Pavimento situato a un livello inferiore rispetto alla strada."
+    ],
+    "coords": {
+      "lat": 43.0708,
+      "lng": 12.615
+    },
+    "opening_hours": "2026: Lun-Sab 09:00-16:00, Dom 12:30-15:30 (Aprile-Ottobre).",
+    "sources": [
+      "https://www.visit-assisi.it/monumenti/edifici-religiosi/oratorio-di-san-francesco-piccolino/"
+    ]
+  },
+  {
+    "id": "ext-2",
+    "name": "Chiesa Nuova",
+    "type": "Chiesa / Santuario Paternale",
+    "description": "Costruita tra il 1615 e il 1621 sul sito della casa paterna dei Bernardone per iniziativa di Padre Antonio de Trejo e con il sostegno di Filippo III di Spagna. L'architettura a croce greca con cupola ottagonale è ispirata a Sant'Eligio degli Orefici a Roma. Gli interni sono decorati da cicli di affreschi del XVII secolo di Cesare Sermei e Vincenzo Giorgetti.",
+    "secret_details": [
+      "Carcere paternale conservato in un pilastro a sinistra dell'ingresso.",
+      "Simbologia del Sogno delle Armi con croci spirituali negli affreschi del Sermei.",
+      "Fondaco sotterraneo originale della famiglia Bernardone."
+    ],
+    "coords": {
+      "lat": 43.0705,
+      "lng": 12.6152
+    },
+    "opening_hours": "2026: Tutti i giorni 08:00-12:30, 14:30-19:00 (Estivo); fino alle 18:00 (Invernale).",
+    "sources": [
+      "https://www.visit-assisi.it/monumenti/edifici-religiosi/chiesa-nuova/",
+      "https://assisiofm.it/santuari/chiesa-nuova/"
+    ]
+  },
+  {
+    "id": "ext-3",
+    "name": "Santo Stefano",
+    "type": "Chiesa Romanica",
+    "description": "Esempio puro di romanico minore del XII secolo, Santo Stefano si distingue per la sua semplicità architettonica e la navata unica con archi a sesto acuto di transizione. È un luogo di profonda meditazione francescana, situato nei vicoli alti di Assisi, rimasto pressoché intatto nella sua struttura medievale originale.",
+    "secret_details": [
+      "Leggenda della Campana dell'Agonia che suonò al transito del Santo.",
+      "Frammento di affresco del XIV secolo con committenti borghesi.",
+      "Feritoia della luce orientata per l'equinozio di primavera."
+    ],
+    "coords": {
+      "lat": 43.0736,
+      "lng": 12.6125
+    },
+    "opening_hours": "2026: Lun-Sab 09:00-16:00; Domenica variabile.",
+    "sources": [
+      "https://www.visit-assisi.it/en/monuments/religious-buildings/church-of-santo-stefano/",
+      "https://www.assisinforma.it/sez-arte/chiese_5.htm"
+    ]
+  },
+  {
+    "id": "ext-4",
+    "name": "San Damiano",
+    "type": "Santuario Francescano / Clariano",
+    "description": "Luogo della vocazione di Francesco nel 1205 e prima sede dell'ordine di Santa Chiara. La chiesa risale all'VIII-IX secolo e fu restaurata da Francesco nel 1212. Comprende il coro delle Povere Dame e l'oratorio dove morì Santa Chiara. È il sito di composizione del Cantico delle Creature.",
+    "secret_details": [
+      "Crocifisso di San Damiano (copia) con iconografia del Cristo trionfante.",
+      "Scatola d'avorio originale utilizzata da Chiara contro i Saraceni.",
+      "Lanterne dipinte nell'abside simboleggianti la luce del mondo clariano."
+    ],
+    "coords": {
+      "lat": 43.0625,
+      "lng": 12.6208
+    },
+    "opening_hours": "2026: 06:15-12:00 e 14:00-19:45 (Estivo). Chiuso 12-15 Gennaio 2026.",
+    "sources": [
+      "https://www.santuaritaliani.it/santuario/s-damiano/",
+      "https://www.santuariosandamiano.org/"
+    ]
+  },
+  {
+    "id": "ext-5",
+    "name": "Abbazia di San Pietro",
+    "type": "Complesso Monastico",
+    "description": "Fondata nel X secolo dai Benedettini e ricostruita nel XIII secolo dai Cistercensi, l'abbazia è un capolavoro del romanico umbro. Presenta una facciata tripartita con tre rosoni e un interno solenne che custodisce le reliquie di San Vittorino e di altri martiri locali.",
+    "secret_details": [
+      "Fiore della vita a sei petali inciso vicino all'ingresso della cripta.",
+      "Cupola interna formata da 31 file concentriche di conci aggettanti.",
+      "Affreschi del XIII secolo con scene di caccia profane in una cappella absidale."
+    ],
+    "coords": {
+      "lat": 43.0708,
+      "lng": 12.6111
+    },
+    "opening_hours": "2026: 07:30-19:00 (Estivo); 07:30-18:00 (Invernale).",
+    "sources": [
+      "https://www.visit-assisi.it/monumenti/edifici-religiosi/abbazia-di-san-pietro/",
+      "https://cultura.gov.it/luogo/museo-di-san-pietro-e-cripta-di-san-vittorino"
+    ]
+  },
+  {
+    "id": "ext-6",
+    "name": "Sacro Tugurio di Rivotorto",
+    "type": "Santuario / Sito UNESCO",
+    "description": "Prima dimora stabile di San Francesco e dei suoi compagni tra il 1208 e il 1211. La struttura attuale è una chiesa neogotica che racchiude i resti delle capanne originali. Qui Francesco scrisse la 'Prototoregola' e partì per Roma per l'approvazione papale.",
+    "secret_details": [
+      "12 tele di Cesare Sermei del 1653 sulla vita quotidiana dei primi frati.",
+      "Statua dormiente del XVIII secolo nel 'Tugurio' originale.",
+      "Vicinanza al Cimitero Militare Inglese per una riflessione sul sacrificio."
+    ],
+    "coords": {
+      "lat": 43.0486,
+      "lng": 12.6125
+    },
+    "opening_hours": "2026: 07:00-12:30 e 14:30-19:30.",
+    "sources": [
+      "https://santuariorivotortoassisi.org/il-santuario/",
+      "https://www.viaggiareinumbria.com/sacro-tugurio-chiesa-rivotorto/"
+    ]
+  },
+  {
+    "id": "rest_pallotta",
+    "name": "Trattoria Pallotta",
+    "type": "Trattoria Storica",
+    "description": "Istituzione di Assisi dal 1860, situata sotto la suggestiva Volta Pinta. Gestione familiare da generazioni, propone cucina umbra verace in un ambiente rinascimentale.",
+    "secret_local": "Punto di riferimento dei residenti per gli strangozzi fatti in casa e il piccione alla ghiotta. Atmosfera autentica lontana dai circuiti turistici di massa.",
+    "coords": {
+      "lat": 43.0718,
+      "lng": 12.6152
+    },
+    "sources": [
+      "trattoriapallotta.it",
+      "martaalunni.com"
+    ]
+  },
+  {
+    "id": "rest_erminio",
+    "name": "Trattoria da Erminio",
+    "type": "Ristorante Tradizionale",
+    "description": "Attiva da 60 anni nei vicoli alti di Assisi. Celebre per il focolare sempre acceso e le carni alla brace cotte a vista.",
+    "secret_local": "Accoglienza familiare e torta al testo calda sfornata al momento. Da provare le lumache in umido.",
+    "coords": {
+      "lat": 43.073,
+      "lng": 12.612
+    },
+    "sources": [
+      "trattoriadaerminio.it"
+    ]
+  },
+  {
+    "id": "rest_buca",
+    "name": "Ristorante Buca di San Francesco",
+    "type": "Ristorante Storico",
+    "description": "Nato negli anni '50 in antichi locali del Sacro Convento. Ambiente medievale con volte in pietra e ricette immutate da decenni.",
+    "secret_local": "Famoso per gli gnocchi fatti in casa e il piccione all'assisana (salsa alla ghiotta).",
+    "coords": {
+      "lat": 43.0742,
+      "lng": 12.6065
+    },
+    "sources": [
+      "airial.travel",
+      "stradadeivinidelcantico.it"
+    ]
+  },
+  {
+    "id": "shop_sensi",
+    "name": "Pasticceria Sensi",
+    "type": "Pasticceria Artigianale",
+    "description": "Eccellenza assisana dal 1969. Custode dei dolci tipici come la rocciata, i mostaccioli e il pancaciato dolce.",
+    "secret_local": "La pasticceria più amata dai residenti. Ingredienti locali come mandorle di Nocera e miele umbro.",
+    "coords": {
+      "lat": 43.0715,
+      "lng": 12.614
+    },
+    "sources": [
+      "pasticceriasensi.it",
+      "touringclub.it"
+    ]
+  },
+  {
+    "id": "rest_elide",
+    "name": "Trattoria da Elide",
+    "type": "Ristorante Famigliare",
+    "description": "Storica locanda vicino alla Porziuncola (S. Maria degli Angeli) dal 1960. Cucina di nonna Elide tramandata alla terza generazione.",
+    "secret_local": "Celebre per le tagliatelle all'oca e l'oca in porchetta. Frequentato da VIP e residenti fin dalle origini.",
+    "coords": {
+      "lat": 43.0581,
+      "lng": 12.58
+    },
+    "sources": [
+      "viabacco.it"
+    ]
+  },
+  {
+    "id": "shop_lunghi",
+    "name": "Norcineria Lunghi (Porchetta di Costano)",
+    "type": "Norcineria / Bottega Storica",
+    "description": "La famiglia Lunghi detiene l'arte della porchetta di Costano da oltre 50 anni. Produttori artigianali vincitori di numerosi premi.",
+    "secret_local": "Maialino nostrano cotto in forno a legna con tanto finocchio selvatico dei colli circostanti.",
+    "coords": {
+      "lat": 43.0645,
+      "lng": 12.551
+    },
+    "sources": [
+      "tripadvisor.it"
+    ]
+  },
+  {
+    "id": "ext-7",
+    "name": "Bosco di San Francesco",
+    "type": "Bene FAI / Natura",
+    "description": "Un percorso tra natura, storia e arte ai piedi della Basilica. Gestito dal FAI, offre un'esperienza di silenzio e contemplazione unica.",
+    "secret_details": [
+      "Terzo Paradiso: opera di land-art di Michelangelo Pistoletto con 121 ulivi.",
+      "Antico Monastero di Santa Croce.",
+      "Accesso superiore dalla Piazza Superiore di San Francesco."
+    ],
+    "coords": {
+      "lat": 43.076,
+      "lng": 12.6055
+    },
+    "opening_hours": "09:00 - 19:00 (Marzo-Ottobre), 10:00 - 16:00 (Novembre-Febbraio).",
+    "sources": [
+      "https://fondoambiente.it/luoghi/bosco-di-san-francesco"
+    ]
+  },
+  {
+    "id": "ext-8",
+    "name": "Rocca Minore (La Rocchicciola)",
+    "type": "Monumento / Fortezza",
+    "description": "Fortezza trecentesca situata sul colle adiacente alla Rocca Maggiore. Più piccola ma estremamente suggestiva.",
+    "secret_details": [
+      "Camminamento murario segreto che la collega alla Rocca Maggiore.",
+      "Vista privilegiata sulla Basilica di Santa Chiara."
+    ],
+    "coords": {
+      "lat": 43.0735,
+      "lng": 12.618
+    },
+    "sources": [
+      "https://www.visit-assisi.it/monumenti/edifici-militari/rocca-minore/"
+    ]
+  },
+  {
+    "id": "ext-9",
+    "name": "Fonte di Moiano",
+    "type": "Sito Storico / Fontana",
+    "description": "Antica fonte del 1312 situata sulla via che collegava Assisi a Spello. Magnifico esempio di architettura idraulica medievale.",
+    "secret_details": [
+      "Struttura a portico con tre arcate a sesto acuto.",
+      "Luogo storico di sosta per pellegrini e lavandaie."
+    ],
+    "coords": {
+      "lat": 43.0675,
+      "lng": 12.6185
+    },
+    "sources": [
+      "https://www.assisinforma.it/sez-arte/fonti_1.htm"
+    ]
+  },
+  {
+    "id": "osm-539327932",
+    "name": "Il Ristorante 75",
+    "name_en": null,
+    "name_it": "Il Ristorante 75",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0411439,
+      "lng": 12.6188087
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Ottone IV 5, Rivotorto",
+    "osm_tags": {
+      "addr:city": "Rivotorto",
+      "addr:housenumber": "5",
+      "addr:street": "Via Ottone IV",
+      "amenity": "restaurant",
+      "name": "Il Ristorante 75"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-539336269",
+    "name": "San Giovannuccio",
+    "name_en": null,
+    "name_it": "San Giovannuccio",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0590662,
+      "lng": 12.6206667
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "date": "C17",
+      "denomination": "catholic",
+      "name": "San Giovannuccio",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-540035425",
+    "name": "Chiesa Anglicana di San Leonardo",
+    "name_en": null,
+    "name_it": "Chiesa Anglicana di San Leonardo",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0712425,
+      "lng": 12.6120851
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "denomination": "anglican",
+      "name": "Chiesa Anglicana di San Leonardo",
+      "religion": "christian",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-540035441",
+    "name": "Pinacoteca",
+    "name_en": null,
+    "name_it": "Pinacoteca",
+    "type": "Museo",
+    "description": null,
+    "coords": {
+      "lat": 43.0731094,
+      "lng": 12.6090992
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "fee": "3 €",
+      "name": "Pinacoteca",
+      "tourism": "museum"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-540035442",
+    "name": "Palazzo Comacini",
+    "name_en": null,
+    "name_it": "Palazzo Comacini",
+    "type": "Altro",
+    "description": null,
+    "coords": {
+      "lat": 43.0732548,
+      "lng": 12.608468
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Palazzo Comacini",
+      "tourism": "attraction"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-540035444",
+    "name": "Museo missionario indios",
+    "name_en": null,
+    "name_it": "Museo missionario indios",
+    "type": "Museo",
+    "description": null,
+    "coords": {
+      "lat": 43.0735696,
+      "lng": 12.6077678
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Museo missionario indios",
+      "operator": "Ffrati cappuccini dell'Umbria in Amazzonia",
+      "short_name": "MUMA",
+      "tourism": "museum",
+      "wikidata": "Q3868405",
+      "wikipedia": "it:Museo missionario multimediale d'Europa"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-540035446",
+    "name": "Palazzo Frumenn",
+    "name_en": null,
+    "name_it": "Palazzo Frumenn",
+    "type": "Altro",
+    "description": null,
+    "coords": {
+      "lat": 43.0723483,
+      "lng": 12.6108733
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Palazzo Frumenn",
+      "tourism": "attraction",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-540035451",
+    "name": "Foro Romano e Collezione archeologica",
+    "name_en": null,
+    "name_it": "Foro Romano e Collezione archeologica",
+    "type": "Museo",
+    "description": null,
+    "coords": {
+      "lat": 43.0713332,
+      "lng": 12.614141
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "check_date": "2024-05-08",
+      "fee": "yes",
+      "name": "Foro Romano e Collezione archeologica",
+      "tourism": "museum",
+      "wikidata": "Q3867832",
+      "wikipedia": "it:Museo civico e Foro romano di Assisi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-540035452",
+    "name": "Misure campione",
+    "name_en": null,
+    "name_it": "Misure campione",
+    "type": "Altro",
+    "description": null,
+    "coords": {
+      "lat": 43.0713481,
+      "lng": 12.6145904
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Misure campione",
+      "tourism": "attraction"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-549392102",
+    "name": "Bar La Rocca",
+    "name_en": null,
+    "name_it": "Bar La Rocca",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0717229,
+      "lng": 12.6185757
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar La Rocca"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-693895507",
+    "name": "Nuovi Sapori",
+    "name_en": null,
+    "name_it": "Nuovi Sapori",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0439756,
+      "lng": 12.6180805
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via del Sacro Tugurio 37a, Rivotorto Assisi",
+    "osm_tags": {
+      "addr:city": "Rivotorto Assisi",
+      "addr:housenumber": "37a",
+      "addr:street": "Via del Sacro Tugurio",
+      "amenity": "restaurant",
+      "name": "Nuovi Sapori"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-853116392",
+    "name": "Ristorante Medioevo",
+    "name_en": null,
+    "name_it": "Ristorante Medioevo",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0703817,
+      "lng": 12.6149434
+    },
+    "opening_hours": null,
+    "website": "https://www.ristorantemedioevoassisi.it/",
+    "phone": "+39075813068",
+    "address": "Via Arco dei Priori 4, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "4",
+      "addr:street": "Via Arco dei Priori",
+      "amenity": "restaurant",
+      "email": "info@ristorantemedioevoassisi.it",
+      "name": "Ristorante Medioevo",
+      "phone": "+39075813068",
+      "website": "https://www.ristorantemedioevoassisi.it/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-853116394",
+    "name": "blaMblà",
+    "name_en": null,
+    "name_it": "blaMblà",
+    "type": "Bar",
+    "description": null,
+    "coords": {
+      "lat": 43.0701916,
+      "lng": 12.6201006
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Piazza Giacomo Matteotti 9, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "9",
+      "addr:street": "Piazza Giacomo Matteotti",
+      "amenity": "bar",
+      "name": "blaMblà"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-853128141",
+    "name": "Osteria l'oro dei contadini",
+    "name_en": null,
+    "name_it": "Osteria l'oro dei contadini",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0719647,
+      "lng": 12.6083067
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "indoor_seating": "yes",
+      "name": "Osteria l'oro dei contadini",
+      "outdoor_seating": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1232632410",
+    "name": "Il Pozzo Romano",
+    "name_en": null,
+    "name_it": "Il Pozzo Romano",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0698723,
+      "lng": 12.6163401
+    },
+    "opening_hours": null,
+    "website": "http://www.pizzeriapozzoromano.com",
+    "phone": "+39 075 813057",
+    "address": "Via Santa Agnese 10, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:country": "IT",
+      "addr:housenumber": "10",
+      "addr:postcode": "06081",
+      "addr:street": "Via Santa Agnese",
+      "amenity": "restaurant",
+      "contact:email": "pozzoromano@hotmail.com",
+      "contact:fax": "+39 075 813057",
+      "contact:website": "http://www.pizzeriapozzoromano.com",
+      "cuisine": "italian",
+      "indoor_seating": "yes",
+      "name": "Il Pozzo Romano",
+      "operator": "Cuccagna & Tomassetti S.n.c.",
+      "outdoor_seating": "no",
+      "phone": "+39 075 813057",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1625872984",
+    "name": "Bibiano",
+    "name_en": null,
+    "name_it": "Bibiano",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0723355,
+      "lng": 12.60763
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Bibiano"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1627257417",
+    "name": "Pietro di Bernardone e Madonna Pica, genitori di San Francesco d'Assisi",
+    "name_en": null,
+    "name_it": "Pietro di Bernardone e Madonna Pica, genitori di San Francesco d'Assisi",
+    "type": "Monumento",
+    "description": null,
+    "coords": {
+      "lat": 43.0705839,
+      "lng": 12.615151
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "memorial",
+      "memorial": "statue",
+      "name": "Pietro di Bernardone e Madonna Pica, genitori di San Francesco d'Assisi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1722860273",
+    "name": "Tomba romana",
+    "name_en": null,
+    "name_it": "Tomba romana",
+    "type": "Sito Archeologico",
+    "description": null,
+    "coords": {
+      "lat": 43.0699067,
+      "lng": 12.6185294
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "ruins",
+      "name": "Tomba romana"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1884481950",
+    "name": "Fontemaggio",
+    "name_en": null,
+    "name_it": "Fontemaggio",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.065525,
+      "lng": 12.6310682
+    },
+    "opening_hours": null,
+    "website": "https://www.fontemaggio.it/",
+    "phone": "+39 075 812317;+39 075 813636",
+    "address": "Via Eremo delle Carceri 24, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:country": "IT",
+      "addr:housenumber": "24",
+      "addr:postcode": "06081",
+      "addr:street": "Via Eremo delle Carceri",
+      "amenity": "restaurant",
+      "email": "info@fontemaggio.it",
+      "fax": "+39 075 813749",
+      "name": "Fontemaggio",
+      "phone": "+39 075 812317;+39 075 813636",
+      "website": "https://www.fontemaggio.it/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2125013078",
+    "name": "Recanto Restaurant",
+    "name_en": null,
+    "name_it": "Recanto Restaurant",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0441745,
+      "lng": 12.5516833
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Recanto Restaurant"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2147584087",
+    "name": "Bar Trovellesi",
+    "name_en": null,
+    "name_it": "Bar Trovellesi",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0711237,
+      "lng": 12.6152003
+    },
+    "opening_hours": null,
+    "website": "http://www.assisibartrovellesi.com/",
+    "phone": "+39 075 816562",
+    "address": "Piazza del Comune 35;30, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:country": "IT",
+      "addr:housenumber": "35;30",
+      "addr:postcode": "06081",
+      "addr:street": "Piazza del Comune",
+      "amenity": "cafe;bar",
+      "check_date": "2023-12-10",
+      "coffee:brand": "Saccaria",
+      "contact:facebook": "bar.trovellesi",
+      "email": "info@assisibartrovellesi.com",
+      "entrance": "main",
+      "name": "Bar Trovellesi",
+      "operator": "Giuseppe Baglioni & C. Sas",
+      "phone": "+39 075 816562",
+      "ref:tobacco": "1",
+      "ref:vatin": "IT02503190544",
+      "shop": "tobacco",
+      "website": "http://www.assisibartrovellesi.com/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2183432527",
+    "name": "Il ritorno di Francesco",
+    "name_en": null,
+    "name_it": "Il ritorno di Francesco",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0743991,
+      "lng": 12.6070474
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artist_name": "Norberto",
+      "artwork_type": "statue",
+      "name": "Il ritorno di Francesco",
+      "source": "survey",
+      "statue": "equestrian",
+      "subject:wikidata": "Q676555",
+      "subject:wikipedia": "en:Francis of Assisi",
+      "tourism": "artwork",
+      "wikidata": "Q21141707"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2298081209",
+    "name": "Bar Las Vegas",
+    "name_en": null,
+    "name_it": "Bar Las Vegas",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0648003,
+      "lng": 12.5598106
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar Las Vegas"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2298085934",
+    "name": "Sushi Med",
+    "name_en": null,
+    "name_it": "Sushi Med",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.066186,
+      "lng": 12.5555224
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Sushi Med"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2298085940",
+    "name": "Bar Royal",
+    "name_en": null,
+    "name_it": "Bar Royal",
+    "type": "Bar",
+    "description": null,
+    "coords": {
+      "lat": 43.0659652,
+      "lng": 12.556124
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "bar",
+      "name": "Bar Royal"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2303442339",
+    "name": "Bar",
+    "name_en": null,
+    "name_it": "Bar",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0563228,
+      "lng": 12.5620264
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2303443899",
+    "name": "San Francesco di Assisi",
+    "name_en": null,
+    "name_it": "San Francesco di Assisi",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0537456,
+      "lng": 12.5633434
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "fountain",
+      "artist_name": "Harriet G. Moore",
+      "artwork_type": "statue",
+      "material": "bronze",
+      "name": "San Francesco di Assisi",
+      "start_date": "2002",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2304860209",
+    "name": "Bella Napoli pasticceria",
+    "name_en": null,
+    "name_it": "Bella Napoli pasticceria",
+    "type": "Panetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0534929,
+      "lng": 12.5639848
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Bella Napoli pasticceria",
+      "shop": "bakery"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2304860216",
+    "name": "Bar Bella Napoli",
+    "name_en": null,
+    "name_it": "Bar Bella Napoli",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.053438,
+      "lng": 12.5638748
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar Bella Napoli"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2305003632",
+    "name": "Falaschi Gastronomia",
+    "name_en": null,
+    "name_it": "Falaschi Gastronomia",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0710098,
+      "lng": 12.550081
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Falaschi Gastronomia",
+      "shop": "deli"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2305004558",
+    "name": "L'Ammazzacaffé Milk & Coffee",
+    "name_en": null,
+    "name_it": "L'Ammazzacaffé Milk & Coffee",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.071245,
+      "lng": 12.5500425
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "L'Ammazzacaffé Milk & Coffee"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2305965197",
+    "name": "Mela",
+    "name_en": null,
+    "name_it": "Mela",
+    "type": "Panetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0724759,
+      "lng": 12.5503104
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Mela",
+      "shop": "bakery"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2305965201",
+    "name": "Bar Pasticceria Mela",
+    "name_en": null,
+    "name_it": "Bar Pasticceria Mela",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0725111,
+      "lng": 12.5503078
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar Pasticceria Mela"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2306033371",
+    "name": "La Casa dei Venti rist. pizz.",
+    "name_en": null,
+    "name_it": "La Casa dei Venti rist. pizz.",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0708947,
+      "lng": 12.5541836
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "La Casa dei Venti rist. pizz."
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2307764562",
+    "name": "Mr. Finnegan",
+    "name_en": null,
+    "name_it": "Mr. Finnegan",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0754168,
+      "lng": 12.5567751
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Campiglione 38, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "38",
+      "addr:street": "Via Campiglione",
+      "amenity": "restaurant",
+      "cuisine": "italian;pizza",
+      "name": "Mr. Finnegan"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2307867211",
+    "name": "Ristorante Turim",
+    "name_en": null,
+    "name_it": "Ristorante Turim",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0760398,
+      "lng": 12.5601761
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Ristorante Turim"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2307886853",
+    "name": "Break Bar edicola",
+    "name_en": null,
+    "name_it": "Break Bar edicola",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.075597,
+      "lng": 12.5606375
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Break Bar edicola"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2307948346",
+    "name": "Campiglione",
+    "name_en": null,
+    "name_it": "Campiglione",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0760711,
+      "lng": 12.5615494
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Campiglione"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2308424497",
+    "name": "Shop 2000",
+    "name_en": null,
+    "name_it": "Shop 2000",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0557035,
+      "lng": 12.5859048
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "craft": "handicraft",
+      "name": "Shop 2000",
+      "shop": "handicraft"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2330429589",
+    "name": "Bar Incontro",
+    "name_en": null,
+    "name_it": "Bar Incontro",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0608214,
+      "lng": 12.5838105
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar Incontro"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2330432743",
+    "name": "Caffè Retro",
+    "name_en": null,
+    "name_it": "Caffè Retro",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0584284,
+      "lng": 12.578926
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 8042875",
+    "address": "Via Becchetti 3-5, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "3-5",
+      "addr:street": "Via Becchetti",
+      "amenity": "cafe",
+      "contact:phone": "+39 075 8042875",
+      "name": "Caffè Retro"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2330433520",
+    "name": "Bar Pasticceria Lollini",
+    "name_en": null,
+    "name_it": "Bar Pasticceria Lollini",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0579792,
+      "lng": 12.5757965
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar Pasticceria Lollini"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2330447912",
+    "name": "Bar Rocchi",
+    "name_en": null,
+    "name_it": "Bar Rocchi",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0600629,
+      "lng": 12.5675481
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar Rocchi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2330450174",
+    "name": "Pizzeria La Tavola Rotonda",
+    "name_en": null,
+    "name_it": "Pizzeria La Tavola Rotonda",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0539247,
+      "lng": 12.5795483
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "italian",
+      "name": "Pizzeria La Tavola Rotonda"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2333685585",
+    "name": "Ristorande degli Angeli",
+    "name_en": null,
+    "name_it": "Ristorande degli Angeli",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0630317,
+      "lng": 12.5644341
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Ristorande degli Angeli"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2335161101",
+    "name": "La Rosa Trattoria",
+    "name_en": null,
+    "name_it": "La Rosa Trattoria",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0578394,
+      "lng": 12.577787
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "La Rosa Trattoria"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2335164680",
+    "name": "Caffé dei Priori",
+    "name_en": null,
+    "name_it": "Caffé dei Priori",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0579176,
+      "lng": 12.578367
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Caffé dei Priori"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2336821209",
+    "name": "Pasticceria Sandro",
+    "name_en": null,
+    "name_it": "Pasticceria Sandro",
+    "type": "Panetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0563716,
+      "lng": 12.5702706
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Pasticceria Sandro",
+      "shop": "bakery"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2336821221",
+    "name": "Sandro",
+    "name_en": null,
+    "name_it": "Sandro",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0564081,
+      "lng": 12.5703573
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Sandro"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2336843616",
+    "name": "Bar - Gastronomia",
+    "name_en": null,
+    "name_it": "Bar - Gastronomia",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0567573,
+      "lng": 12.5734183
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Bar - Gastronomia"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2336870699",
+    "name": "Sorella Luna",
+    "name_en": null,
+    "name_it": "Sorella Luna",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.055258,
+      "lng": 12.5750786
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Sorella Luna"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2336899353",
+    "name": "New My Way",
+    "name_en": null,
+    "name_it": "New My Way",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0566711,
+      "lng": 12.5767335
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "New My Way"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2337005425",
+    "name": "Trattoria degli Angeli",
+    "name_en": null,
+    "name_it": "Trattoria degli Angeli",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0557655,
+      "lng": 12.5781278
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Trattoria degli Angeli"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2337023102",
+    "name": "Ristorante Antonelli Franco",
+    "name_en": null,
+    "name_it": "Ristorante Antonelli Franco",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0550508,
+      "lng": 12.5787506
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Ristorante Antonelli Franco"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2339918248",
+    "name": "Vinti",
+    "name_en": null,
+    "name_it": "Vinti",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0622643,
+      "lng": 12.5735821
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Raffaello 22, Santa Maria degli Angeli",
+    "osm_tags": {
+      "addr:city": "Santa Maria degli Angeli",
+      "addr:housenumber": "22",
+      "addr:postcode": "06081",
+      "addr:street": "Via Raffaello",
+      "amenity": "cafe",
+      "name": "Vinti",
+      "outdoor_seating": "yes",
+      "shop": "pastry"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2341624656",
+    "name": "H. Moderno",
+    "name_en": null,
+    "name_it": "H. Moderno",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0597211,
+      "lng": 12.585236
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "H. Moderno"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2341666801",
+    "name": "I Portali",
+    "name_en": null,
+    "name_it": "I Portali",
+    "type": "Panetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0573778,
+      "lng": 12.5876633
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "I Portali",
+      "shop": "bakery"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2341666818",
+    "name": "Circolo Bocciofilo",
+    "name_en": null,
+    "name_it": "Circolo Bocciofilo",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0566954,
+      "lng": 12.5882863
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Circolo Bocciofilo"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2341789504",
+    "name": "Rsitorante Bellavista",
+    "name_en": null,
+    "name_it": "Rsitorante Bellavista",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0648672,
+      "lng": 12.5935805
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "pizza;italian",
+      "name": "Rsitorante Bellavista",
+      "outdoor_seating": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2386561246",
+    "name": "Galleria d'arte contemporanea della Pro Civitate Christiana",
+    "name_en": null,
+    "name_it": "Galleria d'arte contemporanea della Pro Civitate Christiana",
+    "type": "Museo",
+    "description": null,
+    "coords": {
+      "lat": 43.0709993,
+      "lng": 12.6110712
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Galleria d'arte contemporanea della Pro Civitate Christiana",
+      "tourism": "museum",
+      "wheelchair": "limited",
+      "wikidata": "Q3757716",
+      "wikipedia": "it:Galleria d'arte contemporanea (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2386566314",
+    "name": "Museo del Tesoro della Basilica di San Francesco e Collezione Perkins",
+    "name_en": null,
+    "name_it": "Museo del Tesoro della Basilica di San Francesco e Collezione Perkins",
+    "type": "Museo",
+    "description": null,
+    "coords": {
+      "lat": 43.074486,
+      "lng": 12.6059052
+    },
+    "opening_hours": "Mo off; Tu-Sa 10:00-17:00; Su 11:00-17:00",
+    "website": "https://www.sanfrancescoassisi.org/",
+    "phone": "+39 075 8190074",
+    "address": null,
+    "osm_tags": {
+      "check_date": "2024-06-03",
+      "email": "museo@sanfrancescoassisi.org",
+      "fax": "+39 075 8190035",
+      "fee": "donation",
+      "name": "Museo del Tesoro della Basilica di San Francesco e Collezione Perkins",
+      "opening_hours": "Mo off; Tu-Sa 10:00-17:00; Su 11:00-17:00",
+      "phone": "+39 075 8190074",
+      "tourism": "museum",
+      "website": "https://www.sanfrancescoassisi.org/",
+      "wikidata": "Q3867931",
+      "wikipedia": "it:Museo del Tesoro della basilica di San Francesco"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2429682542",
+    "name": "Bar della Stazione",
+    "name_en": null,
+    "name_it": "Bar della Stazione",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0589956,
+      "lng": 12.5854726
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "check_date": "2024-05-08",
+      "name": "Bar della Stazione",
+      "wifi": "yes"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2449104888",
+    "name": "Caffè Duomo di Assisi",
+    "name_en": null,
+    "name_it": "Caffè Duomo di Assisi",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0711995,
+      "lng": 12.6172672
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Piazza San Rufino 5d, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:country": "IT",
+      "addr:housenumber": "5d",
+      "addr:postcode": "06081",
+      "addr:street": "Piazza San Rufino",
+      "amenity": "cafe",
+      "name": "Caffè Duomo di Assisi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2608687058",
+    "name": "Fonte Santo Raggio",
+    "name_en": null,
+    "name_it": "Fonte Santo Raggio",
+    "type": "Sito Archeologico",
+    "description": null,
+    "coords": {
+      "lat": 43.0666014,
+      "lng": 12.6162357
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "name": "Fonte Santo Raggio"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2622319811",
+    "name": "Basilica inferiore di San Francesco d'Assisi",
+    "name_en": null,
+    "name_it": "Basilica inferiore di San Francesco d'Assisi",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0745912,
+      "lng": 12.6060458
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "denomination": "roman_catholic",
+      "historic": "church",
+      "name": "Basilica inferiore di San Francesco d'Assisi",
+      "religion": "christian",
+      "wheelchair": "limited",
+      "wikidata": "Q3635780",
+      "wikimedia_commons": "Category:Lower Basilica in Assisi",
+      "wikipedia": "it:Basilica inferiore di San Francesco d'Assisi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2622319814",
+    "name": "Basilica superiore di San Francesco d'Assisi",
+    "name_en": null,
+    "name_it": "Basilica superiore di San Francesco d'Assisi",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0747837,
+      "lng": 12.606132
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "basilica": "major",
+      "denomination": "roman_catholic",
+      "historic": "church",
+      "name": "Basilica superiore di San Francesco d'Assisi",
+      "religion": "christian",
+      "wheelchair": "yes",
+      "wikidata": "Q3635787",
+      "wikimedia_commons": "Category:Upper Basilica in Assisi",
+      "wikipedia": "it:Basilica superiore di San Francesco d'Assisi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2629752287",
+    "name": "Da Angelo",
+    "name_en": null,
+    "name_it": "Da Angelo",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0588673,
+      "lng": 12.628269
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "italian;pizza",
+      "name": "Da Angelo"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-2661180984",
+    "name": "New Generation Food",
+    "name_en": null,
+    "name_it": "New Generation Food",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0595327,
+      "lng": 12.5785303
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via della Repubblica 8, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "8",
+      "addr:street": "Via della Repubblica",
+      "amenity": "restaurant",
+      "cuisine": "pizza;italian",
+      "name": "New Generation Food"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-3103788926",
+    "name": "Ristorante Pizzeria Otello",
+    "name_en": null,
+    "name_it": "Ristorante Pizzeria Otello",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0705326,
+      "lng": 12.6154499
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Vicolo Superiore di S. Antonio 1, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Vicolo Superiore di S. Antonio",
+      "amenity": "restaurant",
+      "name": "Ristorante Pizzeria Otello"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-3126148129",
+    "name": "Severini",
+    "name_en": null,
+    "name_it": "Severini",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0661858,
+      "lng": 12.5521053
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Severini"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-3417335221",
+    "name": "Cimabue",
+    "name_en": null,
+    "name_it": "Cimabue",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0545432,
+      "lng": 12.5635311
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "italian;pizza",
+      "name": "Cimabue"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-3765145377",
+    "name": "Domus di Sesto Properzio",
+    "name_en": null,
+    "name_it": "Domus di Sesto Properzio",
+    "type": "Sito Archeologico",
+    "description": null,
+    "coords": {
+      "lat": 43.0696178,
+      "lng": 12.6146461
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "name": "Domus di Sesto Properzio",
+      "wheelchair": "no",
+      "wikidata": "Q8827",
+      "wikipedia": "it:Sesto Properzio"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-3765145378",
+    "name": "Locanda del Cardinale",
+    "name_en": null,
+    "name_it": "Locanda del Cardinale",
+    "type": "Sito Archeologico",
+    "description": null,
+    "coords": {
+      "lat": 43.0700332,
+      "lng": 12.6144878
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "historic": "archaeological_site",
+      "name": "Locanda del Cardinale",
+      "wheelchair": "limited"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-3765152148",
+    "name": "Domus del Lararium",
+    "name_en": null,
+    "name_it": "Domus del Lararium",
+    "type": "Sito Archeologico",
+    "description": null,
+    "coords": {
+      "lat": 43.070005,
+      "lng": 12.6145946
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Santa Agnese 28, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "28",
+      "addr:street": "Via Santa Agnese",
+      "historic": "archaeological_site",
+      "name": "Domus del Lararium",
+      "tourism": "attraction",
+      "wikidata": "Q72176597"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-3765154665",
+    "name": "Cisterna romana",
+    "name_en": null,
+    "name_it": "Cisterna romana",
+    "type": "Sito Archeologico",
+    "description": null,
+    "coords": {
+      "lat": 43.0705673,
+      "lng": 12.6178334
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "archaeological_site",
+      "name": "Cisterna romana",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4095850918",
+    "name": "Santucci Trattoria e Camere",
+    "name_en": null,
+    "name_it": "Santucci Trattoria e Camere",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0598659,
+      "lng": 12.5826325
+    },
+    "opening_hours": null,
+    "website": "http://www.CamereSantucci.com/",
+    "phone": null,
+    "address": "Via Patrono d'Italia 40, Santa Maria degli Angeli",
+    "osm_tags": {
+      "addr:city": "Santa Maria degli Angeli",
+      "addr:housenumber": "40",
+      "addr:street": "Via Patrono d'Italia",
+      "amenity": "restaurant",
+      "name": "Santucci Trattoria e Camere",
+      "website": "http://www.CamereSantucci.com/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4142627639",
+    "name": "La Rocca",
+    "name_en": null,
+    "name_it": "La Rocca",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0717707,
+      "lng": 12.6186387
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "La Rocca"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4185968993",
+    "name": "Bibenda Assisi Wine Bar",
+    "name_en": null,
+    "name_it": "Bibenda Assisi Wine Bar",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0705851,
+      "lng": 12.616631
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Vicolo Nepis 9, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "9",
+      "addr:street": "Vicolo Nepis",
+      "amenity": "cafe",
+      "name": "Bibenda Assisi Wine Bar"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4185990991",
+    "name": "Pizzeria da Andrea",
+    "name_en": null,
+    "name_it": "Pizzeria da Andrea",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0708785,
+      "lng": 12.6169665
+    },
+    "opening_hours": "Mo-Su,PH 08:30-21:00",
+    "website": null,
+    "phone": null,
+    "address": "Via San Rufino 26, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "26",
+      "addr:street": "Via San Rufino",
+      "amenity": "restaurant",
+      "name": "Pizzeria da Andrea",
+      "opening_hours": "Mo-Su,PH 08:30-21:00",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4186046925",
+    "name": "Trattoria Pallota",
+    "name_en": null,
+    "name_it": "Trattoria Pallota",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0710219,
+      "lng": 12.6148079
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via della Volta Pinta 3, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "3",
+      "addr:street": "Via della Volta Pinta",
+      "amenity": "restaurant",
+      "name": "Trattoria Pallota"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4186047611",
+    "name": "San Francesco",
+    "name_en": null,
+    "name_it": "San Francesco",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0741607,
+      "lng": 12.6072299
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via San Francesco 52, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "52",
+      "addr:street": "Via San Francesco",
+      "amenity": "restaurant",
+      "name": "San Francesco",
+      "wheelchair": "limited"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4219727692",
+    "name": "Pizzeria San Francesco",
+    "name_en": null,
+    "name_it": "Pizzeria San Francesco",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0595545,
+      "lng": 12.5820575
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Patrono d'Italia , Santa Maria degli Angeli",
+    "osm_tags": {
+      "addr:city": "Santa Maria degli Angeli",
+      "addr:street": "Via Patrono d'Italia",
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Pizzeria San Francesco"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4243712702",
+    "name": "America Graffiti Diner",
+    "name_en": null,
+    "name_it": "America Graffiti Diner",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0556441,
+      "lng": 12.5699971
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "America Graffiti Diner"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4419306089",
+    "name": "Il Vicoletto",
+    "name_en": null,
+    "name_it": "Il Menestrello",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0708024,
+      "lng": 12.6142369
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via San Gregorio 1, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Via San Gregorio",
+      "amenity": "restaurant",
+      "name": "Il Vicoletto",
+      "name:it": "Il Menestrello"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-4680601543",
+    "name": "I Monaci",
+    "name_en": null,
+    "name_it": "I Monaci",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0725589,
+      "lng": 12.6086105
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "amenity": "restaurant",
+      "cuisine": "italian",
+      "name": "I Monaci"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5022493652",
+    "name": "La Gargotta",
+    "name_en": null,
+    "name_it": "La Gargotta",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0584785,
+      "lng": 12.5522359
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via delle Ginestre 1, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Via delle Ginestre",
+      "amenity": "restaurant",
+      "cuisine": "pizza;italian",
+      "name": "La Gargotta"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5025283226",
+    "name": "Azienda Agraria Saio",
+    "name_en": null,
+    "name_it": "Azienda Agraria Saio",
+    "type": "Enoteca",
+    "description": null,
+    "coords": {
+      "lat": 43.0763748,
+      "lng": 12.5731397
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Azienda Agraria Saio",
+      "name:it": "Azienda Agraria Saio",
+      "shop": "wine"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5122888021",
+    "name": "La Fontanella Ristorante",
+    "name_en": null,
+    "name_it": "La Fontanella Ristorante",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0707304,
+      "lng": 12.6132662
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Bernardo da Quintavalle 7, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "7",
+      "addr:street": "Via Bernardo da Quintavalle",
+      "amenity": "restaurant",
+      "name": "La Fontanella Ristorante"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5126593122",
+    "name": "Trattoria degli Umbri",
+    "name_en": null,
+    "name_it": "Trattoria degli Umbri",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0710842,
+      "lng": 12.6157282
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 812455",
+    "address": "Piazza del Comune 40, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "40",
+      "addr:postcode": "06081",
+      "addr:street": "Piazza del Comune",
+      "amenity": "restaurant",
+      "name": "Trattoria degli Umbri",
+      "phone": "+39 075 812455",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5271930823",
+    "name": "Punto panoramico sulla Basilica di Assisi",
+    "name_en": null,
+    "name_it": "Punto panoramico sulla Basilica di Assisi",
+    "type": "Punto Panoramico",
+    "description": null,
+    "coords": {
+      "lat": 43.0743632,
+      "lng": 12.6078684
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Punto panoramico sulla Basilica di Assisi",
+      "tourism": "viewpoint",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5273705121",
+    "name": "Gli Eremi",
+    "name_en": null,
+    "name_it": "Gli Eremi",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0633,
+      "lng": 12.6378649
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39075816286",
+    "address": "Via Eremo delle Carceri 15, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "15",
+      "addr:postcode": "06081",
+      "addr:street": "Via Eremo delle Carceri",
+      "amenity": "restaurant",
+      "cuisine": "regional;local",
+      "email": "ristoranteglieremi@gmail.com",
+      "name": "Gli Eremi",
+      "operator": "Perla Dania",
+      "phone": "+39075816286"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5414383026",
+    "name": "Monumento ai caduti",
+    "name_en": null,
+    "name_it": "Monumento ai caduti",
+    "type": "Monumento",
+    "description": null,
+    "coords": {
+      "lat": 43.0669101,
+      "lng": 12.5532102
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artist_name": "Benvenuto Gattolin",
+      "artwork_type": "statue",
+      "historic": "memorial",
+      "material": "bronze;marble",
+      "memorial": "war_memorial",
+      "name": "Monumento ai caduti",
+      "start_date": "1990",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5489041354",
+    "name": "Ascension",
+    "name_en": null,
+    "name_it": "Ascension",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0715945,
+      "lng": 12.607899
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artist_name": "Beverly Pepper",
+      "artwork_type": "sculpture",
+      "material": "steel",
+      "name": "Ascension",
+      "start_date": "2008",
+      "tourism": "artwork",
+      "wheelchair": "yes"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5688753835",
+    "name": "Porcellino Divino",
+    "name_en": null,
+    "name_it": "Porcellino Divino",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0572591,
+      "lng": 12.5767092
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Los Angeles 44, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "44",
+      "addr:postcode": "06081",
+      "addr:street": "Via Los Angeles",
+      "name": "Porcellino Divino",
+      "shop": "deli"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5704268492",
+    "name": "Bosco di San Francesco - FAI",
+    "name_en": null,
+    "name_it": "Bosco di San Francesco - FAI",
+    "type": "Altro",
+    "description": null,
+    "coords": {
+      "lat": 43.081582,
+      "lng": 12.6155585
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Bosco di San Francesco - FAI",
+      "tourism": "attraction"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5704268494",
+    "name": "Ristorante Ponte San Vittorino",
+    "name_en": null,
+    "name_it": "Ristorante Ponte San Vittorino",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0768905,
+      "lng": 12.6015382
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "regional;italian",
+      "name": "Ristorante Ponte San Vittorino"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-5971432740",
+    "name": "Artelegno Spello",
+    "name_en": null,
+    "name_it": "Artelegno Spello",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0719333,
+      "lng": 12.6120211
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 8155219",
+    "address": "Via Arnaldo Fortini 20, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "20",
+      "addr:postcode": "06081",
+      "addr:street": "Via Arnaldo Fortini",
+      "name": "Artelegno Spello",
+      "phone": "+39 075 8155219",
+      "shop": "gift",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6431087290",
+    "name": "Lavandeto Di Assisi",
+    "name_en": null,
+    "name_it": "Lavandeto Di Assisi",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0727161,
+      "lng": 12.6071653
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Lavandeto Di Assisi",
+      "shop": "gift"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6451887937",
+    "name": "Hostaria Terra Chiama",
+    "name_en": null,
+    "name_it": "Hostaria Terra Chiama",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0709879,
+      "lng": 12.6166001
+    },
+    "opening_hours": null,
+    "website": "https://www.hostariaterrachiama.it/",
+    "phone": "+39 075 8199051",
+    "address": "Via San Rufino 16, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "16",
+      "addr:postcode": "06081",
+      "addr:street": "Via San Rufino",
+      "amenity": "restaurant",
+      "cuisine": "italian;local",
+      "name": "Hostaria Terra Chiama",
+      "outdoor_seating": "yes",
+      "phone": "+39 075 8199051",
+      "website": "https://www.hostariaterrachiama.it/",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6579915235",
+    "name": "Insieme lungo i cammini della storia",
+    "name_en": null,
+    "name_it": "Insieme lungo i cammini della storia",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.071386,
+      "lng": 12.6106565
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artist_name": "Franco Filograna",
+      "artwork_type": "sculpture",
+      "material": "steel",
+      "name": "Insieme lungo i cammini della storia",
+      "start_date": "2005",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6579927717",
+    "name": "Fiaccole nella notte",
+    "name_en": null,
+    "name_it": "Fiaccole nella notte",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0639909,
+      "lng": 12.5623271
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artist_name": "Gianluca Falcinelli",
+      "artwork_type": "sculpture",
+      "name": "Fiaccole nella notte",
+      "start_date": "2016",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6587484525",
+    "name": "Cristo delle Genti",
+    "name_en": null,
+    "name_it": "Cristo delle Genti",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0522048,
+      "lng": 12.5799412
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artist_name": "Paolo Marazzi",
+      "artwork_type": "statue",
+      "material": "bronze",
+      "name": "Cristo delle Genti",
+      "start_date": "2014",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6653370785",
+    "name": "La Lanterna",
+    "name_en": "La lanterna (the lamp)",
+    "name_it": "La Lanterna",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0710063,
+      "lng": 12.6163324
+    },
+    "opening_hours": null,
+    "website": "https://www.ristorantelanterna.it/",
+    "phone": "+39 075 816399",
+    "address": "Via San Rufino 39, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "39",
+      "addr:postcode": "06081",
+      "addr:street": "Via San Rufino",
+      "amenity": "restaurant",
+      "name": "La Lanterna",
+      "name:en": "La lanterna (the lamp)",
+      "phone": "+39 075 816399",
+      "website": "https://www.ristorantelanterna.it/",
+      "wheelchair": "limited"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6855252256",
+    "name": "Mond",
+    "name_en": null,
+    "name_it": "Mond",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0588468,
+      "lng": 12.5797259
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Mond",
+      "shop": "books"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-6855316057",
+    "name": "Biagetti",
+    "name_en": null,
+    "name_it": "Biagetti",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0589078,
+      "lng": 12.5799373
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Biagetti"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-7089616685",
+    "name": "La Bella Stazione",
+    "name_en": null,
+    "name_it": "La Bella Stazione",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0590621,
+      "lng": 12.5853511
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 8041647",
+    "address": "Piazza Dante Alighieri 5, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "5",
+      "addr:street": "Piazza Dante Alighieri",
+      "amenity": "restaurant",
+      "level": "1",
+      "name": "La Bella Stazione",
+      "operator": "Vaimax Srls",
+      "phone": "+39 075 8041647",
+      "ref:vatin": "IT03524730540"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-7090938386",
+    "name": "Pane e Vino",
+    "name_en": null,
+    "name_it": "Pane e Vino",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0710292,
+      "lng": 12.6166251
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 813142",
+    "address": "Via San Rufino 41/b, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "41/b",
+      "addr:postcode": "06081",
+      "addr:street": "Via San Rufino",
+      "amenity": "restaurant",
+      "name": "Pane e Vino",
+      "phone": "+39 075 813142",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-7091568085",
+    "name": "Al Pruneto",
+    "name_en": null,
+    "name_it": "Al Pruneto",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.064132,
+      "lng": 12.5612192
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 6971518",
+    "address": "Via Alcide De Gasperi 7, Bastia Umbra",
+    "osm_tags": {
+      "addr:city": "Bastia Umbra",
+      "addr:housenumber": "7",
+      "addr:postcode": "06083",
+      "addr:street": "Via Alcide De Gasperi",
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Al Pruneto",
+      "phone": "+39 075 6971518",
+      "ref:vatin": "IT03646440549"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-7231329265",
+    "name": "Benedettis Pizza",
+    "name_en": null,
+    "name_it": "Benedettis Pizza",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0646793,
+      "lng": 12.5609008
+    },
+    "opening_hours": "Mo-Sa 11:00-14:00,17:00-21:00; We off",
+    "website": "https://www.benedettispizza.eu",
+    "phone": "+39 075 850 7238",
+    "address": "Via Roma , Bastia Umbra",
+    "osm_tags": {
+      "addr:city": "Bastia Umbra",
+      "addr:postcode": "06083",
+      "addr:street": "Via Roma",
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Benedettis Pizza",
+      "opening_hours": "Mo-Sa 11:00-14:00,17:00-21:00; We off",
+      "phone": "+39 075 850 7238",
+      "website": "https://www.benedettispizza.eu"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-7455627162",
+    "name": "Bar Ivanchic",
+    "name_en": null,
+    "name_it": "Bar Ivanchic",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0657563,
+      "lng": 12.6264705
+    },
+    "opening_hours": "Mo-We,Fr,Sa 06:30-20:30; Th 06:30-14:30; Su 07:00-14:00",
+    "website": null,
+    "phone": null,
+    "address": "Via della Cooperazione , Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:postcode": "06081",
+      "addr:street": "Via della Cooperazione",
+      "amenity": "cafe",
+      "name": "Bar Ivanchic",
+      "opening_hours": "Mo-We,Fr,Sa 06:30-20:30; Th 06:30-14:30; Su 07:00-14:00"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-7476341191",
+    "name": "Pizzamia",
+    "name_en": null,
+    "name_it": "Pizzamia",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0579083,
+      "lng": 12.5761147
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+390758044713",
+    "address": "Via Los Angeles 54, Santa Maria degli Angeli",
+    "osm_tags": {
+      "addr:city": "Santa Maria degli Angeli",
+      "addr:housenumber": "54",
+      "addr:street": "Via Los Angeles",
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Pizzamia",
+      "phone": "+390758044713"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-7702034140",
+    "name": "Osteria la Piazetta dell’Erba",
+    "name_en": null,
+    "name_it": "Osteria la Piazetta dell’Erba",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0707705,
+      "lng": 12.6163122
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via San Gabriele dell'Addolorata 15, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "15",
+      "addr:street": "Via San Gabriele dell'Addolorata",
+      "amenity": "restaurant",
+      "bar": "yes",
+      "cuisine": "regional",
+      "internet_access": "no",
+      "level": "0",
+      "name": "Osteria la Piazetta dell’Erba",
+      "outdoor_seating": "yes",
+      "ref:vatin": "IT03260560549",
+      "reservation": "accepted",
+      "smoking": "outside",
+      "surveillance": "yes",
+      "wheelchair": "yes"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9118391382",
+    "name": "Ristorante Taverna de l'Arco",
+    "name_en": null,
+    "name_it": "Ristorante Taverna de l'Arco",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0713733,
+      "lng": 12.6133427
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "italian",
+      "name": "Ristorante Taverna de l'Arco"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9536672816",
+    "name": "Taverna dei Consoli",
+    "name_en": null,
+    "name_it": "Taverna dei Consoli",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0711831,
+      "lng": 12.6154226
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 812516",
+    "address": "Vicolo della Fortezza 1, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "1",
+      "addr:postcode": "06081",
+      "addr:street": "Vicolo della Fortezza",
+      "amenity": "restaurant",
+      "name": "Taverna dei Consoli",
+      "payment:american_express": "yes",
+      "payment:apple_pay": "yes",
+      "payment:bancomat": "yes",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+39 075 812516",
+      "takeaway": "no",
+      "wheelchair": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9738303005",
+    "name": "Ristorante degli Orti",
+    "name_en": null,
+    "name_it": "Ristorante degli Orti",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0694467,
+      "lng": 12.617493
+    },
+    "opening_hours": null,
+    "website": "http://www.ristorantedegliortiassisi.com/",
+    "phone": "+39 075 812 549",
+    "address": "Salita degli orti 8, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "8",
+      "addr:postcode": "06081",
+      "addr:street": "Salita degli orti",
+      "amenity": "restaurant",
+      "check_date": "2024-06-03",
+      "cuisine": "italian",
+      "internet_access": "no",
+      "name": "Ristorante degli Orti",
+      "payment:cash": "yes",
+      "payment:mastercard": "yes",
+      "payment:visa": "yes",
+      "phone": "+39 075 812 549",
+      "website": "http://www.ristorantedegliortiassisi.com/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9738322717",
+    "name": "Cantico di Frate Sole",
+    "name_en": null,
+    "name_it": "Cantico di Frate Sole",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0624863,
+      "lng": 12.6181649
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artwork_type": "sculpture",
+      "name": "Cantico di Frate Sole",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9768755613",
+    "name": "Ristorante Carfagna",
+    "name_en": null,
+    "name_it": "Ristorante Carfagna",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0747899,
+      "lng": 12.5966613
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "italian",
+      "name": "Ristorante Carfagna"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9781458233",
+    "name": "Refettorietto (cappella)",
+    "name_en": null,
+    "name_it": "Refettorietto (cappella)",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0578796,
+      "lng": 12.5808176
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "denomination": "roman_catholic",
+      "name": "Refettorietto (cappella)",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9781458236",
+    "name": "San Francesco e la cicala",
+    "name_en": null,
+    "name_it": "San Francesco e la cicala",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0580026,
+      "lng": 12.5808538
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artwork_type": "statue",
+      "name": "San Francesco e la cicala",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-9947886267",
+    "name": "Campana di Pace del Millennio",
+    "name_en": "Millennial Peace Bell",
+    "name_it": "Campana di Pace del Millennio",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0714874,
+      "lng": 12.6080427
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artist_name": "Bruce Hasson",
+      "artwork_type": "sculpture",
+      "material": "metal",
+      "name": "Campana di Pace del Millennio",
+      "name:en": "Millennial Peace Bell",
+      "start_date": "2000",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-10126980929",
+    "name": "Ricordi di Assisi",
+    "name_en": null,
+    "name_it": "Ricordi di Assisi",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.073206,
+      "lng": 12.607284
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Frate Elia 3, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "3",
+      "addr:postcode": "06081",
+      "addr:street": "Via Frate Elia",
+      "name": "Ricordi di Assisi",
+      "operator": "Dudu Gabriela & C. S.a.s.",
+      "ref:vatin": "IT03299500540",
+      "shop": "gift"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-10837378966",
+    "name": "Oh Perbacco",
+    "name_en": null,
+    "name_it": "Oh Perbacco",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0657558,
+      "lng": 12.5542822
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Viale Umbria 8b, Bastia Umbra",
+    "osm_tags": {
+      "addr:city": "Bastia Umbra",
+      "addr:housenumber": "8b",
+      "addr:street": "Viale Umbria",
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Oh Perbacco"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11022788118",
+    "name": "Limax",
+    "name_en": null,
+    "name_it": "Limax",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.067341,
+      "lng": 12.6190842
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Borgo Aretino 47/b, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:country": "IT",
+      "addr:housenumber": "47/b",
+      "addr:postcode": "06081",
+      "addr:street": "Via Borgo Aretino",
+      "amenity": "cafe",
+      "name": "Limax"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11025044713",
+    "name": "Cibò",
+    "name_en": null,
+    "name_it": "Cibò",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0695768,
+      "lng": 12.6169347
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Santa Chiara 5/a, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "5/a",
+      "addr:postcode": "06081",
+      "addr:street": "Via Santa Chiara",
+      "amenity": "cafe",
+      "name": "Cibò"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11025044714",
+    "name": "La grotta del medioevo",
+    "name_en": null,
+    "name_it": "La grotta del medioevo",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0696395,
+      "lng": 12.616881
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Santa Chiara 3/a, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "3/a",
+      "addr:postcode": "06081",
+      "addr:street": "Via Santa Chiara",
+      "name": "La grotta del medioevo",
+      "operator": "Maura Maitini",
+      "ref:vatin": "IT02374900542",
+      "shop": "gift"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11157816400",
+    "name": "Sorella acqua",
+    "name_en": null,
+    "name_it": "Sorella acqua",
+    "type": "Arte",
+    "description": null,
+    "coords": {
+      "lat": 43.0567998,
+      "lng": 12.5801034
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "artwork_type": "statue",
+      "name": "Sorella acqua",
+      "tourism": "artwork"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11169432132",
+    "name": "Ristorante Pizzeria Nonna Papera",
+    "name_en": null,
+    "name_it": "Ristorante Pizzeria Nonna Papera",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.057181,
+      "lng": 12.576127
+    },
+    "opening_hours": null,
+    "website": "https://www.assisinonnapapera.it/",
+    "phone": "+39 393 9210486",
+    "address": "Via Alberto Tacconi 2, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "2",
+      "addr:postcode": "06081",
+      "addr:street": "Via Alberto Tacconi",
+      "amenity": "restaurant",
+      "contact:facebook": "https://www.facebook.com/562658123909489",
+      "cuisine": "pizza",
+      "name": "Ristorante Pizzeria Nonna Papera",
+      "phone": "+39 393 9210486",
+      "website": "https://www.assisinonnapapera.it/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11169436099",
+    "name": "Pizza On the Road & Music",
+    "name_en": null,
+    "name_it": "Pizza On the Road & Music",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.05421,
+      "lng": 12.575306
+    },
+    "opening_hours": null,
+    "website": "http://www.vogliadipizza1999.it",
+    "phone": "+39 075 8085975",
+    "address": "Via San Pio Decimo 96, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "96",
+      "addr:postcode": "06081",
+      "addr:street": "Via San Pio Decimo",
+      "amenity": "restaurant",
+      "contact:facebook": "https://www.facebook.com/110878937196829",
+      "cuisine": "pizza",
+      "name": "Pizza On the Road & Music",
+      "phone": "+39 075 8085975",
+      "website": "http://www.vogliadipizza1999.it"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11274574770",
+    "name": "Trattoria Spadini",
+    "name_en": null,
+    "name_it": "Trattoria Spadini",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.069787,
+      "lng": 12.6165514
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via Santa Agnese 6, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "6",
+      "addr:street": "Via Santa Agnese",
+      "amenity": "restaurant",
+      "check_date": "2024-05-08",
+      "cuisine": "italian",
+      "indoor_seating": "yes",
+      "internet_access": "wlan",
+      "name": "Trattoria Spadini",
+      "outdoor_seating": "no"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11407522232",
+    "name": "La Piccola Sosta",
+    "name_en": null,
+    "name_it": "La Piccola Sosta",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0705587,
+      "lng": 12.6193412
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "check_date": "2023-12-10",
+      "coffee:brand": "Romcaffè",
+      "name": "La Piccola Sosta"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11534530985",
+    "name": "A casa di Bacco",
+    "name_en": null,
+    "name_it": "A casa di Bacco",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.07135,
+      "lng": 12.6127013
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "cuisine": "local",
+      "name": "A casa di Bacco"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11534552274",
+    "name": "Il Baccanale",
+    "name_en": null,
+    "name_it": "Il Baccanale",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0714818,
+      "lng": 12.6185633
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Il Baccanale"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11822992770",
+    "name": "Caffè Del Borgo",
+    "name_en": null,
+    "name_it": "Caffè Del Borgo",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0707652,
+      "lng": 12.5571765
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Caffè Del Borgo"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11888577417",
+    "name": "Bar Giardino San Lorenzo",
+    "name_en": null,
+    "name_it": "Bar Giardino San Lorenzo",
+    "type": "Bar",
+    "description": null,
+    "coords": {
+      "lat": 43.0716532,
+      "lng": 12.6174662
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "bar",
+      "check_date": "2024-05-08",
+      "name": "Bar Giardino San Lorenzo"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11922791479",
+    "name": "Ut unum sint",
+    "name_en": null,
+    "name_it": "Ut unum sint",
+    "type": "Monumento",
+    "description": null,
+    "coords": {
+      "lat": 43.063256,
+      "lng": 12.6498148
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "memorial",
+      "memorial": "statue",
+      "name": "Ut unum sint"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11922800866",
+    "name": "Prigionieri di guerra austro-ungheresi",
+    "name_en": null,
+    "name_it": "Prigionieri di guerra austro-ungheresi",
+    "type": "Monumento",
+    "description": null,
+    "coords": {
+      "lat": 43.063062,
+      "lng": 12.6489933
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "memorial",
+      "memorial": "plaque",
+      "name": "Prigionieri di guerra austro-ungheresi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-11954443862",
+    "name": "Salita al campanile",
+    "name_en": null,
+    "name_it": "Salita al campanile",
+    "type": "Altro",
+    "description": null,
+    "coords": {
+      "lat": 43.0707012,
+      "lng": 12.617692
+    },
+    "opening_hours": "Mo-Fr 10:00-12:30,15:00-17:30; Sa 10:00-17:30; Su 11:00-17:30",
+    "website": "https://www.assisimuseodiocesano.it/visitaci/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "charge": "2 EUR",
+      "contact:website": "https://www.assisimuseodiocesano.it/visitaci/",
+      "fee": "yes",
+      "name": "Salita al campanile",
+      "opening_hours": "Mo-Fr 10:00-12:30,15:00-17:30; Sa 10:00-17:30; Su 11:00-17:30",
+      "operator": "Museo diocesano",
+      "tourism": "attraction"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12026530319",
+    "name": "Mangiar Divino",
+    "name_en": null,
+    "name_it": "Mangiar Divino",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0702221,
+      "lng": 12.6164334
+    },
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "website": "https://www.ristorantemangiardivino.it/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Mangiar Divino",
+      "opening_hours": "Mo-Su 12:00-23:00",
+      "website": "https://www.ristorantemangiardivino.it/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12461470604",
+    "name": "Il Menestrello",
+    "name_en": null,
+    "name_it": "Il Menestrello",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0711457,
+      "lng": 12.6138354
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Il Menestrello"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12463651996",
+    "name": "La Stalla",
+    "name_en": null,
+    "name_it": "La Stalla",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0652975,
+      "lng": 12.6309041
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "La Stalla"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12697312345",
+    "name": "Foro Romano Self Service",
+    "name_en": null,
+    "name_it": "Foro Romano Self Service",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0713844,
+      "lng": 12.6136955
+    },
+    "opening_hours": null,
+    "website": "www.selfserviceassisi.it",
+    "phone": "+39 075 816649",
+    "address": "Via Portica 23, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "23",
+      "addr:postcode": "06081",
+      "addr:street": "Via Portica",
+      "air_conditioning": "yes",
+      "amenity": "restaurant",
+      "cuisine": "regional;pizza;italian",
+      "email": "info@fororomanoassisi.it",
+      "mobile": "+39 353 4269859",
+      "name": "Foro Romano Self Service",
+      "note": "Servizio Self Service",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "phone": "+39 075 816649",
+      "website": "www.selfserviceassisi.it",
+      "website:menu": "https://www.selfserviceassisi.it/menu/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779402536",
+    "name": "Sensi",
+    "name_en": null,
+    "name_it": "Sensi",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0722173,
+      "lng": 12.6104261
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Sensi"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779409126",
+    "name": "Dolcemio Tiramisu",
+    "name_en": null,
+    "name_it": "Dolcemio Tiramisu",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0713577,
+      "lng": 12.6127746
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "name": "Dolcemio Tiramisu"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779413710",
+    "name": "La Piazzetta di Agnese",
+    "name_en": null,
+    "name_it": "La Piazzetta di Agnese",
+    "type": "Caffetteria",
+    "description": null,
+    "coords": {
+      "lat": 43.0701364,
+      "lng": 12.6158248
+    },
+    "opening_hours": "Mo-Sa 08:00-18:00; Su 09:00-18:00",
+    "website": null,
+    "phone": "+39 075 815254",
+    "address": null,
+    "osm_tags": {
+      "amenity": "cafe",
+      "contact:phone": "+39 075 815254",
+      "name": "La Piazzetta di Agnese",
+      "opening_hours": "Mo-Sa 08:00-18:00; Su 09:00-18:00",
+      "outdoor_seating": "yes"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779724885",
+    "name": "Pizzeria Malizia",
+    "name_en": null,
+    "name_it": "Pizzeria Malizia",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0589784,
+      "lng": 12.5806788
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Pizzeria Malizia"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779735697",
+    "name": "Arte Assisi",
+    "name_en": null,
+    "name_it": "Arte Assisi",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0728522,
+      "lng": 12.6075476
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Arte Assisi",
+      "shop": "gift",
+      "start_date": "1947"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779737974",
+    "name": "U. Rossi",
+    "name_en": null,
+    "name_it": "U. Rossi",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0735574,
+      "lng": 12.6069963
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "U. Rossi",
+      "shop": "gift"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779739123",
+    "name": "Carla",
+    "name_en": null,
+    "name_it": "Carla",
+    "type": "Bottega",
+    "description": null,
+    "coords": {
+      "lat": 43.0700688,
+      "lng": 12.6159636
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "name": "Carla",
+      "shop": "gift"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-12779739820",
+    "name": "F & M cafè",
+    "name_en": null,
+    "name_it": "F & M cafè",
+    "type": "Bar",
+    "description": null,
+    "coords": {
+      "lat": 43.0728133,
+      "lng": 12.60758
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "bar",
+      "cuisine": "ice_cream",
+      "name": "F & M cafè"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-13074447101",
+    "name": "La Selva",
+    "name_en": null,
+    "name_it": "La Selva",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0745987,
+      "lng": 12.6084012
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": "+39 075 816129",
+    "address": "Via Cardinale Raffaele Merry del Val 3c, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "3c",
+      "addr:postcode": "06081",
+      "addr:street": "Via Cardinale Raffaele Merry del Val",
+      "amenity": "restaurant",
+      "name": "La Selva",
+      "phone": "+39 075 816129"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-13227622293",
+    "name": "Il duomo",
+    "name_en": null,
+    "name_it": "Il duomo",
+    "type": "Ristorante",
+    "description": null,
+    "coords": {
+      "lat": 43.0713285,
+      "lng": 12.6178391
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "restaurant",
+      "name": "Il duomo"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-34353823",
+    "name": "Giacomo Matteotti",
+    "name_en": null,
+    "name_it": "Giacomo Matteotti",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0699652,
+      "lng": 12.6192881
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "access": "yes",
+      "amenity": "parking",
+      "fee": "yes",
+      "layer": "1",
+      "name": "Giacomo Matteotti",
+      "name:pt": "estacionamento ideal Matteoti",
+      "parking": "surface"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-34357303",
+    "name": "Basilica di San Francesco d'Assisi",
+    "name_en": "Basilica of Saint Francis of Assisi",
+    "name_it": "Basilica di San Francesco d'Assisi",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0748512,
+      "lng": 12.6058051
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "basilica": "minor",
+      "building": "basilica",
+      "denomination": "roman_catholic",
+      "dog": "no",
+      "heritage": "1",
+      "heritage:operator": "whc",
+      "historic": "church",
+      "name": "Basilica di San Francesco d'Assisi",
+      "name:en": "Basilica of Saint Francis of Assisi",
+      "ref:whc": "990",
+      "religion": "christian",
+      "whc:criteria": "1,2,3,4,6",
+      "whc:inscription_date": "2000",
+      "wheelchair": "yes",
+      "wikidata": "Q207486",
+      "wikimedia_commons": "Category:Basilica di San Francesco (Assisi)",
+      "wikipedia": "cs:Bazilika svatého Františka z Assisi (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-36994747",
+    "name": "Basilica di Santa Chiara",
+    "name_en": null,
+    "name_it": "Basilica di Santa Chiara",
+    "type": "Chiesa Cattolica",
+    "description": "Architectural history: http://kos.aahvs.duke.edu/citysites.php?city=52903214-E694-4D91-BCE2-9643056C5885",
+    "coords": {
+      "lat": 43.0689131,
+      "lng": 12.6170925
+    },
+    "opening_hours": null,
+    "website": "https://www.assisisantachiara.it/",
+    "phone": "+39 075 812216",
+    "address": "Piazza Santa Chiara 1, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "1",
+      "addr:postcode": "06081",
+      "addr:street": "Piazza Santa Chiara",
+      "amenity": "place_of_worship",
+      "basilica": "minor",
+      "building": "church",
+      "check_date": "2024-05-08",
+      "denomination": "catholic",
+      "description": "Architectural history: http://kos.aahvs.duke.edu/citysites.php?city=52903214-E694-4D91-BCE2-9643056C5885",
+      "dog": "no",
+      "historic": "church",
+      "name": "Basilica di Santa Chiara",
+      "name:fr": "Basilique Sainte-Claire",
+      "name:it": "Basilica di Santa Chiara",
+      "phone": "+39 075 812216",
+      "religion": "christian",
+      "website": "https://www.assisisantachiara.it/",
+      "wheelchair": "limited",
+      "wheelchair:description": "Der Rollstuhleingang befindet sich auf der Seite. Mit einer elektrischen Klingel kann eine Ordnungsperson herbeigerufen werden, welche bei Bedarf die Türe aufschliesst. Die Kirche ist voll barrierefrei, die Krypta nicht.",
+      "wikidata": "Q810106",
+      "wikimedia_commons": "Category:Santa Chiara (Assisi)",
+      "wikipedia": "it:Basilica di Santa Chiara"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-36994753",
+    "name": "Cattedrale di San Rufino",
+    "name_en": null,
+    "name_it": "Cattedrale di San Rufino",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.070383,
+      "lng": 12.6177407
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Piazza San Rufino 1, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Piazza San Rufino",
+      "amenity": "place_of_worship",
+      "building": "cathedral",
+      "check_date": "2024-06-03",
+      "denomination": "catholic",
+      "dog": "no",
+      "historic": "church",
+      "name": "Cattedrale di San Rufino",
+      "name:fr": "Cathédrale Saint-Rufin",
+      "religion": "christian",
+      "wheelchair": "limited",
+      "wikidata": "Q1433207",
+      "wikimedia_commons": "Category:San Rufino (Assisi)",
+      "wikipedia": "it:Cattedrale di San Rufino"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-37027013",
+    "name": "Chiesa di Santo Stefano",
+    "name_en": null,
+    "name_it": "Chiesa di Santo Stefano",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0719918,
+      "lng": 12.612534
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "historic": "church",
+      "importance": "regional",
+      "name": "Chiesa di Santo Stefano",
+      "religion": "christian",
+      "wheelchair": "no",
+      "wikidata": "Q3674266",
+      "wikimedia_commons": "Category:Santo Stefano (Assisi)",
+      "wikipedia": "it:Chiesa di Santo Stefano (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-37027017",
+    "name": "Chiesa di San Pietro",
+    "name_en": null,
+    "name_it": "Chiesa di San Pietro",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0714607,
+      "lng": 12.6085167
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "historic": "church",
+      "importance": "regional",
+      "name": "Chiesa di San Pietro",
+      "religion": "christian",
+      "wheelchair": "limited",
+      "wikidata": "Q3671612",
+      "wikipedia": "it:Chiesa di San Pietro (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-37027664",
+    "name": "Santa Maria sopra Minerva",
+    "name_en": null,
+    "name_it": "Santa Maria sopra Minerva",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0714039,
+      "lng": 12.6148172
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "check_date": "2024-05-08",
+      "denomination": "catholic",
+      "importance": "regional",
+      "name": "Santa Maria sopra Minerva",
+      "religion": "christian",
+      "tourism": "attraction",
+      "wikidata": "Q11836",
+      "wikimedia_commons": "Category:Santa Maria sopra Minerva (Assisi)",
+      "wikipedia": "it:Tempio di Minerva (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-37028360",
+    "name": "Chiesa di San Damiano",
+    "name_en": "Church of San Damiano",
+    "name_it": "Chiesa di San Damiano",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0613979,
+      "lng": 12.618249
+    },
+    "opening_hours": "10:00-12:00; Oct Su[-1]-Mar Su[-1] -1 day: 14:00-16:30; Mar Su[-1]-Oct Su[-1] -1 day: 14:00-18:00",
+    "website": "https://www.santuariosandamiano.org/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "contact:website": "https://www.santuariosandamiano.org/",
+      "denomination": "roman_catholic",
+      "diocese": "Assisi-Nocera Umbra-Gualdo Tadino",
+      "historic": "church",
+      "importance": "regional",
+      "name": "Chiesa di San Damiano",
+      "name:en": "Church of San Damiano",
+      "opening_hours": "10:00-12:00; Oct Su[-1]-Mar Su[-1] -1 day: 14:00-16:30; Mar Su[-1]-Oct Su[-1] -1 day: 14:00-18:00",
+      "religion": "christian",
+      "wikidata": "Q793909",
+      "wikipedia": "it:Chiesa di San Damiano (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-43051908",
+    "name": "Chiesa di Santa Maria",
+    "name_en": null,
+    "name_it": "Chiesa di Santa Maria",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0456031,
+      "lng": 12.6121119
+    },
+    "opening_hours": "07:00-19:30",
+    "website": "https://santuariorivotortoassisi.org/",
+    "phone": "+39 075 8065432",
+    "address": "Via della Regola di Francesco 2, Rivotorto d'Assisi",
+    "osm_tags": {
+      "addr:city": "Rivotorto d'Assisi",
+      "addr:housenumber": "2",
+      "addr:postcode": "06081",
+      "addr:street": "Via della Regola di Francesco",
+      "alt_name": "Santuario del Sacro Tugurio",
+      "amenity": "place_of_worship",
+      "building": "church",
+      "contact:email": "santuariorivotorto@sanfrancescoassisi.org",
+      "contact:phone": "+39 075 8065432",
+      "contact:website": "https://santuariorivotortoassisi.org/",
+      "denomination": "roman_catholic",
+      "image": "https://commons.wikimedia.org/wiki/File:06081_Rivotorto,_Province_of_Perugia,_Italy_-_panoramio.jpg",
+      "name": "Chiesa di Santa Maria",
+      "opening_hours": "07:00-19:30",
+      "religion": "christian",
+      "wikidata": "Q3949991",
+      "wikimedia_commons": "Category:Santuario di Rivotorto",
+      "wikipedia": "it:Santuario di Rivotorto"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-43104947",
+    "name": "San Pietro",
+    "name_en": null,
+    "name_it": "San Pietro",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0700205,
+      "lng": 12.6082221
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "access": "private",
+      "amenity": "parking",
+      "fee": "no",
+      "name": "San Pietro",
+      "parking": "surface"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-76844973",
+    "name": "Chiesa di Santa Maria Maggiore",
+    "name_en": null,
+    "name_it": "Chiesa di Santa Maria Maggiore",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0696151,
+      "lng": 12.6144929
+    },
+    "opening_hours": null,
+    "website": "https://www.assisisantuariospogliazione.it/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "alt_name": "Santuario della Spogliazione",
+      "amenity": "place_of_worship",
+      "building": "church",
+      "check_date": "2024-12-30",
+      "contact:website": "https://www.assisisantuariospogliazione.it/",
+      "denomination": "roman_catholic",
+      "name": "Chiesa di Santa Maria Maggiore",
+      "name:fr": "Église Sainte-Marie-Majeure",
+      "religion": "christian",
+      "wheelchair": "yes",
+      "wikidata": "Q1304828",
+      "wikipedia": "it:Chiesa di Santa Maria Maggiore (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-76845285",
+    "name": "Piccolo parcheggio",
+    "name_en": null,
+    "name_it": "Piccolo parcheggio",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0588297,
+      "lng": 12.5793142
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "parking",
+      "name": "Piccolo parcheggio",
+      "parking": "surface"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-105440966",
+    "name": "Museo di Santa Maria degli Angeli",
+    "name_en": null,
+    "name_it": "Museo di Santa Maria degli Angeli",
+    "type": "Museo",
+    "description": null,
+    "coords": {
+      "lat": 43.0575352,
+      "lng": 12.5801319
+    },
+    "opening_hours": null,
+    "website": "https://www.porziuncola.org/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "building": "residential",
+      "contact:website": "https://www.porziuncola.org/",
+      "fee": "yes",
+      "name": "Museo di Santa Maria degli Angeli",
+      "tourism": "museum",
+      "wikidata": "Q3868184",
+      "wikipedia": "it:Museo di Santa Maria degli Angeli"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-105440970",
+    "name": "Parcheggio Porta Nuova",
+    "name_en": null,
+    "name_it": "Parcheggio Porta Nuova",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0661921,
+      "lng": 12.6185578
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "parking",
+      "fee": "yes",
+      "name": "Parcheggio Porta Nuova",
+      "parking": "surface",
+      "wheelchair": "yes"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-149526899",
+    "name": "Chiesa Santa Coletta",
+    "name_en": null,
+    "name_it": "Chiesa Santa Coletta",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.070746,
+      "lng": 12.6105516
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "check_date": "2024-12-30",
+      "denomination": "catholic",
+      "name": "Chiesa Santa Coletta",
+      "religion": "christian",
+      "wheelchair": "limited"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-149544675",
+    "name": "Chiesa di San Paolo delle Abbadesse",
+    "name_en": null,
+    "name_it": "Chiesa di San Paolo delle Abbadesse",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0765512,
+      "lng": 12.5528066
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "name": "Chiesa di San Paolo delle Abbadesse",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-149665021",
+    "name": "Chiesa di San Michele Arcangelo",
+    "name_en": null,
+    "name_it": "Chiesa di San Michele Arcangelo",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0680442,
+      "lng": 12.5499736
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "name": "Chiesa di San Michele Arcangelo",
+      "religion": "christian",
+      "wikidata": "Q54870608",
+      "wikipedia": "it:Bastia_Umbra#Chiesa_parrocchiale_di_San_Michele_Arcangelo"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-149668806",
+    "name": "San Masseo",
+    "name_en": null,
+    "name_it": "San Masseo",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0635086,
+      "lng": 12.6115414
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "name": "San Masseo",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-204686851",
+    "name": "Museo Nazionale del Pugilato",
+    "name_en": null,
+    "name_it": "Museo Nazionale del Pugilato",
+    "type": "Museo",
+    "description": "Museo dello Sport e del Pugilato e Palaeventi",
+    "coords": {
+      "lat": 43.0563774,
+      "lng": 12.5902238
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "building": "yes",
+      "description": "Museo dello Sport e del Pugilato e Palaeventi",
+      "name": "Museo Nazionale del Pugilato",
+      "tourism": "museum"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-204773868",
+    "name": "Cappella dell'Istituto Serafico",
+    "name_en": null,
+    "name_it": "Cappella dell'Istituto Serafico",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0707051,
+      "lng": 12.6077732
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "name": "Cappella dell'Istituto Serafico",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-204777393",
+    "name": "Mojano",
+    "name_en": null,
+    "name_it": "Mojano",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.068361,
+      "lng": 12.6153872
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "access": "yes",
+      "amenity": "parking",
+      "fee": "yes",
+      "layer": "-1",
+      "name": "Mojano",
+      "operator": "Saba Italia SpA",
+      "parking": "underground"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-208048780",
+    "name": "Parcheggio Porta San Giacomo",
+    "name_en": null,
+    "name_it": "Parcheggio Porta San Giacomo",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0744699,
+      "lng": 12.6106341
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "parking",
+      "name": "Parcheggio Porta San Giacomo"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-208050676",
+    "name": "Piazzale Tarpani",
+    "name_en": null,
+    "name_it": "Piazzale Tarpani",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0571288,
+      "lng": 12.5724788
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "parking",
+      "fee": "no",
+      "name": "Piazzale Tarpani",
+      "parking": "surface"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-224724074",
+    "name": "Piazza Nassirya",
+    "name_en": null,
+    "name_it": "Piazza Nassirya",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0577433,
+      "lng": 12.5780759
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "alt_name": "Piazzetta Nassiriya",
+      "amenity": "parking",
+      "name": "Piazza Nassirya",
+      "note": "Il nome ufficiale è \"Piazzetta Caduti di Nassiriya\" ma persino il sito del Comune di Assisi la chiama \"Piazza Nassirya\". Notare la differenza tra name, short_name e alt_name",
+      "official_name": "Piazzetta Caduti di Nassiriya",
+      "place": "square",
+      "short_name": "Piazza Nassiriya"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-225185436",
+    "name": "Piazza Primo Maggio",
+    "name_en": null,
+    "name_it": "Piazza Primo Maggio",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0607338,
+      "lng": 12.5758457
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "parking",
+      "name": "Piazza Primo Maggio"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-225379078",
+    "name": "Piazzale Guido Donegani",
+    "name_en": null,
+    "name_it": "Piazzale Guido Donegani",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.058177,
+      "lng": 12.5868288
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "parking",
+      "name": "Piazzale Guido Donegani"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-225380104",
+    "name": "Parcheggio Stazione",
+    "name_en": null,
+    "name_it": "Parcheggio Stazione",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0591556,
+      "lng": 12.5884861
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "access": "yes",
+      "amenity": "parking",
+      "fee": "yes",
+      "name": "Parcheggio Stazione",
+      "parking": "surface"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-236413989",
+    "name": "Chiesa di San Rocco",
+    "name_en": null,
+    "name_it": "Chiesa di San Rocco",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0676649,
+      "lng": 12.5508325
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "yes",
+      "denomination": "catholic",
+      "name": "Chiesa di San Rocco",
+      "religion": "christian",
+      "survey:date": "2024-03-16"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-236413999",
+    "name": "Chiesa di Santa Croce",
+    "name_en": null,
+    "name_it": "Chiesa di Santa Croce",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0678589,
+      "lng": 12.5499959
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "yes",
+      "denomination": "catholic",
+      "name": "Chiesa di Santa Croce",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-254854443",
+    "name": "Museo diocesano e cripta di San Rufino",
+    "name_en": null,
+    "name_it": "Museo diocesano e cripta di San Rufino",
+    "type": "Museo",
+    "description": null,
+    "coords": {
+      "lat": 43.0705641,
+      "lng": 12.6172944
+    },
+    "opening_hours": "Mo-Fr 10:00-13:00,15:00-18:00; Sa 10:00-18:00; Su 11:00-18:00",
+    "website": "https://www.assisimuseodiocesano.it/visitaci/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "building": "yes",
+      "check_date": "2024-06-03",
+      "contact:website": "https://www.assisimuseodiocesano.it/visitaci/",
+      "email": "info@assisimuseodiocesano.it",
+      "fee": "yes",
+      "name": "Museo diocesano e cripta di San Rufino",
+      "opening_hours": "Mo-Fr 10:00-13:00,15:00-18:00; Sa 10:00-18:00; Su 11:00-18:00",
+      "tourism": "museum",
+      "wikidata": "Q3868338",
+      "wikimedia_commons": "Category:Museo Diocesano (Assisi)",
+      "wikipedia": "it:Museo diocesano e cripta di San Rufino"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-264460629",
+    "name": "Chiesa di San Giovanni Battista",
+    "name_en": null,
+    "name_it": "Chiesa di San Giovanni Battista",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0497699,
+      "lng": 12.6186371
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "roman_catholic",
+      "loc_name": "San Giovannuccio",
+      "name": "Chiesa di San Giovanni Battista",
+      "religion": "christian",
+      "wikidata": "Q120671978"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-266175194",
+    "name": "Rocca Minore",
+    "name_en": null,
+    "name_it": "Rocca Minore",
+    "type": "Fortezza / Castello",
+    "description": null,
+    "coords": {
+      "lat": 43.0708493,
+      "lng": 12.6229316
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Rocca Minore",
+      "wikidata": "Q14546975",
+      "wikimedia_commons": "Category:Rocca Minore (Assisi)",
+      "wikipedia": "de:Rocca Minore"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-354074393",
+    "name": "San Padre Pio",
+    "name_en": null,
+    "name_it": "San Padre Pio",
+    "type": "Monumento",
+    "description": null,
+    "coords": {
+      "lat": 43.0792622,
+      "lng": 12.6107123
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "historic": "memorial",
+      "memorial": "statue",
+      "name": "San Padre Pio"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-412940400",
+    "name": "Hotel La Rocca",
+    "name_en": null,
+    "name_it": "Hotel La Rocca",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0719683,
+      "lng": 12.6186084
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "access": "private",
+      "amenity": "parking",
+      "name": "Hotel La Rocca"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-432970256",
+    "name": "Basilica Papale di Santa Maria degli Angeli in Porziuncola",
+    "name_en": null,
+    "name_it": "Basilica Papale di Santa Maria degli Angeli in Porziuncola",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0582469,
+      "lng": 12.5803446
+    },
+    "opening_hours": "Mo-Sa 06:15-12:40,14:30-19:30; Su 06:45-12:50,14:30-19:30",
+    "website": "https://www.porziuncola.org/",
+    "phone": null,
+    "address": "Piazza della Porziuncola , Santa Maria degli Angeli",
+    "osm_tags": {
+      "addr:city": "Santa Maria degli Angeli",
+      "addr:street": "Piazza della Porziuncola",
+      "amenity": "place_of_worship",
+      "basilica": "major",
+      "building": "church",
+      "by:religious_title": "Papa Pio X",
+      "date:religious_title": "1909",
+      "denomination": "roman_catholic",
+      "historic": "church",
+      "importance": "regional",
+      "name": "Basilica Papale di Santa Maria degli Angeli in Porziuncola",
+      "opening_hours": "Mo-Sa 06:15-12:40,14:30-19:30; Su 06:45-12:50,14:30-19:30",
+      "religion": "christian",
+      "religious_title": "Basilica maior",
+      "website": "https://www.porziuncola.org/",
+      "wheelchair": "yes",
+      "wikidata": "Q4706745",
+      "wikimedia_commons": "Category:Santa Maria degli Angeli (Assisi)",
+      "wikipedia": "it:Basilica di Santa Maria degli Angeli"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-475791292",
+    "name": "Chiesa di Santa Margherita di Antiochia",
+    "name_en": null,
+    "name_it": "Chiesa di Santa Margherita di Antiochia",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0743388,
+      "lng": 12.6080637
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "roman_catholic",
+      "name": "Chiesa di Santa Margherita di Antiochia",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-475848395",
+    "name": "Chiesa di San Vitale",
+    "name_en": null,
+    "name_it": "Chiesa di San Vitale",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0718244,
+      "lng": 12.618054
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "contact:facebook": "https://www.facebook.com/profile.php?id=100079920026604",
+      "denomination": "roman_catholic",
+      "name": "Chiesa di San Vitale",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-487784990",
+    "name": "Chiesa Santa Croce",
+    "name_en": null,
+    "name_it": "Chiesa Santa Croce",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0820834,
+      "lng": 12.6151437
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "roman_catholic",
+      "historic": "church",
+      "name": "Chiesa Santa Croce",
+      "religion": "christian",
+      "wikidata": "Q120671999",
+      "wikimedia_commons": "Category:Santa Croce (Assisi)"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-528765056",
+    "name": "Chiesa della Madonna di Colderba",
+    "name_en": null,
+    "name_it": "Chiesa della Madonna di Colderba",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0812203,
+      "lng": 12.5942125
+    },
+    "opening_hours": null,
+    "website": "https://www.iluoghidelsilenzio.it/chiesa-della-madonna-di-colderba-gia-san-lorenzo-assisi-pg/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "roman_catholic",
+      "name": "Chiesa della Madonna di Colderba",
+      "old_name": "Chiesa di San Lorenzo",
+      "religion": "christian",
+      "website": "https://www.iluoghidelsilenzio.it/chiesa-della-madonna-di-colderba-gia-san-lorenzo-assisi-pg/"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-551052722",
+    "name": "Santa Croce",
+    "name_en": null,
+    "name_it": "Santa Croce",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0737567,
+      "lng": 12.6098721
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "denomination": "roman_catholic",
+      "name": "Santa Croce",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-619844224",
+    "name": "Parcheggio Giovanni Paolo II",
+    "name_en": null,
+    "name_it": "Parcheggio Giovanni Paolo II",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0724639,
+      "lng": 12.6068983
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "access": "yes",
+      "amenity": "parking",
+      "fee": "yes",
+      "layer": "-3",
+      "name": "Parcheggio Giovanni Paolo II",
+      "operator": "Saba Italia Spa",
+      "parking": "underground",
+      "surface": "concrete"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-712474839",
+    "name": "Porziuncola",
+    "name_en": null,
+    "name_it": "Porziuncola",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0583213,
+      "lng": 12.5804428
+    },
+    "opening_hours": null,
+    "website": "https://www.porziuncola.org/",
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building:part": "chapel",
+      "contact:website": "https://www.porziuncola.org/",
+      "denomination": "roman_catholic",
+      "name": "Porziuncola",
+      "religion": "christian",
+      "wikidata": "Q510041",
+      "wikimedia_commons": "Category:Portiuncola (Assisi)",
+      "wikipedia": "it:Porziuncola"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-754994458",
+    "name": "Piazza Palmiro Togliatti",
+    "name_en": null,
+    "name_it": "Piazza Palmiro Togliatti",
+    "type": "Parcheggio",
+    "description": null,
+    "coords": {
+      "lat": 43.0655202,
+      "lng": 12.5501078
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "parking",
+      "name": "Piazza Palmiro Togliatti"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-938336734",
+    "name": "Chiesa del Ss.mo Crocifisso",
+    "name_en": null,
+    "name_it": "Chiesa del Ss.mo Crocifisso",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0877749,
+      "lng": 12.5773502
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "addr:housenumber": "7",
+      "addr:place": "Tordibetto",
+      "addr:postcode": "06081",
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "roman_catholic",
+      "name": "Chiesa del Ss.mo Crocifisso",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1136511015",
+    "name": "Chiesa di San Gregorio Magno",
+    "name_en": null,
+    "name_it": "Chiesa di San Gregorio Magno",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0708907,
+      "lng": 12.6132491
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "historic": "church",
+      "name": "Chiesa di San Gregorio Magno",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1177926632",
+    "name": "Chiesa di San Giuseppe",
+    "name_en": null,
+    "name_it": "Chiesa di San Giuseppe",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0697363,
+      "lng": 12.612827
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "denomination": "roman_catholic",
+      "fixme": "verify",
+      "name": "Chiesa di San Giuseppe",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1178007239",
+    "name": "Chiesa Santa Maria delle Rose",
+    "name_en": null,
+    "name_it": "Chiesa Santa Maria delle Rose",
+    "type": "Arte",
+    "description": "Church with permanent exhibition of artist Guido Dettoni della Grazia",
+    "coords": {
+      "lat": 43.0717164,
+      "lng": 12.6160569
+    },
+    "opening_hours": null,
+    "website": "https://www.iluoghidelsilenzio.it/chiesa-di-santa-maria-delle-rose-assisi-pg/",
+    "phone": null,
+    "address": "Via Santa Maria delle Rose 10, Assisi",
+    "osm_tags": {
+      "addr:city": "Assisi",
+      "addr:housenumber": "10",
+      "addr:postcode": "06081",
+      "addr:street": "Via Santa Maria delle Rose",
+      "building": "church",
+      "description": "Church with permanent exhibition of artist Guido Dettoni della Grazia",
+      "name": "Chiesa Santa Maria delle Rose",
+      "tourism": "gallery",
+      "website": "https://www.iluoghidelsilenzio.it/chiesa-di-santa-maria-delle-rose-assisi-pg/",
+      "wikidata": "Q120672003"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1178565940",
+    "name": "Chiesa di Santa Maria Maddalena",
+    "name_en": null,
+    "name_it": "Chiesa di Santa Maria Maddalena",
+    "type": "Edificio Religioso",
+    "description": "Usually closed",
+    "coords": {
+      "lat": 43.0497212,
+      "lng": 12.595811
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "building:levels": "1",
+      "building:material": "stone",
+      "description": "Usually closed",
+      "description:it": "Normalmente chiusa",
+      "name": "Chiesa di Santa Maria Maddalena",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1178810798",
+    "name": "Chiesa San Rufino d'Arce",
+    "name_en": null,
+    "name_it": "Chiesa San Rufino d'Arce",
+    "type": "Chiesa Cattolica",
+    "description": null,
+    "coords": {
+      "lat": 43.0509591,
+      "lng": 12.5965593
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": "Via San Rufino d'Arce 8, Assisi",
+    "osm_tags": {
+      "addr:housenumber": "8",
+      "addr:street": "Via San Rufino d'Arce",
+      "amenity": "place_of_worship",
+      "building": "yes",
+      "denomination": "catholic",
+      "name": "Chiesa San Rufino d'Arce",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1286496148",
+    "name": "Rocca Maggiore",
+    "name_en": null,
+    "name_it": "Rocca Maggiore",
+    "type": "Fortezza / Castello",
+    "description": null,
+    "coords": {
+      "lat": 43.0733702,
+      "lng": 12.6151748
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Rocca Maggiore",
+      "wheelchair": "no",
+      "wikidata": "Q1594614",
+      "wikimedia_commons": "Category:Rocca Maggiore (Assisi)",
+      "wikipedia": "it:Rocca Maggiore"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1289715886",
+    "name": "Casa natale di Santa Chiara",
+    "name_en": null,
+    "name_it": "Casa natale di Santa Chiara",
+    "type": "Altro",
+    "description": null,
+    "coords": {
+      "lat": 43.0708245,
+      "lng": 12.6175362
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "building:levels": "3",
+      "building:min_level": "1",
+      "building:part": "yes",
+      "historic": "building",
+      "inscription": "Saint Clara birthplace",
+      "name": "Casa natale di Santa Chiara",
+      "tourism": "attraction"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  },
+  {
+    "id": "osm-1314156086",
+    "name": "Chiesa di Santa Caterina",
+    "name_en": null,
+    "name_it": "Chiesa di Santa Caterina",
+    "type": "Edificio Religioso",
+    "description": null,
+    "coords": {
+      "lat": 43.0705088,
+      "lng": 12.6201803
+    },
+    "opening_hours": null,
+    "website": null,
+    "phone": null,
+    "address": null,
+    "osm_tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "layer": "1",
+      "name": "Chiesa di Santa Caterina",
+      "religion": "christian"
+    },
+    "source": "OpenStreetMap",
+    "sources": [
+      "OpenStreetMap"
+    ]
+  }
+]

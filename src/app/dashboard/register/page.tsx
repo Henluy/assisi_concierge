@@ -8,6 +8,7 @@ export default function RegisterPage() {
     const [formData, setFormData] = useState({
         businessName: '',
         email: '',
+        password: '',
         phone: '',
         businessType: 'hotel',
         address: '',
@@ -137,6 +138,23 @@ export default function RegisterPage() {
                                 onChange={handleChange}
                                 className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-assisi-blue focus:border-transparent transition-all"
                                 placeholder="info@tuohotel.it"
+                            />
+                        </div>
+
+                        {/* Password */}
+                        <div>
+                            <label htmlFor="password" className="block text-sm font-semibold text-gray-700 mb-2">
+                                Password *
+                            </label>
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                required
+                                value={formData.password}
+                                onChange={handleChange}
+                                className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-assisi-blue focus:border-transparent transition-all"
+                                placeholder="Scegli una password sicura"
                             />
                         </div>
 

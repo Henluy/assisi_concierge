@@ -1,9 +1,8 @@
-
-import { openai } from './openai';
+import { getOpenAI } from './openai';
 import { createAdminClient } from './supabase';
 
-export const generateEmbedding = async (text: string): Promise<number[] | null> => {
-    if (!openai) return null;
+export const generateEmbedding = async (text: string): Promise<number[]> => {
+    const openai = getOpenAI();
     try {
         const response = await openai.embeddings.create({
             model: "text-embedding-3-small",
@@ -12,15 +11,13 @@ export const generateEmbedding = async (text: string): Promise<number[] | null> 
         return response.data[0].embedding;
     } catch (error) {
         console.error('Error generating embedding:', error);
-        return null;
+        throw error;
     }
 };
 
 export const storeKnowledge = async (content: string, metadata: unknown) => {
     const supabase = createAdminClient();
-    if (!supabase) return;
     const embedding = await generateEmbedding(content);
-    if (!embedding) return;
 
     const { error } = await supabase.from('knowledge_vectors').insert({
         content,
@@ -30,6 +27,7 @@ export const storeKnowledge = async (content: string, metadata: unknown) => {
 
     if (error) {
         console.error('Error storing knowledge:', error);
+        throw error;
     }
 };
 

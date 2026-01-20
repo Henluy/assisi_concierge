@@ -1,0 +1,152 @@
+[
+  {
+    "id": "wiki-basilica-di-san-francesco-d-assisi",
+    "name": "Basilica di San Francesco",
+    "name_en": null,
+    "type": "Monumento / Sito Storico",
+    "description_it": "La basilica di San Francesco si trova ad Assisi, in Umbria.",
+    "description_en": null,
+    "short_description": "edificio religioso di Assisi",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rear_NW_Basilica_Francesco_Assisi_Sep23_A7C_07913.jpg/330px-Rear_NW_Basilica_Francesco_Assisi_Sep23_A7C_07913.jpg",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Basilica_di_San_Francesco",
+    "wikipedia_url_en": null,
+    "coords": {
+      "lat": 43.07484,
+      "lng": 12.60581
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-basilica-di-santa-chiara",
+    "name": "Basilica di Santa Chiara",
+    "name_en": "Basilica di Santa Chiara",
+    "type": "Monumento / Sito Storico",
+    "description_it": "La basilica di Santa Chiara è un importante luogo di culto del centro storico di Assisi.",
+    "description_en": "The Basilica of Saint Clare is a church in Assisi, central Italy. It is dedicated to and contains the remains of Clare of Assisi, a follower of Francis of Assisi and founder of the Order of Poor Ladies, known today as the Order of Saint Clare.",
+    "short_description": "edificio religioso di Assisi",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Santa_Chiara_%28Assisi%29_01.JPG/330px-Santa_Chiara_%28Assisi%29_01.JPG",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Chiara",
+    "wikipedia_url_en": "https://en.wikipedia.org/wiki/Basilica_di_Santa_Chiara",
+    "coords": {
+      "lat": 43.068889,
+      "lng": 12.616944
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-cattedrale-di-san-rufino",
+    "name": "Cattedrale di San Rufino",
+    "name_en": null,
+    "type": "Monumento / Sito Storico",
+    "description_it": "Il duomo d'Assisi, noto anche col nome di cattedrale di San Rufino, è il principale luogo di culto cattolico della città di Assisi, chiesa madre cattedrale della diocesi di Assisi-Nocera Umbra-Gualdo Tadino.",
+    "description_en": null,
+    "short_description": "cattedrale di Assisi",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/San_rufino_2023.jpg/330px-San_rufino_2023.jpg",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Cattedrale_di_San_Rufino",
+    "wikipedia_url_en": null,
+    "coords": {
+      "lat": 43.070203,
+      "lng": 12.617778
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-chiesa-di-santa-maria-sopra-minerva",
+    "name": "Basilica di Santa Maria sopra Minerva",
+    "name_en": null,
+    "type": "Monumento / Sito Storico",
+    "description_it": "La basilica di Santa Maria sopra Minerva è una basilica minore di Roma situata nel rione Pigna, in piazza della Minerva, nelle vicinanze del Pantheon.",
+    "description_en": null,
+    "short_description": "basilica di Roma",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Santa_Maria_sopra_Minerva.jpg/330px-Santa_Maria_sopra_Minerva.jpg",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_sopra_Minerva",
+    "wikipedia_url_en": null,
+    "coords": {
+      "lat": 41.898056,
+      "lng": 12.478333
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-eremo-delle-carceri",
+    "name": "Eremo delle Carceri",
+    "name_en": "Eremo delle Carceri",
+    "type": "Monumento / Sito Storico",
+    "description_it": "L'eremo delle Carceri è il luogo in cui san Francesco d'Assisi e i suoi seguaci si ritiravano per pregare e meditare. Situato a 4 chilometri da Assisi, a 791 metri di altitudine sulle pendici del monte Subasio, l'eremo delle Carceri sorge nei pressi di alcune grotte naturali, frequentate da eremiti già in età paleocristiana e ricade nel sito Natura 2000 denominato Fosso dell'Eremo delle Carceri.",
+    "description_en": "The Eremo delle Carceri is a hermitage complex located 791 metres (2,595 ft) above sea level in a steep forest gorge upon Monte Subasio, in Umbria, in central Italy, four kilometers above Assisi.",
+    "short_description": "chiesa nel comune italiano di Assisi",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/EREMO_DELLE_CARCERI-ASSISI_03.JPG/330px-EREMO_DELLE_CARCERI-ASSISI_03.JPG",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Eremo_delle_Carceri",
+    "wikipedia_url_en": "https://en.wikipedia.org/wiki/Eremo_delle_Carceri",
+    "coords": {
+      "lat": 43.063064,
+      "lng": 12.652036
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-basilica-di-santa-maria-degli-angeli",
+    "name": "Basilica di Santa Maria degli Angeli",
+    "name_en": "Papal Basilica of Saint Mary of the Angels in Assisi",
+    "type": "Monumento / Sito Storico",
+    "description_it": "La basilica di Santa Maria degli Angeli è una chiesa, di rito cattolico romano, sita ad Assisi, nella frazione omonima, costruita su progetto di Galeazzo Alessi con interventi di Jacopo Barozzi da Vignola a partire dalla seconda metà del Cinquecento. Ha la dignità di basilica papale e al suo interno è presente la Porziuncola, la cappella dove si raccoglieva in preghiera Francesco d'Assisi, e per questo centro della spiritualità francescana.",
+    "description_en": "The Basilica of Saint Mary of the Angels is a papal minor basilica situated in the plain at the foot of the hill of Assisi, Italy, in the frazione of Santa Maria degli Angeli.",
+    "short_description": "edificio religioso di Assisi",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bazylika_Santa_Maria_degli_Angeli_Asy%C5%BC.jpg/330px-Bazylika_Santa_Maria_degli_Angeli_Asy%C5%BC.jpg",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_degli_Angeli",
+    "wikipedia_url_en": "https://en.wikipedia.org/wiki/Papal_Basilica_of_Saint_Mary_of_the_Angels_in_Assisi",
+    "coords": {
+      "lat": 43.05779,
+      "lng": 12.58109
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-porziuncola",
+    "name": "Porziuncola",
+    "name_en": "Portiuncula",
+    "type": "Monumento / Sito Storico",
+    "description_it": "La Porziuncola è una piccola chiesa situata all'interno della basilica di Santa Maria degli Angeli, presso Assisi, annoverata tra i luoghi francescani più importanti: tra le sue mura, san Francesco comprese infatti la sua vocazione, accolse santa Chiara e i primi frati, ricevette infine il cosiddetto Perdono di Assisi, divenendo uno dei luoghi prediletti dal santo. Legato a questa chiesa è appunto il Perdono d'Assisi, che inizia la mattina del 1º agosto e si conclude alla sera del 2 agosto, giorni nei quali l'indulgenza, qui concessa tutti i giorni dell'anno, si estende alle chiese parrocchiali e francescane di tutto il mondo.",
+    "description_en": "The Portiuncula is a historic chapel in the town of Santa Maria degli Angeli, near Assisi, Italy. It is closely associated with Francis of Assisi and the Order of Friars Minor, who used the chapel as their headquarters. Following Francis's death in 1226, it became an important pilgrimage site. In the 16th century, a vast basilica, the Basilica of St Mary of the Angels, was built around the Portiuncula.",
+    "short_description": "piccola chiesa situata all'interno della Basilica di Santa Maria degli Angeli ad Assisi",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Santa_Maria_degli_Angeli_%28Porcjunkula%29.JPG/330px-Santa_Maria_degli_Angeli_%28Porcjunkula%29.JPG",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Porziuncola",
+    "wikipedia_url_en": "https://en.wikipedia.org/wiki/Portiuncula",
+    "coords": {
+      "lat": 43.05779,
+      "lng": 12.58109
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-sacro-convento",
+    "name": "Sacro Convento",
+    "name_en": "Sacro Convento",
+    "type": "Monumento / Sito Storico",
+    "description_it": "Il Sacro Convento di San Francesco in Assisi, sorge nella città serafica accanto all'omonima basilica la cui costruzione fu inaugurata da papa Gregorio IX il 17 luglio 1228, all'indomani della canonizzazione del Poverello. L'accesso principale è dalla piazza inferiore di San Francesco.",
+    "description_en": "The Sacro Convento is a Franciscan friary in Assisi, Umbria, Italy. The friary is connected as part of three buildings to the upper and lower church of the Basilica of San Francesco d'Assisi, which contains the body of Saint Francis. St. Francis wanted to be buried at this location outside of Assisi's city walls, called Hill of Hell, because our master Jesus of Nazareth also was killed like a criminal outside of the city of Jerusalem.",
+    "short_description": "convento dei francescani conventuali ad Assisi presso la Basilica di San Francesco",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Basilica_di_San_Francesco%2C_May_2017.jpg/330px-Basilica_di_San_Francesco%2C_May_2017.jpg",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Sacro_Convento",
+    "wikipedia_url_en": "https://en.wikipedia.org/wiki/Sacro_Convento",
+    "coords": {
+      "lat": 43.075,
+      "lng": 12.604722
+    },
+    "source": "Wikipedia"
+  },
+  {
+    "id": "wiki-piazza-del-comune--assisi-",
+    "name": "Piazza del Comune (Assisi)",
+    "name_en": null,
+    "type": "Monumento / Sito Storico",
+    "description_it": "La piazza del Comune, in Assisi, era il sito laico della città, circondata dai suoi più significativi palazzi, dove si svolgeva l'intera vita sociopolitica e culturale: è ritenuta tra le più rappresentative realizzazioni urbanistiche medievali umbre.",
+    "description_en": null,
+    "short_description": "piazza di Assisi",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Piazza_del_Comune001.jpg/330px-Piazza_del_Comune001.jpg",
+    "wikipedia_url_it": "https://it.wikipedia.org/wiki/Piazza_del_Comune_(Assisi)",
+    "wikipedia_url_en": null,
+    "coords": null,
+    "source": "Wikipedia"
+  }
+]

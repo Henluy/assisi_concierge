@@ -1,17 +1,16 @@
 
 import OpenAI from 'openai';
 
-const apiKey = process.env.OPENAI_API_KEY;
-
-if (!apiKey) {
-    console.warn('OPENAI_API_KEY is not defined');
-}
-
-export const openai = apiKey ? new OpenAI({ apiKey }) : null;
+export const getOpenAI = () => {
+    const apiKey = process.env.OPENAI_API_KEY;
+    if (!apiKey) {
+        throw new Error('OPENAI_API_KEY is not defined');
+    }
+    return new OpenAI({ apiKey });
+};
 
 export async function getChatMessage(userMessage: string, context: string = ""): Promise<string> {
-    if (!openai) return "OpenAI API not configured.";
-
+    const openai = getOpenAI();
     try {
         const systemPrompt = `Tu es le concierge officiel d'Assise (Assisi AI Concierge), un expert fiable et rigoureux.
 TON RÔLE : Aider les visiteurs avec des informations vérifiées sur la ville, son histoire, ses monuments et ses événements.
@@ -44,8 +43,7 @@ ${context ? context : 'Aucun contexte spécifique fourni. Base-toi uniquement su
 }
 
 export async function analyzeImage(imageUrl: string): Promise<string> {
-    if (!openai) return "OpenAI API not configured.";
-
+    const openai = getOpenAI();
     try {
         const response = await openai.chat.completions.create({
             model: "gpt-4o-mini",
@@ -85,8 +83,8 @@ export async function analyzeImage(imageUrl: string): Promise<string> {
 }
 
 export async function generateSpeech(text: string): Promise<Buffer | null> {
-    if (!openai) return null;
     try {
+        const openai = getOpenAI();
         const mp3 = await openai.audio.speech.create({
             model: "tts-1",
             voice: "alloy",

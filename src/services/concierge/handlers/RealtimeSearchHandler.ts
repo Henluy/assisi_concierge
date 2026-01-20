@@ -50,6 +50,9 @@ export class RealtimeSearchHandler implements IntentHandler {
             const pplxData = await searchWebRealtime(text, language);
 
             if (pplxData) {
+                const { logAIUsage } = await import('@/lib/quotas');
+                await logAIUsage({ identifier: chatId, serviceType: 'perplexity', modelName: 'sonar' });
+
                 const citations = pplxData.citations.map((c: string, i: number) => `[${i + 1}] ${new URL(c).hostname}`).join(', ');
                 let textWithSources = `${pplxData.text}\n\n🔍 *Sources:* ${citations}`;
 

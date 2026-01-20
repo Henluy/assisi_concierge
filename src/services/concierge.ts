@@ -10,6 +10,17 @@ export class ConciergeService {
     private static dispatcher = new IntentDispatcher();
 
     static async processRequest(text: string, chatId: string, language: string = 'fr'): Promise<ConciergeResponse> {
+        // 1. Quota Check
+        const { checkQuota } = await import('@/lib/quotas');
+        const quota = await checkQuota(chatId);
+
+        if (!quota.allowed) {
+            return {
+                intent: 'error',
+                text: quota.message || "Limit reached."
+            };
+        }
+
         // Normalize language
         const validLang = (TRANSLATIONS[language as Language] ? language : 'fr') as Language;
 
@@ -19,7 +30,8 @@ export class ConciergeService {
             language: validLang
         };
 
-        const handler = this.dispatcher.getHandler(text);
+        // Use LLM-based intent classification (async)
+        const handler = await this.dispatcher.getHandlerAsync(text);
         const result = await handler.handle(context);
 
         // Track Intent (Fire & Forget)

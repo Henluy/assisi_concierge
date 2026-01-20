@@ -24,6 +24,14 @@ export class AudioGuideHandler implements IntentHandler {
         const summary = await getChatMessage(prompt);
         const audioBuffer = await generateSpeech(summary);
 
+        const { logAIUsage } = await import('@/lib/quotas');
+        // Log Chat
+        await logAIUsage({ identifier: context.chatId, serviceType: 'openai_chat', modelName: 'gpt-4o-mini' });
+        // Log TTS
+        if (audioBuffer) {
+            await logAIUsage({ identifier: context.chatId, serviceType: 'tts', modelName: 'tts-1' });
+        }
+
         return {
             intent: 'audio',
             text: `🎧 ${langLabels.audio}:\n\n"${summary}"`,

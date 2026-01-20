@@ -18,24 +18,22 @@ export default function DashboardPage() {
     const router = useRouter();
 
     useEffect(() => {
-        // Check Auth
+        // Redirection logic is now handled by Middleware.
+        // We just fetch data for the authenticated user.
         supabase.auth.getSession().then(({ data: { session } }) => {
-            if (!session) {
-                router.push('/dashboard/login');
-                return;
+            if (session) {
+                setUser(session.user);
+                fetch(`/api/merchants/dashboard?merchantId=${session.user.email}`)
+                    .then(res => res.json())
+                    .then(data => {
+                        setStats(data);
+                        setLoading(false);
+                    })
+                    .catch(err => {
+                        console.error(err);
+                        setLoading(false);
+                    });
             }
-            setUser(session.user);
-            // Fetch data from our API using user email as merchant ID (for demo)
-            fetch(`/api/merchants/dashboard?merchantId=${session.user.email}`)
-                .then(res => res.json())
-                .then(data => {
-                    setStats(data);
-                    setLoading(false);
-                })
-                .catch(err => {
-                    console.error(err);
-                    setLoading(false);
-                });
         });
     }, [router]);
 
@@ -87,18 +85,24 @@ export default function DashboardPage() {
                 </div>
             </div>
 
-            {/* AI Insights */}
-            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-8">
-                <h3 className="text-lg font-semibold text-gray-800 mb-4">🤖 Ce que demandent les touristes</h3>
-                <div className="flex gap-4 overflow-x-auto">
-                    {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
-                    {stats?.stats?.topIntents?.map(([label, count]: any) => (
-                        <div key={label} className="bg-blue-50 px-4 py-3 rounded-lg border border-blue-100 min-w-[150px]">
-                            <p className="text-xs text-blue-500 uppercase font-semibold">{label}</p>
-                            <p className="text-2xl font-bold text-blue-900">{count} <span className="text-sm font-normal text-gray-400">requêtes</span></p>
-                        </div>
-                    )) || <p className="text-gray-400 italic">Pas assez de données...</p>}
+            {/* AI Insights and Knowledge Management */}
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+                {/* AI Insights */}
+                <div className="lg:col-span-2 bg-white rounded-lg shadow-sm border border-gray-200 p-6">
+                    <h3 className="text-lg font-semibold text-gray-800 mb-4">🤖 Ce que demandent les touristes</h3>
+                    <div className="flex gap-4 overflow-x-auto pb-2">
+                        {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
+                        {stats?.stats?.topIntents?.map(([label, count]: any) => (
+                            <div key={label} className="bg-blue-50 px-4 py-3 rounded-lg border border-blue-100 min-w-[150px]">
+                                <p className="text-xs text-blue-500 uppercase font-semibold">{label}</p>
+                                <p className="text-2xl font-bold text-blue-900">{count} <span className="text-sm font-normal text-gray-400">requêtes</span></p>
+                            </div>
+                        )) || <p className="text-gray-400 italic">Pas assez de données...</p>}
+                    </div>
                 </div>
+
+                {/* Knowledge Management (NEW) */}
+                <KnowledgeManager userEmail={user?.email} />
             </div>
 
             {/* Recent Table */}
@@ -137,6 +141,73 @@ export default function DashboardPage() {
                     </tbody>
                 </table>
             </div>
+        </div>
+    );
+}
+
+function KnowledgeManager({ userEmail }: { userEmail: string }) {
+    const [content, setContent] = useState('');
+    const [isUpdating, setIsUpdating] = useState(false);
+    const [success, setSuccess] = useState(false);
+
+    const handleUpdateKnowledge = async () => {
+        if (!content.trim()) return;
+        setIsUpdating(true);
+        try {
+            const res = await fetch('/api/merchants/knowledge', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    content,
+                    merchantId: userEmail,
+                    type: 'manual_update'
+                })
+            });
+
+            if (res.ok) {
+                setSuccess(true);
+                setContent('');
+                setTimeout(() => setSuccess(false), 5000);
+            } else {
+                alert("Errore durante l'aggiornamento della conoscenza.");
+            }
+        } catch (err) {
+            console.error(err);
+            alert("Errore di connessione.");
+        } finally {
+            setIsUpdating(false);
+        }
+    };
+
+    return (
+        <div className="bg-white rounded-lg shadow-sm border border-basilica-gold/20 p-6 flex flex-col">
+            <h3 className="text-lg font-semibold text-gray-800 mb-2 flex items-center gap-2">
+                🧠 Oracolo Locale: Insegnami
+            </h3>
+            <p className="text-xs text-gray-500 mb-4">
+                Aggiorna menu, orari stagionali o info speciali. L&apos;AI le imparerà all&apos;istante.
+            </p>
+
+            <textarea
+                value={content}
+                onChange={(e) => setContent(e.target.value)}
+                placeholder="Es: Da oggi il menu degustazione include il tartufo bianco di Norcia..."
+                className="flex-grow min-h-[120px] p-3 border border-gray-200 rounded-xl text-sm focus:ring-2 focus:ring-basilica-gold focus:border-transparent transition-all mb-4 resize-none"
+            />
+
+            <button
+                onClick={handleUpdateKnowledge}
+                disabled={isUpdating || !content.trim()}
+                className="w-full bg-basilica-gold hover:bg-amber-600 text-white font-bold py-3 rounded-xl transition-all disabled:opacity-50 shadow-md shadow-amber-600/10"
+            >
+                {isUpdating ? 'Ponderazione in corso...' : 'Aggiorna Conoscenza Bot'}
+            </button>
+
+            {success && (
+                <div className="mt-3 p-2 bg-green-50 text-green-700 text-xs rounded-lg text-center animate-fade-in">
+                    ✅ Conoscenza aggiornata! Il bot ora lo sa.
+                </div>
+            )}
         </div>
     );
 }

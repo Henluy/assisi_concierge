@@ -1,0 +1,110 @@
+{
+    "common": {
+        "backHome": "← Retour",
+        "loading": "Chargement...",
+        "error": "Erreur",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "search": "Rechercher...",
+        "all": "Tous",
+        "askConcierge": "Parler au Concierge"
+    },
+    "auth": {
+        "welcomeBack": "Bon retour",
+        "welcome": "Bienvenue",
+        "loginSubtitle": "Accédez à votre journal de voyage",
+        "registerSubtitle": "Créez votre profil voyageur",
+        "login": "Connexion",
+        "register": "Inscription",
+        "email": "Email",
+        "password": "Mot de passe",
+        "magicLink": "Lien Magique",
+        "sendMagicLink": "Envoyer le lien",
+        "createAccount": "Créer un compte",
+        "processing": "Traitement...",
+        "magicLinkSent": "✅ Lien envoyé ! Vérifiez votre email.",
+        "confirmEmail": "✅ Vérifiez votre email pour confirmer.",
+        "pendingApproval": "⏳ Votre compte est en attente d'approbation par un administrateur.",
+        "continueWithGoogle": "Continuer avec Google"
+    },
+    "map": {
+        "title": "Carte Interactive",
+        "placesToDiscover": "lieux à découvrir",
+        "searchPlace": "Rechercher un lieu...",
+        "getDirections": "Obtenir l'itinéraire",
+        "askAI": "Demander à l'IA"
+    },
+    "chat": {
+        "title": "Concierge IA",
+        "placeholder": "Posez votre question sur Assise...",
+        "send": "Envoyer",
+        "thinking": "Réflexion en cours...",
+        "saveToFavorites": "Sauvegarder",
+        "welcomeMessage": "Bonjour ! Je suis votre concierge IA pour Assise. Comment puis-je vous aider ?"
+    },
+    "myTravels": {
+        "title": "Mon Espace Voyage",
+        "subtitle": "Vos favoris et conversations",
+        "favorites": "Mes Favoris",
+        "chatHistory": "Historique des Chats",
+        "noFavorites": "Aucun favori pour le moment",
+        "noChats": "Aucune conversation",
+        "startChatting": "Commencer à discuter",
+        "logout": "Déconnexion"
+    },
+    "dashboard": {
+        "title": "Tableau de Bord",
+        "welcome": "Bienvenue",
+        "stats": "Statistiques",
+        "referrals": "Références",
+        "revenue": "Revenus",
+        "recentActivity": "Activité Récente"
+    },
+    "login": {
+        "title": "Espace Commerçant",
+        "subtitle": "Accédez à votre tableau de bord",
+        "chooseMethod": "Choisissez votre méthode de connexion",
+        "noAccount": "Pas encore de compte ?",
+        "createPartner": "Créer un compte partenaire"
+    },
+    "callback": {
+        "title": "Finaliser Connexion",
+        "aboutToSignIn": "Vous êtes sur le point de vous connecter.",
+        "clickToFinalize": "Cliquez ci-dessous pour sécuriser votre session.",
+        "finalizeBtn": "Finaliser Access",
+        "missingCode": "Code manquant. Veuillez demander un nouveau lien.",
+        "welcomeBack": "Bon retour !",
+        "redirecting": "Redirection...",
+        "backToLogin": "Retour au Login"
+    },
+    "home": {
+        "subtitle": "Votre guide touristique intelligent à Assise.",
+        "description": "Découvrez les meilleurs restaurants, lieux secrets et histoires locales grâce à notre IA.",
+        "botTitle": "🤖 Chatbot Telegram",
+        "botDesc": "Posez vos questions et recevez des réponses instantanées.",
+        "botBtn": "Lancer le Bot",
+        "mapTitle": "🗺️ Carte Interactive",
+        "mapDesc": "Explorez tous les lieux d'Assise sur une carte.",
+        "mapBtn": "Ouvrir la Carte",
+        "travelerTitle": "🌍 Espace Voyageur",
+        "travelerDesc": "Sauvegardez vos favoris et retrouvez vos échanges.",
+        "travelerBtn": "Connexion / Inscription",
+        "merchantTitle": "📊 Espace Commerçant",
+        "merchantDesc": "Suivez vos statistiques et commissions.",
+        "merchantBtn": "Accéder au Dashboard",
+        "newsTitle": "📅 Nouveautés du Centenaire 2026",
+        "newsItem1": "Ostension de Saint François : Programme complet.",
+        "newsItem2": "WTE 2026 : Le World Tourism Event revient.",
+        "newsItem3": "Calendimaggio : Édition spéciale 800 ans.",
+        "guideTitle": "🚗 Guide Pratique Assise",
+        "guideIntro": "Obtenez des infos immédiates sur :",
+        "guideAsk": "Demandez au Concierge : \"Où se garer aujourd'hui ?\"",
+        "guideParking": "Parkings 2025/26",
+        "guideZtl": "Horaires ZTL",
+        "guideLifts": "Ascenseurs Porta Nuova",
+        "b2bTitle": "🏨 Êtes-vous un Hôtel ou un Commerçant ?",
+        "b2bDesc": "Découvrez comment intégrer le Concierge IA.",
+        "b2bBtn": "Devenir Partner →",
+        "b2bProgram": "Programme Partner B2B"
+    }
+}
