@@ -4,6 +4,7 @@ import { cookies, headers } from "next/headers";
 import "./globals.css";
 
 import PWARegister from "@/components/PWARegister";
+import { Toaster } from "sonner";
 import {
   detectLanguageFromHeader,
   isLanguage,
@@ -78,7 +79,14 @@ export default async function RootLayout({
       <body
         className={`${inter.variable} ${merriweather.variable} antialiased font-body bg-umbrian-stone text-gray-900`}
       >
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:bg-assisi-blue focus:text-white focus:rounded"
+        >
+          Skip to content
+        </a>
         <PWARegister />
+        <Toaster position="top-right" richColors closeButton />
         {children}
       </body>
     </html>

@@ -4,13 +4,8 @@ import { useState, useEffect } from "react";
 import { createClient } from "@/lib/supabase";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import {
-  translations,
-  FLAGS,
-  type Language,
-  detectBrowserLanguage,
-  SUPPORTED_LANGUAGES,
-} from "@/lib/i18n";
+import { translations, type Language, detectBrowserLanguage } from "@/lib/i18n";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
 export default function LoginPage() {
   const [lang, setLang] = useState<Language>("it");
@@ -145,19 +140,14 @@ export default function LoginPage() {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-umbrian-stone p-4 font-sans relative">
-      {/* Language Selector */}
-      <div className="absolute top-4 right-4 flex gap-2 z-50">
-        {SUPPORTED_LANGUAGES.map((l) => (
-          <button
-            key={l}
-            onClick={() => setLang(l)}
-            className={`text-xl hover:scale-110 transition-transform ${lang === l ? "scale-125 drop-shadow-md" : "opacity-60 grayscale hover:grayscale-0"}`}
-            title={l.toUpperCase()}
-          >
-            {FLAGS[l]}
-          </button>
-        ))}
-      </div>
+      <LanguageSwitcher
+        current={lang}
+        className="absolute top-4 right-4 z-50"
+        size="text-xl"
+      />
+      {/* Hidden lang updater hook (LanguageSwitcher uses cookie + router.refresh,
+          but we keep local state in sync via storage event would be overkill;
+          page refresh re-resolves the cookie via the layout's <html lang>). */}
 
       <div className="bg-white p-10 rounded-[2.5rem] shadow-2xl max-w-md w-full border border-gray-100 animate-in fade-in slide-in-from-bottom-4 duration-700">
         <div className="text-center mb-10">
@@ -195,31 +185,41 @@ export default function LoginPage() {
 
         <form onSubmit={handleLogin} className="space-y-5">
           <div>
-            <label className="block text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-2 ml-1">
+            <label
+              htmlFor="login-email"
+              className="block text-[10px] font-black text-gray-500 uppercase tracking-[0.2em] mb-2 ml-1"
+            >
               {ta.email[lang]}
             </label>
             <input
+              id="login-email"
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="esempio@assisi.it"
               required
-              className="w-full px-5 py-4 bg-gray-50 border border-gray-100 rounded-2xl focus:ring-2 focus:ring-basilica-gold focus:bg-white focus:border-transparent outline-none transition-all placeholder-gray-300 text-sm font-medium shadow-inner"
+              autoComplete="email"
+              className="w-full px-5 py-4 bg-gray-50 border border-gray-100 rounded-2xl focus:ring-2 focus:ring-basilica-gold focus:bg-white focus:border-transparent outline-none transition-all placeholder-gray-400 text-sm font-medium shadow-inner"
             />
           </div>
 
           {authMode === "password" && (
-            <div className="animate-in fade-in slide-in-from-top-2 duration-300">
-              <label className="block text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-2 ml-1">
+            <div className="motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-top-2 motion-safe:duration-300">
+              <label
+                htmlFor="login-password"
+                className="block text-[10px] font-black text-gray-500 uppercase tracking-[0.2em] mb-2 ml-1"
+              >
                 {ta.password[lang]}
               </label>
               <input
+                id="login-password"
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
                 required
-                className="w-full px-5 py-4 bg-gray-50 border border-gray-100 rounded-2xl focus:ring-2 focus:ring-basilica-gold focus:bg-white focus:border-transparent outline-none transition-all placeholder-gray-300 text-sm font-medium shadow-inner"
+                autoComplete="current-password"
+                className="w-full px-5 py-4 bg-gray-50 border border-gray-100 rounded-2xl focus:ring-2 focus:ring-basilica-gold focus:bg-white focus:border-transparent outline-none transition-all placeholder-gray-400 text-sm font-medium shadow-inner"
               />
             </div>
           )}

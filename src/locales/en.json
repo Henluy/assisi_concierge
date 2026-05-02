@@ -5,9 +5,12 @@
     "error": "Error",
     "save": "Save",
     "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
     "search": "Search...",
     "all": "All",
-    "askConcierge": "Talk to Concierge"
+    "askConcierge": "Talk to Concierge",
+    "connectionError": "Connection error. Please try again."
   },
   "auth": {
     "welcomeBack": "Welcome Back",
@@ -55,7 +58,9 @@
     "payment_desc": "Thank you for your booking. You'll receive a confirmation email.",
     "booking_confirmed": "🎟️ Booking confirmed. See you in Assisi!",
     "back_chat": "Back to Chat",
-    "home": "Home"
+    "home": "Home",
+    "loginToSave": "Sign in to save your favorite places.",
+    "savedToFavorites": "“{name}” saved to favorites."
   },
   "myTravels": {
     "title": "My Travel Hub",
@@ -73,7 +78,10 @@
     "stats": "Statistics",
     "referrals": "Referrals",
     "revenue": "Revenue",
-    "recentActivity": "Recent Activity"
+    "recentActivity": "Recent Activity",
+    "knowledgeUpdated": "Knowledge updated. The bot now knows it.",
+    "knowledgeUpdateError": "Error while updating knowledge.",
+    "registrationError": "Submission failed. Try again later or email us."
   },
   "login": {
     "title": "Merchant Area",
@@ -91,6 +99,15 @@
     "welcomeBack": "Welcome back!",
     "redirecting": "Redirecting...",
     "backToLogin": "Back to Login"
+  },
+  "admin": {
+    "knowledgeTitle": "Brain Explorer",
+    "knowledgeDescription": "Audit and curate the Concierge's collective intelligence.",
+    "knowledgeSearch": "Search concepts, places, or dishes…",
+    "merchantUpload": "Merchant Upload",
+    "deleteVector": "Delete vector",
+    "confirmDeleteKnowledge": "Remove this knowledge from the AI brain?",
+    "knowledgeDeleted": "Knowledge removed."
   },
   "home": {
     "subtitle": "Your intelligent tourist guide in Assisi.",

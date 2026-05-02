@@ -5,9 +5,12 @@
     "error": "Error",
     "save": "Guardar",
     "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "delete": "Eliminar",
     "search": "Buscar...",
     "all": "Todos",
-    "askConcierge": "Hablar con el Conserje"
+    "askConcierge": "Hablar con el Conserje",
+    "connectionError": "Error de conexión. Inténtalo de nuevo más tarde."
   },
   "auth": {
     "welcomeBack": "Bienvenido",
@@ -36,7 +39,7 @@
   },
   "chat": {
     "title": "Conserje IA",
-    "placeholder": "Haz tu question sobre Asís...",
+    "placeholder": "Pregúntame sobre Asís...",
     "send": "Enviar",
     "thinking": "Pensando...",
     "saveToFavorites": "Guardar",
@@ -55,7 +58,9 @@
     "payment_desc": "Gracias por tu reserva. Recibirás un email de confirmación.",
     "booking_confirmed": "🎟️ Reserva confirmada. ¡Te esperamos en Asís!",
     "back_chat": "Volver al Chat",
-    "home": "Inicio"
+    "home": "Inicio",
+    "loginToSave": "Inicia sesión para guardar tus lugares favoritos.",
+    "savedToFavorites": "«{name}» guardado en favoritos."
   },
   "myTravels": {
     "title": "Mi Centro de Viaje",
@@ -73,7 +78,10 @@
     "stats": "Estadísticas",
     "referrals": "Referencias",
     "revenue": "Ingresos",
-    "recentActivity": "Actividad Reciente"
+    "recentActivity": "Actividad Reciente",
+    "knowledgeUpdated": "Conocimiento actualizado. El bot ya lo sabe.",
+    "knowledgeUpdateError": "Error al actualizar el conocimiento.",
+    "registrationError": "Error al enviar. Inténtalo más tarde o escríbenos."
   },
   "login": {
     "title": "Área de Comerciantes",
@@ -85,15 +93,24 @@
   "callback": {
     "title": "Finalizar sesión",
     "aboutToSignIn": "Estás a punto de iniciar sesión.",
-    "clickToFinalize": "Haz clic abajo per asegurar tu sesión.",
+    "clickToFinalize": "Haz clic abajo para asegurar tu sesión.",
     "finalizeBtn": "Finalizar sesión",
-    "missingCode": "Falta el código. Solicite un nuevo enlace.",
+    "missingCode": "Falta el código. Solicita un nuevo enlace.",
     "welcomeBack": "¡Bienvenido de nuevo!",
     "redirecting": "Redirigiendo...",
     "backToLogin": "Volver al Login"
   },
+  "admin": {
+    "knowledgeTitle": "Brain Explorer",
+    "knowledgeDescription": "Audita y cura la inteligencia colectiva del Conserje.",
+    "knowledgeSearch": "Busca conceptos, lugares o platos…",
+    "merchantUpload": "Carga del Comerciante",
+    "deleteVector": "Eliminar vector",
+    "confirmDeleteKnowledge": "¿Eliminar este conocimiento del cerebro de la IA?",
+    "knowledgeDeleted": "Conocimiento eliminado."
+  },
   "home": {
-    "subtitle": "Tu guía turístico intelligente en Asís.",
+    "subtitle": "Tu guía turístico inteligente en Asís.",
     "description": "Descubre los mejores restaurantes, lugares secretos e historias locales con nuestra IA.",
     "botTitle": "🤖 Chatbot Telegram",
     "botDesc": "Haz tus preguntas y recibe respuestas instantáneas.",

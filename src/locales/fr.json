@@ -5,9 +5,12 @@
     "error": "Erreur",
     "save": "Enregistrer",
     "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
     "search": "Rechercher...",
     "all": "Tous",
-    "askConcierge": "Parler au Concierge"
+    "askConcierge": "Parler au Concierge",
+    "connectionError": "Erreur de connexion. Réessayez plus tard."
   },
   "auth": {
     "welcomeBack": "Bon retour",
@@ -55,7 +58,9 @@
     "payment_desc": "Merci pour votre réservation. Vous recevrez un email de confirmation.",
     "booking_confirmed": "🎟️ Réservation confirmée. À bientôt à Assise !",
     "back_chat": "Retour au Chat",
-    "home": "Accueil"
+    "home": "Accueil",
+    "loginToSave": "Connecte-toi pour sauvegarder tes lieux préférés.",
+    "savedToFavorites": "« {name} » ajouté aux favoris."
   },
   "myTravels": {
     "title": "Mon Espace Voyage",
@@ -73,7 +78,10 @@
     "stats": "Statistiques",
     "referrals": "Références",
     "revenue": "Revenus",
-    "recentActivity": "Activité Récente"
+    "recentActivity": "Activité Récente",
+    "knowledgeUpdated": "Connaissance mise à jour. Le bot le sait maintenant.",
+    "knowledgeUpdateError": "Erreur lors de la mise à jour de la connaissance.",
+    "registrationError": "Échec de l'envoi. Réessayez plus tard ou écrivez-nous."
   },
   "login": {
     "title": "Espace Commerçant",
@@ -91,6 +99,15 @@
     "welcomeBack": "Bon retour !",
     "redirecting": "Redirection...",
     "backToLogin": "Retour au Login"
+  },
+  "admin": {
+    "knowledgeTitle": "Brain Explorer",
+    "knowledgeDescription": "Auditez et curatez l'intelligence collective du concierge.",
+    "knowledgeSearch": "Cherchez des concepts, lieux ou plats…",
+    "merchantUpload": "Upload Commerçant",
+    "deleteVector": "Supprimer le vecteur",
+    "confirmDeleteKnowledge": "Retirer cette connaissance du cerveau de l'IA ?",
+    "knowledgeDeleted": "Connaissance supprimée."
   },
   "home": {
     "subtitle": "Votre guide touristique intelligent à Assise.",
@@ -119,8 +136,8 @@
     "guideLifts": "Ascenseurs Porta Nuova",
     "b2bTitle": "🏨 Êtes-vous un Hôtel ou un Commerçant ?",
     "b2bDesc": "Découvrez comment intégrer le Concierge IA.",
-    "b2bBtn": "Devenir Partner →",
-    "b2bProgram": "Programme Partner B2B",
+    "b2bBtn": "Devenir Partenaire →",
+    "b2bProgram": "Programme Partenaires B2B",
     "askPlaceholder": "Posez votre question sur Assise...",
     "quickEat": "🍝 Où manger ?",
     "quickBus": "🚌 Horaires bus",

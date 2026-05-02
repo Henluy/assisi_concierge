@@ -5,9 +5,12 @@
     "error": "Errore",
     "save": "Salva",
     "cancel": "Annulla",
+    "confirm": "Conferma",
+    "delete": "Elimina",
     "search": "Cerca...",
     "all": "Tutti",
-    "askConcierge": "Parla col Concierge"
+    "askConcierge": "Parla col Concierge",
+    "connectionError": "Errore di connessione. Riprova più tardi."
   },
   "auth": {
     "welcomeBack": "Bentornato",
@@ -55,7 +58,9 @@
     "payment_desc": "Grazie per la tua prenotazione. Riceverai una conferma via email.",
     "booking_confirmed": "🎟️ Prenotazione confermata. Ti aspettiamo ad Assisi!",
     "back_chat": "Torna alla Chat",
-    "home": "Home"
+    "home": "Home",
+    "loginToSave": "Accedi per salvare i tuoi posti preferiti.",
+    "savedToFavorites": "« {name} » salvato nei preferiti."
   },
   "myTravels": {
     "title": "Il Mio Hub Viaggio",
@@ -73,7 +78,10 @@
     "stats": "Statistiche",
     "referrals": "Referenze",
     "revenue": "Ricavi",
-    "recentActivity": "Attività Recente"
+    "recentActivity": "Attività Recente",
+    "knowledgeUpdated": "Conoscenza aggiornata. Il bot lo sa ora.",
+    "knowledgeUpdateError": "Errore durante l'aggiornamento della conoscenza.",
+    "registrationError": "Errore durante l'invio. Riprova più tardi o contattaci via email."
   },
   "login": {
     "title": "Area Commercianti",
@@ -91,6 +99,15 @@
     "welcomeBack": "Bentornato!",
     "redirecting": "Reindirizzamento...",
     "backToLogin": "Torna al Login"
+  },
+  "admin": {
+    "knowledgeTitle": "Brain Explorer",
+    "knowledgeDescription": "Verifica e cura l'intelligenza collettiva del Concierge.",
+    "knowledgeSearch": "Cerca concetti, luoghi o piatti…",
+    "merchantUpload": "Caricamento Commerciante",
+    "deleteVector": "Elimina vettore",
+    "confirmDeleteKnowledge": "Sicuro di voler rimuovere questa conoscenza dal cervello dell'AI?",
+    "knowledgeDeleted": "Conoscenza eliminata."
   },
   "home": {
     "subtitle": "La tua guida turistica intelligente ad Assisi.",

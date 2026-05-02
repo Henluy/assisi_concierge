@@ -50,6 +50,7 @@ const nextConfig = {
     },
     experimental: {
         optimizePackageImports: ['lucide-react', 'react-markdown'],
+        ppr: 'incremental',
     },
     async headers() {
         return [{ source: '/(.*)', headers: securityHeaders }];

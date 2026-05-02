@@ -5,9 +5,12 @@
     "error": "Fehler",
     "save": "Speichern",
     "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
     "search": "Suchen...",
     "all": "Alle",
-    "askConcierge": "Mit Concierge sprechen"
+    "askConcierge": "Mit Concierge sprechen",
+    "connectionError": "Verbindungsfehler. Bitte erneut versuchen."
   },
   "auth": {
     "welcomeBack": "Willkommen zurück",
@@ -55,7 +58,9 @@
     "payment_desc": "Danke für Ihre Buchung. Sie erhalten eine Bestätigung per E-Mail.",
     "booking_confirmed": "🎟️ Buchung bestätigt. Bis bald in Assisi!",
     "back_chat": "Zurück zum Chat",
-    "home": "Startseite"
+    "home": "Startseite",
+    "loginToSave": "Melde dich an, um deine Lieblingsorte zu speichern.",
+    "savedToFavorites": "„{name}“ zu Favoriten hinzugefügt."
   },
   "myTravels": {
     "title": "Mein Reise-Hub",
@@ -73,7 +78,10 @@
     "stats": "Statistiken",
     "referrals": "Empfehlungen",
     "revenue": "Einnahmen",
-    "recentActivity": "Letzte Aktivität"
+    "recentActivity": "Letzte Aktivität",
+    "knowledgeUpdated": "Wissen aktualisiert. Der Bot kennt es jetzt.",
+    "knowledgeUpdateError": "Fehler beim Aktualisieren des Wissens.",
+    "registrationError": "Übermittlung fehlgeschlagen. Versuchen Sie es später erneut oder schreiben Sie uns."
   },
   "login": {
     "title": "Händlerbereich",
@@ -91,6 +99,15 @@
     "welcomeBack": "Willkommen zurück!",
     "redirecting": "Weiterleitung...",
     "backToLogin": "Zurück zum Login"
+  },
+  "admin": {
+    "knowledgeTitle": "Brain Explorer",
+    "knowledgeDescription": "Prüfen und kuratieren Sie die kollektive Intelligenz des Concierge.",
+    "knowledgeSearch": "Konzepte, Orte oder Gerichte suchen…",
+    "merchantUpload": "Händler-Upload",
+    "deleteVector": "Vektor löschen",
+    "confirmDeleteKnowledge": "Dieses Wissen aus dem KI-Gehirn entfernen?",
+    "knowledgeDeleted": "Wissen entfernt."
   },
   "home": {
     "subtitle": "Ihr intelligenter Reiseführer in Assisi.",

@@ -93,24 +93,34 @@ export function detectLanguageFromHeader(
   return DEFAULT_LANGUAGE;
 }
 
-/**
- * Format a date in the user's locale.
- */
+const LOCALE_MAP: Record<Language, string> = {
+  fr: "fr-FR",
+  en: "en-GB",
+  it: "it-IT",
+  de: "de-DE",
+  es: "es-ES",
+};
+
+/** Format a date in the user's locale (long form). */
 export function formatDate(
   date: Date | string | number,
   lang: Language,
 ): string {
   const d = typeof date === "object" ? date : new Date(date);
-  const localeMap: Record<Language, string> = {
-    fr: "fr-FR",
-    en: "en-GB",
-    it: "it-IT",
-    de: "de-DE",
-    es: "es-ES",
-  };
-  return new Intl.DateTimeFormat(localeMap[lang], { dateStyle: "long" }).format(
-    d,
-  );
+  return new Intl.DateTimeFormat(LOCALE_MAP[lang], {
+    dateStyle: "long",
+  }).format(d);
+}
+
+/** Format a clock time in the user's locale (short form). */
+export function formatTime(
+  date: Date | string | number,
+  lang: Language,
+): string {
+  const d = typeof date === "object" ? date : new Date(date);
+  return new Intl.DateTimeFormat(LOCALE_MAP[lang], {
+    timeStyle: "short",
+  }).format(d);
 }
 
 /**
@@ -139,6 +149,7 @@ const sections: Array<keyof LocaleShape> = [
   "dashboard",
   "login",
   "callback",
+  "admin",
   "home",
 ];
 

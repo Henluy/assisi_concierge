@@ -1,5 +1,7 @@
 import OpenAI from "openai";
 import crypto from "crypto";
+import { streamText, type StreamTextResult, type ToolSet } from "ai";
+import { openai as aiSdkOpenAI } from "@ai-sdk/openai";
 import { logger } from "./logger";
 import { createAdminClient } from "./supabase";
 
@@ -33,6 +35,32 @@ DÉTAILS :
 - Si c'est un plat local, identifie-le et mentionne pourquoi il est typique.
 - Sois passionnant, éducatif et utilise des emojis 🏛️🎨.
 Si tu ne peux pas identifier avec certitude, demande une photo plus nette ou plus proche.`;
+
+/**
+ * Streaming counterpart to getChatMessage. Returns an AI SDK StreamTextResult
+ * the route can pipe directly to the client via toTextStreamResponse().
+ */
+export function streamChatMessage(
+  userMessage: string,
+  context: string = "",
+  systemPromptOverride?: string,
+): StreamTextResult<ToolSet, string> {
+  const userContent = context
+    ? `CONTEXTE DE VÉRITÉ :\n${context}\n\n---\n\nQuestion : ${userMessage}`
+    : userMessage;
+
+  const system = systemPromptOverride
+    ? `${SYSTEM_PROMPT_CHAT}\n\n${systemPromptOverride}`
+    : SYSTEM_PROMPT_CHAT;
+
+  return streamText({
+    model: aiSdkOpenAI("gpt-4o-mini"),
+    system,
+    prompt: userContent,
+    temperature: 0.3,
+    maxOutputTokens: 200,
+  });
+}
 
 export async function getChatMessage(
   userMessage: string,

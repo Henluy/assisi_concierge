@@ -4,6 +4,21 @@ import { useEffect, useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
+import {
+  t,
+  formatDate,
+  isLanguage,
+  DEFAULT_LANGUAGE,
+  type Language,
+} from "@/lib/i18n";
+import { toast } from "@/lib/toast";
+
+function readLangCookie(): Language {
+  if (typeof document === "undefined") return DEFAULT_LANGUAGE;
+  const match = document.cookie.match(/(?:^|;\s*)lang=([^;]+)/);
+  const value = match?.[1];
+  return isLanguage(value) ? value : DEFAULT_LANGUAGE;
+}
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
@@ -158,7 +173,7 @@ export default function DashboardPage() {
             {stats?.recentActivity?.map((ref: any) => (
               <tr key={ref.id} className="hover:bg-gray-50">
                 <td className="px-6 py-4 text-sm text-gray-900">
-                  {new Date(ref.created_at).toLocaleDateString()}
+                  {formatDate(ref.created_at, readLangCookie())}
                 </td>
                 <td className="px-6 py-4 text-sm font-medium">€{ref.amount}</td>
                 <td className="px-6 py-4 text-sm">
@@ -210,13 +225,14 @@ function KnowledgeManager({ userId }: { userId: string }) {
       if (res.ok) {
         setSuccess(true);
         setContent("");
+        toast.success(t("dashboard.knowledgeUpdated", readLangCookie()));
         setTimeout(() => setSuccess(false), 5000);
       } else {
-        alert("Errore durante l'aggiornamento della conoscenza.");
+        toast.error(t("dashboard.knowledgeUpdateError", readLangCookie()));
       }
     } catch (err) {
       console.error(err);
-      alert("Errore di connessione.");
+      toast.error(t("common.connectionError", readLangCookie()));
     } finally {
       setIsUpdating(false);
     }
