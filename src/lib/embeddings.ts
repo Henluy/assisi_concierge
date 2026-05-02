@@ -1,55 +1,60 @@
-import { getOpenAI } from './openai';
-import { createAdminClient } from './supabase';
+import { getOpenAI } from "./openai";
+import { createAdminClient } from "./supabase";
+import { logger } from "./logger";
 
 export const generateEmbedding = async (text: string): Promise<number[]> => {
-    const openai = getOpenAI();
-    try {
-        const response = await openai.embeddings.create({
-            model: "text-embedding-3-small",
-            input: text.replace(/\n/g, ' '),
-        });
-        return response.data[0].embedding;
-    } catch (error) {
-        console.error('Error generating embedding:', error);
-        throw error;
-    }
+  const openai = getOpenAI();
+  try {
+    const response = await openai.embeddings.create({
+      model: "text-embedding-3-small",
+      input: text.replace(/\n/g, " "),
+    });
+    return response.data[0].embedding;
+  } catch (error) {
+    logger.error("embeddings", "generate failed", {
+      error: (error as Error).message,
+    });
+    throw error;
+  }
 };
 
 export const storeKnowledge = async (content: string, metadata: unknown) => {
-    const supabase = createAdminClient();
-    const embedding = await generateEmbedding(content);
+  const supabase = createAdminClient();
+  const embedding = await generateEmbedding(content);
 
-    const { error } = await supabase.from('knowledge_vectors').insert({
-        content,
-        metadata,
-        embedding
+  const { error } = await supabase.from("knowledge_vectors").insert({
+    content,
+    metadata,
+    embedding,
+  });
+
+  if (error) {
+    logger.error("embeddings", "storeKnowledge failed", {
+      error: error.message,
     });
-
-    if (error) {
-        console.error('Error storing knowledge:', error);
-        throw error;
-    }
+    throw error;
+  }
 };
 
 export const searchKnowledge = async (query: string, limit: number = 3) => {
-    const supabase = createAdminClient();
-    if (!supabase) return [];
+  const supabase = createAdminClient();
+  if (!supabase) return [];
 
-    // Generate embedding for the query
-    const queryEmbedding = await generateEmbedding(query);
-    if (!queryEmbedding) return [];
+  const queryEmbedding = await generateEmbedding(query);
+  if (!queryEmbedding) return [];
 
-    // Call the RPC function match_knowledge
-    const { data, error } = await supabase.rpc('match_knowledge', {
-        query_embedding: queryEmbedding,
-        match_threshold: 0.25, // Optimized threshold based on testing
-        match_count: limit
+  const { data, error } = await supabase.rpc("match_knowledge", {
+    query_embedding: queryEmbedding,
+    match_threshold: 0.25,
+    match_count: limit,
+  });
+
+  if (error) {
+    logger.error("embeddings", "searchKnowledge failed", {
+      error: error.message,
     });
+    return [];
+  }
 
-    if (error) {
-        console.error('Error searching knowledge:', error);
-        return [];
-    }
-
-    return data;
+  return data;
 };

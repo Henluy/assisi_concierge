@@ -3,16 +3,20 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { translations, FLAGS, type Language, detectBrowserLanguage, SUPPORTED_LANGUAGES } from "@/lib/i18n";
+import {
+  translations,
+  FLAGS,
+  type Language,
+  detectBrowserLanguage,
+  SUPPORTED_LANGUAGES,
+} from "@/lib/i18n";
 
 export default function Home() {
-  const [lang, setLang] = useState<Language>(() => {
-    if (typeof window !== "undefined") return detectBrowserLanguage();
-    return "it";
-  });
+  const [lang, setLang] = useState<Language>("it");
 
   useEffect(() => {
-    // Falls back to detection just in case initialization was skipped or needs refresh
+    // Browser-only language detection on mount.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setLang(detectBrowserLanguage());
   }, []);
 
@@ -63,7 +67,7 @@ export default function Home() {
             onSubmit={(e) => {
               e.preventDefault();
               const form = e.target as HTMLFormElement;
-              const input = form.elements.namedItem('q') as HTMLInputElement;
+              const input = form.elements.namedItem("q") as HTMLInputElement;
               if (input.value.trim()) {
                 window.location.href = `/chat?q=${encodeURIComponent(input.value)}&demo=true`;
               }
@@ -73,20 +77,41 @@ export default function Home() {
             <input
               name="q"
               type="text"
-              placeholder={translations.common.askPlaceholder?.[lang] || "Chiedimi qualsiasi cosa su Assisi..."}
+              placeholder={
+                t.askPlaceholder?.[lang] ||
+                "Chiedimi qualsiasi cosa su Assisi..."
+              }
               className="w-full py-4 pl-6 pr-14 rounded-full border-2 border-assisi-blue/20 shadow-lg focus:border-basilica-gold focus:ring-4 focus:ring-basilica-gold/10 outline-none text-lg transition-all"
             />
             <button
               type="submit"
               className="absolute right-2 top-2 p-2 bg-basilica-gold text-white rounded-full hover:bg-amber-600 transition-colors shadow-md"
             >
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
             </button>
           </form>
-          <div className="flex justify-center gap-3 mt-3 text-xs text-gray-400 font-medium">
-            <span className="bg-white/50 px-2 py-1 rounded-md border border-gray-200">🍝 Dove mangiare?</span>
-            <span className="bg-white/50 px-2 py-1 rounded-md border border-gray-200">🚌 Orari bus</span>
-            <span className="bg-white/50 px-2 py-1 rounded-md border border-gray-200">⛪ Messe oggi</span>
+          <div className="flex justify-center flex-wrap gap-3 mt-3 text-xs text-gray-400 font-medium">
+            <span className="bg-white/50 px-2 py-1 rounded-md border border-gray-200">
+              {t.quickEat?.[lang] || "🍝 Dove mangiare?"}
+            </span>
+            <span className="bg-white/50 px-2 py-1 rounded-md border border-gray-200">
+              {t.quickBus?.[lang] || "🚌 Orari bus"}
+            </span>
+            <span className="bg-white/50 px-2 py-1 rounded-md border border-gray-200">
+              {t.quickMass?.[lang] || "⛪ Messe oggi"}
+            </span>
           </div>
         </div>
 
@@ -96,7 +121,9 @@ export default function Home() {
             <h2 className="text-2xl font-heading font-bold text-assisi-blue mb-3 group-hover:text-basilica-gold transition-colors">
               {t.botTitle[lang]}
             </h2>
-            <p className="text-gray-600 mb-6 leading-relaxed">{t.botDesc[lang]}</p>
+            <p className="text-gray-600 mb-6 leading-relaxed">
+              {t.botDesc[lang]}
+            </p>
             <a
               href="https://t.me/AssisiGuideBot"
               target="_blank"
@@ -111,7 +138,9 @@ export default function Home() {
             <h2 className="text-2xl font-heading font-bold text-green-700 mb-3 group-hover:text-basilica-gold transition-colors">
               {t.mapTitle[lang]}
             </h2>
-            <p className="text-gray-600 mb-6 leading-relaxed">{t.mapDesc[lang]}</p>
+            <p className="text-gray-600 mb-6 leading-relaxed">
+              {t.mapDesc[lang]}
+            </p>
             <Link
               href="/map"
               className="inline-block w-full py-4 px-6 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors shadow-md hover:shadow-lg"
@@ -125,7 +154,9 @@ export default function Home() {
             <h2 className="text-2xl font-heading font-bold text-basilica-gold mb-3 group-hover:text-assisi-blue transition-colors">
               {t.travelerTitle[lang]}
             </h2>
-            <p className="text-gray-600 mb-6 leading-relaxed">{t.travelerDesc[lang]}</p>
+            <p className="text-gray-600 mb-6 leading-relaxed">
+              {t.travelerDesc[lang]}
+            </p>
             <Link
               href="/auth"
               className="inline-block w-full py-4 px-6 bg-basilica-gold text-white font-semibold rounded-xl hover:bg-amber-600 transition-colors shadow-md hover:shadow-lg"
@@ -139,7 +170,9 @@ export default function Home() {
             <h2 className="text-2xl font-heading font-bold text-franciscan-brown mb-3 group-hover:text-basilica-gold transition-colors">
               {t.merchantTitle[lang]}
             </h2>
-            <p className="text-gray-600 mb-6 leading-relaxed">{t.merchantDesc[lang]}</p>
+            <p className="text-gray-600 mb-6 leading-relaxed">
+              {t.merchantDesc[lang]}
+            </p>
             <Link
               href="/dashboard"
               className="inline-block w-full py-4 px-6 bg-white text-franciscan-brown border-2 border-franciscan-brown/20 font-semibold rounded-xl hover:bg-franciscan-brown hover:text-white transition-all shadow-sm"
@@ -178,13 +211,17 @@ export default function Home() {
               {t.guideTitle[lang]}
             </h3>
             <div className="space-y-3">
-              <p className="text-sm text-gray-700">
-                {t.guideIntro[lang]}
-              </p>
+              <p className="text-sm text-gray-700">{t.guideIntro[lang]}</p>
               <div className="flex flex-wrap gap-2">
-                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">{t.guideParking[lang]}</span>
-                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">{t.guideZtl[lang]}</span>
-                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">{t.guideLifts[lang]}</span>
+                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">
+                  {t.guideParking[lang]}
+                </span>
+                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">
+                  {t.guideZtl[lang]}
+                </span>
+                <span className="bg-blue-50 text-assisi-blue px-3 py-1 rounded-full text-xs font-bold ring-1 ring-blue-100">
+                  {t.guideLifts[lang]}
+                </span>
               </div>
               <p className="text-xs text-gray-500 italic mt-2">
                 * {t.guideAsk[lang]}
@@ -198,9 +235,7 @@ export default function Home() {
           <h3 className="text-xl font-heading font-bold text-assisi-blue mb-2">
             {t.b2bTitle[lang]}
           </h3>
-          <p className="text-gray-600 mb-4">
-            {t.b2bDesc[lang]}
-          </p>
+          <p className="text-gray-600 mb-4">{t.b2bDesc[lang]}</p>
           <Link
             href="/partners"
             className="inline-block py-3 px-6 bg-basilica-gold text-white font-semibold rounded-xl hover:bg-amber-600 transition-colors shadow-md"

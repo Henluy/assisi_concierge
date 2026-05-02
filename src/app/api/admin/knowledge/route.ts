@@ -1,48 +1,51 @@
-import { NextRequest, NextResponse } from 'next/server';
-import { createAdminClient } from '@/lib/supabase';
+import { NextRequest, NextResponse } from "next/server";
+import { createAdminClient } from "@/lib/supabase";
+import { requireSuperAdmin } from "@/lib/api-auth";
+import { withApiHandler } from "@/lib/api-handler";
 
-export async function GET(req: NextRequest) {
-    try {
-        const { searchParams } = new URL(req.url);
-        const query = searchParams.get('q');
-        const supabase = createAdminClient();
+export const GET = withApiHandler(
+  "admin.knowledge.GET",
+  async (req: NextRequest) => {
+    const auth = await requireSuperAdmin();
+    if (!auth.ok) return auth.response;
 
-        let request = supabase
-            .from('knowledge_vectors')
-            .select('id, content, metadata')
-            .order('id', { ascending: false });
+    const { searchParams } = new URL(req.url);
+    const query = searchParams.get("q");
+    const supabase = createAdminClient();
 
-        if (query) {
-            request = request.ilike('content', `%${query}%`);
-        }
+    let request = supabase
+      .from("knowledge_vectors")
+      .select("id, content, metadata")
+      .order("id", { ascending: false });
 
-        const { data, error } = await request.limit(50);
-
-        if (error) throw error;
-        return NextResponse.json(data);
-    } catch (error) {
-        console.error('Admin Knowledge Fetch Error:', error);
-        return NextResponse.json({ error: 'Failed to fetch knowledge' }, { status: 500 });
+    if (query) {
+      // Cap user-controlled wildcard pattern (no leading-only wildcard explosion)
+      const safeQuery = query.replace(/[%_]/g, " ").slice(0, 100);
+      request = request.ilike("content", `%${safeQuery}%`);
     }
-}
 
-export async function DELETE(req: NextRequest) {
-    try {
-        const { searchParams } = new URL(req.url);
-        const id = searchParams.get('id');
+    const { data, error } = await request.limit(50);
+    if (error) throw error;
+    return NextResponse.json(data);
+  },
+);
 
-        if (!id) return NextResponse.json({ error: 'Missing id' }, { status: 400 });
+export const DELETE = withApiHandler(
+  "admin.knowledge.DELETE",
+  async (req: NextRequest) => {
+    const auth = await requireSuperAdmin();
+    if (!auth.ok) return auth.response;
 
-        const supabase = createAdminClient();
-        const { error } = await supabase
-            .from('knowledge_vectors')
-            .delete()
-            .eq('id', id);
+    const { searchParams } = new URL(req.url);
+    const id = searchParams.get("id");
+    if (!id) return NextResponse.json({ error: "Missing id" }, { status: 400 });
 
-        if (error) throw error;
-        return NextResponse.json({ ok: true });
-    } catch (error) {
-        console.error('Admin Knowledge Delete Error:', error);
-        return NextResponse.json({ error: 'Failed to delete knowledge' }, { status: 500 });
-    }
-}
+    const supabase = createAdminClient();
+    const { error } = await supabase
+      .from("knowledge_vectors")
+      .delete()
+      .eq("id", id);
+    if (error) throw error;
+    return NextResponse.json({ ok: true });
+  },
+);

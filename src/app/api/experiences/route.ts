@@ -1,29 +1,28 @@
-import { NextRequest, NextResponse } from 'next/server';
-import { createClient } from '@supabase/supabase-js';
+import { NextRequest, NextResponse } from "next/server";
+import { createAdminClient } from "@/lib/supabase";
+import { withApiHandler } from "@/lib/api-handler";
 
-// Initialize Supabase Client
-const supabaseUrl = process.env.SUPABASE_URL!;
-const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY!; // Use Service Role to bypass potential RLS issues for the demo
-const supabase = createClient(supabaseUrl, supabaseKey);
+export const GET = withApiHandler(
+  "experiences.GET",
+  async (req: NextRequest) => {
+    const { searchParams } = new URL(req.url);
+    const category = searchParams.get("category");
 
-export async function GET(req: NextRequest) {
-    try {
-        const { searchParams } = new URL(req.url);
-        const category = searchParams.get('category');
+    const supabase = createAdminClient();
+    let query = supabase
+      .from("experiences")
+      .select(
+        "id, title, description, price, category, merchant_id, merchants(name)",
+      )
+      .limit(100);
 
-        let query = supabase.from('experiences').select('*, merchants(name)');
-
-        if (category) {
-            query = query.eq('category', category);
-        }
-
-        const { data, error } = await query;
-
-        if (error) throw error;
-
-        return NextResponse.json(data);
-    } catch (error) {
-        console.error('Experiences API Error:', error);
-        return NextResponse.json({ error: 'Internal Server Error' }, { status: 500 });
+    if (category) {
+      query = query.eq("category", category.slice(0, 100));
     }
-}
+
+    const { data, error } = await query;
+    if (error) throw error;
+
+    return NextResponse.json(data);
+  },
+);

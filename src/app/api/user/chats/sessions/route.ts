@@ -1,35 +1,46 @@
-import { NextRequest, NextResponse } from 'next/server';
-import { createAdminClient } from '@/lib/supabase';
+import { NextRequest, NextResponse } from "next/server";
+import { createAdminClient } from "@/lib/supabase";
+import { requireAuth } from "@/lib/api-auth";
+import { withApiHandler } from "@/lib/api-handler";
 
-export async function GET(req: NextRequest) {
-    const { searchParams } = new URL(req.url);
-    const userId = searchParams.get('userId');
+export const GET = withApiHandler("user.chats.sessions.GET", async () => {
+  const auth = await requireAuth();
+  if (!auth.ok) return auth.response;
 
-    if (!userId) return NextResponse.json({ error: 'UserId required' }, { status: 400 });
+  const supabase = createAdminClient();
+  const { data, error } = await supabase
+    .from("chat_sessions")
+    .select("id, title, created_at, updated_at")
+    .eq("user_id", auth.user.id)
+    .order("updated_at", { ascending: false })
+    .limit(100);
 
-    const supabase = createAdminClient();
-    const { data, error } = await supabase
-        .from('chat_sessions')
-        .select('*')
-        .eq('user_id', userId)
-        .order('updated_at', { ascending: false });
+  if (error)
+    return NextResponse.json({ error: error.message }, { status: 500 });
+  return NextResponse.json(data);
+});
 
-    if (error) return NextResponse.json({ error: error.message }, { status: 500 });
-    return NextResponse.json(data);
-}
+export const POST = withApiHandler(
+  "user.chats.sessions.POST",
+  async (req: NextRequest) => {
+    const auth = await requireAuth();
+    if (!auth.ok) return auth.response;
 
-export async function POST(req: NextRequest) {
     const body = await req.json();
-    const { userId, title } = body;
-
-    if (!userId) return NextResponse.json({ error: 'UserId required' }, { status: 400 });
+    const title =
+      typeof body?.title === "string"
+        ? body.title.slice(0, 200)
+        : "Nuova Conversazione";
 
     const supabase = createAdminClient();
     const { data, error } = await supabase
-        .from('chat_sessions')
-        .insert({ user_id: userId, title: title || 'Nuova Conversazione' })
-        .select();
+      .from("chat_sessions")
+      .insert({ user_id: auth.user.id, title })
+      .select()
+      .single();
 
-    if (error) return NextResponse.json({ error: error.message }, { status: 500 });
-    return NextResponse.json(data[0]);
-}
+    if (error)
+      return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json(data);
+  },
+);

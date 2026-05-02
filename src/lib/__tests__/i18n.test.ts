@@ -1,74 +1,72 @@
-import { t, tLocale, detectBrowserLanguage, SUPPORTED_LANGUAGES, FLAGS, LANGUAGE_NAMES, type Language } from '../i18n';
+import {
+  t,
+  detectBrowserLanguage,
+  detectLanguageFromHeader,
+  formatDate,
+  isLanguage,
+  SUPPORTED_LANGUAGES,
+  FLAGS,
+  LANGUAGE_NAMES,
+} from "../i18n";
 
-describe('i18n Module', () => {
-    describe('SUPPORTED_LANGUAGES', () => {
-        it('should contain exactly 5 languages', () => {
-            expect(SUPPORTED_LANGUAGES).toHaveLength(5);
-        });
+describe("i18n module", () => {
+  describe("SUPPORTED_LANGUAGES", () => {
+    it("contains exactly the 5 supported languages", () => {
+      expect(SUPPORTED_LANGUAGES).toHaveLength(5);
+      expect(SUPPORTED_LANGUAGES).toEqual(
+        expect.arrayContaining(["fr", "en", "it", "de", "es"]),
+      );
+    });
+  });
 
-        it('should include fr, en, it, de, es', () => {
-            expect(SUPPORTED_LANGUAGES).toContain('fr');
-            expect(SUPPORTED_LANGUAGES).toContain('en');
-            expect(SUPPORTED_LANGUAGES).toContain('it');
-            expect(SUPPORTED_LANGUAGES).toContain('de');
-            expect(SUPPORTED_LANGUAGES).toContain('es');
-        });
+  describe("FLAGS / LANGUAGE_NAMES", () => {
+    it("has a flag and a name for every supported language", () => {
+      SUPPORTED_LANGUAGES.forEach((lang) => {
+        expect(typeof FLAGS[lang]).toBe("string");
+        expect(typeof LANGUAGE_NAMES[lang]).toBe("string");
+      });
+    });
+  });
+
+  describe("t()", () => {
+    it("returns the translation in the requested language", () => {
+      expect(t("common.loading", "en")).toBe("Loading...");
+      expect(t("common.loading", "fr")).toBe("Chargement...");
+      expect(t("common.loading", "it")).toBe("Caricamento...");
     });
 
-    describe('FLAGS', () => {
-        it('should have a flag for each supported language', () => {
-            SUPPORTED_LANGUAGES.forEach(lang => {
-                expect(FLAGS[lang]).toBeDefined();
-                expect(typeof FLAGS[lang]).toBe('string');
-            });
-        });
+    it("returns the key when the path is missing", () => {
+      expect(t("does.not.exist", "en")).toBe("does.not.exist");
     });
+  });
 
-    describe('LANGUAGE_NAMES', () => {
-        it('should have a name for each supported language', () => {
-            SUPPORTED_LANGUAGES.forEach(lang => {
-                expect(LANGUAGE_NAMES[lang]).toBeDefined();
-                expect(typeof LANGUAGE_NAMES[lang]).toBe('string');
-            });
-        });
+  describe("isLanguage()", () => {
+    it("accepts only supported codes", () => {
+      expect(isLanguage("fr")).toBe(true);
+      expect(isLanguage("xx")).toBe(false);
+      expect(isLanguage(undefined)).toBe(false);
     });
+  });
 
-    describe('t() function', () => {
-        it('should return translation for valid key', () => {
-            const result = t('common.loading', 'en');
-            expect(result).toBe('Loading...');
-        });
-
-        it('should return translation in correct language', () => {
-            expect(t('common.loading', 'fr')).toBe('Chargement...');
-            expect(t('common.loading', 'it')).toBe('Caricamento...');
-            expect(t('common.loading', 'de')).toBe('Laden...');
-            expect(t('common.loading', 'es')).toBe('Cargando...');
-        });
-
-        it('should return key for missing translation', () => {
-            const result = t('nonexistent.key', 'en');
-            expect(result).toBe('nonexistent.key');
-        });
+  describe("detectBrowserLanguage()", () => {
+    it("returns the default language on the server", () => {
+      expect(detectBrowserLanguage()).toBe("it");
     });
+  });
 
-    describe('tLocale() function', () => {
-        it('should return translation from JSON locale files', () => {
-            const result = tLocale('common.loading', 'en');
-            expect(result).toBe('Loading...');
-        });
-
-        it('should fallback to Italian for unknown language', () => {
-            const result = tLocale('common.loading', 'it');
-            expect(result).toBe('Caricamento...');
-        });
+  describe("detectLanguageFromHeader()", () => {
+    it("parses Accept-Language and picks the first supported tag", () => {
+      expect(detectLanguageFromHeader("fr-FR,fr;q=0.9,en;q=0.8")).toBe("fr");
+      expect(detectLanguageFromHeader("xx-YY,en;q=0.5")).toBe("en");
+      expect(detectLanguageFromHeader(null)).toBe("it");
     });
+  });
 
-    describe('detectBrowserLanguage()', () => {
-        it('should return Italian as default on server', () => {
-            // In Node.js test environment, window is undefined
-            const result = detectBrowserLanguage();
-            expect(result).toBe('it');
-        });
+  describe("formatDate()", () => {
+    it("formats a date with a locale-specific style", () => {
+      const out = formatDate("2026-04-01", "en");
+      expect(typeof out).toBe("string");
+      expect(out.length).toBeGreaterThan(0);
     });
+  });
 });

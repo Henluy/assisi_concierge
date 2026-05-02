@@ -1,81 +1,120 @@
-import { NextRequest, NextResponse } from 'next/server';
-import { sendTelegramMessage } from '@/lib/telegram';
+import { NextRequest, NextResponse } from "next/server";
+import { sendTelegramMessage } from "@/lib/telegram";
+import { withApiHandler, rateLimit } from "@/lib/api-handler";
+import { getClientIp } from "@/lib/api-auth";
+import { logger } from "@/lib/logger";
 
-export async function POST(req: NextRequest) {
-    try {
-        const body = await req.json();
-        const { businessName, email, password, phone, businessType, address, website, message } = body;
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const RATE_LIMIT_PER_IP = 5; // registrations per hour
+const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000;
 
-        // 1. Validation
-        if (!businessName || !email || !password || !businessType) {
-            return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
-        }
+export const POST = withApiHandler(
+  "partners.register.POST",
+  async (req: NextRequest) => {
+    const ip = getClientIp(req);
+    if (!rateLimit(`register:${ip}`, RATE_LIMIT_PER_IP, RATE_LIMIT_WINDOW_MS)) {
+      return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+    }
 
-        // 2. Prepare Telegram Notification
-        const adminChatId = process.env.TELEGRAM_ADMIN_CHAT_ID;
+    const body = await req.json();
+    const {
+      businessName,
+      email,
+      password,
+      phone,
+      businessType,
+      address,
+      website,
+      message,
+    } = body as Record<string, string | undefined>;
 
-        if (adminChatId) {
-            const notificationText = `
-🚀 **Nuova Richiesta Partner!**
+    if (!businessName || !email || !password || !businessType) {
+      return NextResponse.json(
+        { error: "Missing required fields" },
+        { status: 400 },
+      );
+    }
+    if (!EMAIL_RE.test(email)) {
+      return NextResponse.json({ error: "Invalid email" }, { status: 400 });
+    }
+    if (password.length < 10) {
+      return NextResponse.json(
+        { error: "Password must be at least 10 characters" },
+        { status: 400 },
+      );
+    }
+    if (businessName.length > 200 || businessType.length > 100) {
+      return NextResponse.json({ error: "Field too long" }, { status: 413 });
+    }
+
+    const adminChatId = process.env.TELEGRAM_ADMIN_CHAT_ID;
+    if (adminChatId) {
+      const notificationText = `🚀 **Nuova Richiesta Partner!**
 
 🏛️ **Business**: ${businessName}
 📧 **Email**: ${email}
-📞 **Telefono**: ${phone || 'N/D'}
+📞 **Telefono**: ${phone || "N/D"}
 🏢 **Tipo**: ${businessType}
-📍 **Indirizzo**: ${address || 'N/D'}
-🌐 **Sito**: ${website || 'N/D'}
+📍 **Indirizzo**: ${address || "N/D"}
+🌐 **Sito**: ${website || "N/D"}
 
 💬 **Messaggio**:
-${message || 'Nessun messaggio.'}
+${message || "Nessun messaggio."}
 
 ---
-Assisi AI Concierge B2B
-`;
-            await sendTelegramMessage(parseInt(adminChatId), notificationText);
-        } else {
-            console.warn('⚠️ TELEGRAM_ADMIN_CHAT_ID not defined. Notification skipped but data accepted.');
-        }
-
-        // 3. Create Auth User immediately (Secure)
-        const { createAdminClient } = await import('@/lib/supabase');
-        const supabase = createAdminClient();
-
-        const { data: authData, error: authError } = await supabase.auth.admin.createUser({
-            email,
-            password,
-            email_confirm: true,
-            user_metadata: {
-                status: 'pending',
-                role: 'partner',
-                business_name: businessName
-            }
-        });
-
-        if (authError) {
-            console.error('Auth creation error:', authError);
-            return NextResponse.json({ error: authError.message }, { status: 400 });
-        }
-
-        // 4. Save metadata to partners table (No password stored here!)
-        const { error } = await supabase.from('partners').insert({
-            id: authData.user.id, // Match Auth ID
-            business_name: businessName,
-            email,
-            phone,
-            business_type: businessType,
-            address,
-            website,
-            message,
-            status: 'pending'
-        });
-
-        if (error) {
-            console.error('Supabase error saving partner record:', error);
-        }
-
-        return NextResponse.json({ ok: !error });
-    } catch (error) {
-        console.error('Error in partner registration:', error);
-        return NextResponse.json({ error: 'Internal Server Error' }, { status: 500 });
+Assisi AI Concierge B2B`;
+      await sendTelegramMessage(parseInt(adminChatId), notificationText);
+    } else {
+      logger.warn("partners.register", "TELEGRAM_ADMIN_CHAT_ID not defined");
     }
-}
+
+    const { createAdminClient } = await import("@/lib/supabase");
+    const supabase = createAdminClient();
+
+    // email_confirm:false => Supabase sends a confirmation email; we don't trust the user owns it yet.
+    const { data: authData, error: authError } =
+      await supabase.auth.admin.createUser({
+        email,
+        password,
+        email_confirm: false,
+        user_metadata: {
+          status: "pending",
+          role: "partner",
+          business_name: businessName,
+        },
+      });
+
+    if (authError || !authData.user) {
+      logger.warn("partners.register", "auth creation failed", {
+        error: authError?.message,
+      });
+      return NextResponse.json(
+        { error: authError?.message || "Registration failed" },
+        { status: 400 },
+      );
+    }
+
+    const { error } = await supabase.from("partners").insert({
+      id: authData.user.id,
+      business_name: businessName,
+      email,
+      phone,
+      business_type: businessType,
+      address,
+      website,
+      message,
+      status: "pending",
+    });
+
+    if (error) {
+      logger.error("partners.register", "partners insert failed", {
+        error: error.message,
+      });
+    }
+
+    return NextResponse.json({
+      ok: true,
+      message: "Registration received. Check your inbox to confirm your email.",
+    });
+  },
+);
