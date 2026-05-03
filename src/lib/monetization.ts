@@ -10,8 +10,10 @@ interface PlaceResult {
   [key: string]: unknown;
 }
 
-const AFFILIATE_ID_BOOKING = process.env.BOOKING_AFFILIATE_ID || "";
-const AFFILIATE_ID_VIATOR = process.env.VIATOR_AFFILIATE_ID || "";
+// Read at call time so tests can flip the env var. In production these
+// values are set before any request hits the function, so there's no perf cost.
+const bookingAffiliateId = (): string => process.env.BOOKING_AFFILIATE_ID || "";
+const viatorAffiliateId = (): string => process.env.VIATOR_AFFILIATE_ID || "";
 
 /**
  * Generates an affiliate link if the place is not a partner.
@@ -38,7 +40,7 @@ export const getMonetizedLink = async (
     }
   }
 
-  // B. Not a partner -> Generate Affiliate Link (only if affiliate IDs configured)
+  // B. Not a partner -> generate an affiliate link if configured.
   const isHotel =
     place.types?.includes("lodging") || place.types?.includes("hotel");
   const isActivity =
@@ -46,18 +48,24 @@ export const getMonetizedLink = async (
     place.types?.includes("point_of_interest");
   const encodedName = encodeURIComponent(place.name + " Assisi");
 
+  const bookingId = bookingAffiliateId();
+  const viatorId = viatorAffiliateId();
+
   let affiliateUrl: string;
-  if (isHotel && AFFILIATE_ID_BOOKING) {
-    affiliateUrl = `https://www.booking.com/searchresults.html?ss=${encodedName}&aid=${AFFILIATE_ID_BOOKING}`;
-  } else if (isActivity && AFFILIATE_ID_VIATOR) {
-    affiliateUrl = `https://www.viator.com/searchResults/all?text=${encodedName}&pid=${AFFILIATE_ID_VIATOR}`;
+  let isAffiliate = false;
+  if (isHotel && bookingId) {
+    affiliateUrl = `https://www.booking.com/searchresults.html?ss=${encodedName}&aid=${bookingId}`;
+    isAffiliate = true;
+  } else if (isActivity && viatorId) {
+    affiliateUrl = `https://www.viator.com/searchResults/all?text=${encodedName}&pid=${viatorId}`;
+    isAffiliate = true;
   } else {
     affiliateUrl = `https://www.google.com/maps/search/?api=1&query=${encodedName}${place.place_id ? `&query_place_id=${place.place_id}` : ""}`;
   }
 
   return {
     url: affiliateUrl,
-    is_affiliate: Boolean(AFFILIATE_ID_BOOKING || AFFILIATE_ID_VIATOR),
+    is_affiliate: isAffiliate,
     is_sponsored: false,
   };
 };

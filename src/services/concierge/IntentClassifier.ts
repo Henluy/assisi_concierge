@@ -1,4 +1,5 @@
 import OpenAI from "openai";
+import { logger } from "@/lib/logger";
 
 /**
  * LLM-based Intent Classifier using GPT-4o-mini
@@ -75,60 +76,59 @@ export async function classifyIntent(userMessage: string): Promise<IntentType> {
 
     // Validate the response is a known intent
     if (Object.keys(INTENT_DESCRIPTIONS).includes(intent)) {
-      console.log(
-        `[IntentClassifier] "${userMessage.substring(0, 50)}..." → ${intent}`,
-      );
       return intent;
     }
 
-    console.warn(
-      `[IntentClassifier] Unknown intent: ${intent}, falling back to general_search`,
-    );
+    logger.warn("intent.classifier", "unknown intent, falling back", {
+      intent,
+    });
     return "general_search";
   } catch (error) {
-    console.error(
-      "[IntentClassifier] LLM classification failed, using fallback:",
-      error,
-    );
+    logger.error("intent.classifier", "LLM classification failed", {
+      error: (error as Error).message,
+    });
     return "general_search";
   }
 }
 
 /**
- * Fast regex-based fallback when LLM is unavailable
- * Kept for emergency fallback scenarios
+ * Fast regex-based fallback when LLM is unavailable.
+ * Word-boundary anchored where the substring would otherwise leak across
+ * unrelated words (e.g. "story" inside "history").
  */
 export function classifyIntentFallback(text: string): IntentType {
   const lowerText = text.toLowerCase();
 
   if (
-    /audio|guide.*audio|ascolta|listen|histoire|story|racc?ont/i.test(lowerText)
+    /\b(audio|audioguid\w*|ascolta|listen|racc?ont\w*)\b|guide.*audio/i.test(
+      lowerText,
+    )
   ) {
     return "audio_guide";
   }
   if (
-    /attesa|wait|crowd|affluenza|monde|foule|best time|quando|when.*visit/i.test(
+    /\b(attesa|wait|crowd|crowded|affluenza|affollament\w*|folla|gente|monde|foule|quanta gente|best time|when.*(visit|go|come))\b/i.test(
       lowerText,
     )
   ) {
     return "crowd_prediction";
   }
   if (
-    /ristorante?|restaurant|manger|eat|food|pizza|trattoria|osteria|pranzo|cena|lunch|dinner/i.test(
+    /\b(ristorant\w*|restaurant\w*|manger|mangia\w*|eat|eating|food|pizza|trattoria|osteria|pranzo|cena|lunch|dinner|déjeuner|dîner)\b/i.test(
       lowerText,
     )
   ) {
     return "restaurant";
   }
   if (
-    /book|prenota|réserv|experience|tour|workshop|atelier|ticket|biglietto/i.test(
+    /\b(book|booking|prenot\w*|réserv\w*|experience|workshop|atelier|ticket\w*|bigliett\w*)\b|\btour\b/i.test(
       lowerText,
     )
   ) {
     return "experience";
   }
   if (
-    /messe|messa|liturg|bus|train|parking|parcheggio|meteo|weather|temps|clima/i.test(
+    /\b(messe|messa|liturg\w*|bus|train|parking|parcheggio|meteo|weather|previsioni|clima)\b/i.test(
       lowerText,
     )
   ) {
