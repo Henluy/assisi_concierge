@@ -11,7 +11,8 @@
     "test:coverage": "jest --coverage",
     "test:e2e": "playwright test",
     "prepare": "husky",
-    "ingest": "npx tsx src/scripts/ingest-knowledge.ts"
+    "ingest": "npx tsx src/scripts/ingest-knowledge.ts",
+    "icons": "npx tsx src/scripts/generate-pwa-icons.ts"
   },
   "lint-staged": {
     "*.{ts,tsx}": [

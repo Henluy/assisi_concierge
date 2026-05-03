@@ -5,6 +5,8 @@ import Image from "next/image";
 import { useState } from "react";
 import { t, isLanguage, DEFAULT_LANGUAGE, type Language } from "@/lib/i18n";
 import { toast } from "@/lib/toast";
+import { TurnstileWidget } from "@/components/TurnstileWidget";
+import { getTurnstileSiteKey } from "@/lib/turnstile";
 
 function readLangCookie(): Language {
   if (typeof document === "undefined") return DEFAULT_LANGUAGE;
@@ -26,26 +28,36 @@ export default function RegisterPage() {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
+    if (!turnstileToken) {
+      toast.error(t("common.error", readLangCookie()));
+      return;
+    }
+
     setIsSubmitting(true);
 
     try {
       const response = await fetch("/api/partners/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, turnstileToken }),
       });
 
       if (response.ok) {
         setIsSubmitted(true);
       } else {
         toast.error(t("dashboard.registrationError", readLangCookie()));
+        // Force the user to re-validate the captcha after a failed attempt.
+        setTurnstileToken(null);
       }
     } catch (error) {
       console.error("Error submitting form:", error);
       toast.error(t("common.connectionError", readLangCookie()));
+      setTurnstileToken(null);
     } finally {
       setIsSubmitting(false);
     }
@@ -304,11 +316,20 @@ export default function RegisterPage() {
             </div>
           </div>
 
+          {/* Captcha */}
+          <div className="mt-8 flex justify-center">
+            <TurnstileWidget
+              sitekey={getTurnstileSiteKey()}
+              onToken={setTurnstileToken}
+              onError={() => setTurnstileToken(null)}
+            />
+          </div>
+
           {/* Submit Button */}
           <div className="mt-8">
             <button
               type="submit"
-              disabled={isSubmitting}
+              disabled={isSubmitting || !turnstileToken}
               className="w-full bg-basilica-gold text-white py-4 px-8 rounded-xl font-bold text-lg hover:bg-amber-600 transition-all shadow-lg disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-3"
             >
               {isSubmitting ? (

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { sendTelegramMessage } from "@/lib/telegram";
 import { withApiHandler, rateLimit } from "@/lib/api-handler";
 import { getClientIp } from "@/lib/api-auth";
+import { verifyTurnstile } from "@/lib/turnstile";
 import { logger } from "@/lib/logger";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -26,6 +27,7 @@ export const POST = withApiHandler(
       address,
       website,
       message,
+      turnstileToken,
     } = body as Record<string, string | undefined>;
 
     if (!businessName || !email || !password || !businessType) {
@@ -36,6 +38,20 @@ export const POST = withApiHandler(
     }
     if (!EMAIL_RE.test(email)) {
       return NextResponse.json({ error: "Invalid email" }, { status: 400 });
+    }
+
+    // Reject the request if the captcha didn't pass. We accept the dev test
+    // token automatically (verifyTurnstile uses the public test secret when
+    // TURNSTILE_SECRET is unset).
+    const captcha = await verifyTurnstile(turnstileToken, ip);
+    if (!captcha.ok) {
+      logger.warn("partners.register", "captcha failed", {
+        errors: captcha.errors,
+      });
+      return NextResponse.json(
+        { error: "Captcha failed", details: captcha.errors },
+        { status: 400 },
+      );
     }
     if (password.length < 10) {
       return NextResponse.json(
